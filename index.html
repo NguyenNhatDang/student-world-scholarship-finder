@@ -27,7 +27,7 @@ h1{font-size:clamp(38px,6vw,68px);font-weight:900;margin:18px 0}h1 em{font-style
 main{max-width:1180px;margin:auto;padding:10px 20px 70px}
 .finder{background:#fff;border-radius:28px;padding:24px;box-shadow:0 18px 45px rgba(34,33,90,.10);border:1px solid #e7f2f7}
 .finder h2{font-size:32px;margin-bottom:8px}.finder p{color:var(--muted)}
-.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:12px;margin-top:18px}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:12px;margin-top:18px}
 label{font-size:13px;font-weight:700;color:var(--navy);display:block;margin-bottom:6px}
 input,select,textarea{width:100%;border:2px solid #dcebf2;border-radius:14px;padding:13px 14px;font:inherit;background:#fff}input:focus,select:focus,textarea:focus{outline:3px solid var(--sky);border-color:var(--blue)}
 .resultbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:28px 2px 16px}.resultbar h2{font-size:30px}.count{color:var(--muted);font-weight:700}
@@ -78,12 +78,14 @@ footer{background:var(--navy);color:#fff;padding:34px 20px}.foot{max-width:1180p
       <div><label for="country">Quốc gia</label><select id="country"><option value="">Tất cả</option></select></div>
       <div><label for="level">Bậc học</label><select id="level"><option value="">Tất cả</option><option>Bachelor</option><option>Master</option></select></div>
       <div><label for="value">Giá trị</label><select id="value"><option value="">Tất cả</option><option value="full">Toàn phần</option><option value="percent">Theo % học phí</option><option value="fixed">Số tiền cố định</option></select></div>
+      <div><label for="intake">Kỳ nhập học</label><select id="intake"><option value="">Tất cả</option></select></div>
       <div><label for="sort">Sắp xếp</label><select id="sort"><option value="order">Nổi bật trước</option><option value="value-desc">Giá trị cao trước</option><option value="deadline">Hạn nộp gần trước</option><option value="name">Tên trường A–Z</option></select></div>
     </div>
   </section>
 
   <div class="resultbar"><h2>Kết quả học bổng</h2><div class="count" id="count" aria-live="polite"></div></div>
   <section class="grid" id="grid" aria-live="polite"></section>
+  <p style="text-align:center;margin:26px 0"><button class="btn secondary" id="load-more" type="button">Xem thêm học bổng</button></p>
   <div class="empty" id="empty"><h3>Chưa có học bổng khớp bộ lọc</h3><p>Thử bỏ bớt điều kiện, hoặc đăng ký tư vấn để team kiểm tra lựa chọn khác cho bạn.</p><a class="btn" href="#dang-ky">Đăng ký tư vấn</a></div>
 
   <div class="sections">
@@ -125,7 +127,7 @@ footer{background:var(--navy);color:#fff;padding:34px 20px}.foot{max-width:1180p
 <div class="sticky-cta"><a class="btn" href="#dang-ky">Đăng ký kiểm tra điều kiện học bổng</a></div>
 <script>
 const CONFIG={leadEndpoint:"",source:"github-pages-scholarship-finder"};
-let ALL=[];
+let ALL=[];let LIMIT=innerWidth<=620?6:12;
 const $=id=>document.getElementById(id);
 const norm=s=>(s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function isExpired(x){if(!x.deadline)return false;const d=new Date(x.deadline+"T23:59:59+07:00");return d<new Date()}
@@ -150,12 +152,12 @@ function card(x){
    <div class="meta"><span class="intake">▣ Chuẩn bị hồ sơ kỳ 7/2027</span><button type="button" data-interest="${x.university} — ${x.scholarship_name}">Xem điều kiện ↗</button></div>
   </div></article>`;
 }
-function render(){
- const q=norm($("q").value),country=$("country").value,level=$("level").value,val=$("value").value,sort=$("sort").value;
+function render(reset=true){if(reset)LIMIT=innerWidth<=620?6:12;
+ const q=norm($("q").value),country=$("country").value,level=$("level").value,val=$("value").value,intake=$("intake").value,sort=$("sort").value;
  let rows=ALL.filter(x=>x.active&&x.verification_status==="verified"&&!isExpired(x));
- rows=rows.filter(x=>(!country||x.country===country)&&(!level||(x.study_level||[]).includes(level))&&(!val||x.value_type===val)&&(!q||norm(x.university+" "+x.scholarship_name+" "+x.country+" "+x.city).includes(q)));
+ rows=rows.filter(x=>(!country||x.country===country)&&(!level||(x.study_level||[]).includes(level))&&(!val||x.value_type===val)&&(!intake||x.intake===intake)&&(!q||norm([x.university,x.scholarship_name,x.country,x.city,x.abbreviation,(x.search_aliases||[]).join(" ")].join(" ")).includes(q)));
  rows.sort((a,b)=>sort==="value-desc"?valueScore(b)-valueScore(a):sort==="name"?a.university.localeCompare(b.university):sort==="deadline"?(a.deadline||"9999").localeCompare(b.deadline||"9999"):(b.featured-a.featured)||((a.display_order||999)-(b.display_order||999)));
- $("grid").innerHTML=rows.map(card).join("");
+ $("grid").innerHTML=rows.slice(0,LIMIT).map(card).join("");$("load-more").style.display=rows.length>LIMIT?"inline-block":"none";
  $("empty").style.display=rows.length?"none":"block";
  $("count").textContent=rows.length+" học bổng";
  document.querySelectorAll("[data-interest]").forEach(btn=>btn.addEventListener("click",()=>{
@@ -168,15 +170,15 @@ async function init(){
  const data=await res.json();ALL=data.scholarships||[];
  const countries=[...new Set(ALL.map(x=>x.country))].sort();
  for(const c of countries){$("country").insertAdjacentHTML("beforeend",`<option>${c}</option>`);$("want-country").insertAdjacentHTML("beforeend",`<option>${c}</option>`)}
- $("stat-count").textContent=ALL.filter(x=>x.active&&!isExpired(x)).length;
+ [...new Set(ALL.map(x=>x.intake).filter(Boolean))].sort().forEach(v=>$("intake").insertAdjacentHTML("beforeend",`<option>${v}</option>`));$("stat-count").textContent=ALL.filter(x=>x.active&&!isExpired(x)).length;
  $("stat-countries").textContent=countries.length;
- ["q","country","level","value","sort"].forEach(id=>$(id).addEventListener("input",render));
+ ["q","country","level","value","intake","sort"].forEach(id=>$(id).addEventListener("input",()=>render(true)));$("load-more").addEventListener("click",()=>{LIMIT+=innerWidth<=620?6:12;render(false)});
  render();
 }
-$("lead-form").addEventListener("submit",async e=>{
+let SENDING=false;$("lead-form").addEventListener("submit",async e=>{if(SENDING)return;SENDING=true;const btn=e.target.querySelector("button[type=submit]");btn.disabled=true;setTimeout(()=>{SENDING=false;btn.disabled=false},4000);
  e.preventDefault();
  const payload=Object.fromEntries(new FormData(e.target).entries());
- payload.source=CONFIG.source;payload.submitted_at=new Date().toISOString();
+ const qs=new URLSearchParams(location.search);payload.source=qs.get("src")||CONFIG.source;payload.utm=Object.fromEntries([...qs].filter(([k])=>k.startsWith("utm_")));payload.submitted_at=new Date().toISOString();
  if(!payload.name||!/^[0-9+\s]{9,15}$/.test(payload.phone)){$("form-status").textContent="Vui lòng kiểm tra họ tên và số điện thoại.";return}
  if(!CONFIG.leadEndpoint){$("form-status").textContent="Bản duyệt github.io: form đã sẵn sàng, endpoint Apps Script sẽ được gắn trước khi gửi khách thật. Vui lòng gọi +84 775 479 647.";return}
  $("form-status").textContent="Đang gửi...";
