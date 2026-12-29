@@ -175,7 +175,7 @@ const pageSize=()=>innerWidth<=620?6:12;
 const $=id=>document.getElementById(id);
 fetch('data/scholarships.json').then(r=>r.json()).then(d=>{DATA=d.scholarships.filter(s=>s.active);
  $('logoStrip').innerHTML=DATA.map(s=>`<img src="${s.logo_url}" alt="${s.university}" title="${s.university}" loading="lazy">`).join('');
- shown=pageSize();render();const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});document.querySelectorAll('.dest a,.finder,.form-grid>div,form').forEach(el=>{el.classList.add('reveal');io.observe(el)});});
+ shown=pageSize();render();const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:0});document.querySelectorAll('.dest a,.finder,.form-grid>div,form').forEach(el=>{el.classList.add('reveal');io.observe(el)});setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),1400);});
 function filtered(){
  const q=$('q').value.trim().toLowerCase(),lv=$('level').value,val=+$('value').value,ik=$('intake').value;
  let list=DATA.filter(s=>(!country||s.country===country)&&(!lv||s.study_level.includes(lv))&&(!val||s.value_percent>=val)&&(!ik||s.intake_key===ik)&&(!q||(s.university+' '+s.short+' '+s.headline+' '+s.city).toLowerCase().includes(q)));
