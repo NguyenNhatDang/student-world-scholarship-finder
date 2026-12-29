@@ -1,0 +1,291 @@
+{
+  "note": "Dữ liệu chủ: Google Sheet học bổng đồng bộ sang JSON. Chỉ học bổng đã xác minh mới hiển thị. Sửa Sheet/JSON, không cần sửa code.",
+  "updated_at": "2026-12-29",
+  "scholarships": [
+    {
+      "id": "wsu",
+      "university": "Western Sydney University",
+      "short": "WSU",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "Học bổng lên đến 50% học phí",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học bổng tự động theo thành tích, xét khi nộp hồ sơ. Điều kiện chi tiết theo ngành và bậc học.",
+      "campus_image_url": "assets/wsu-campus.jpg",
+      "logo_url": "assets/wsu-logo.png",
+      "active": true
+    },
+    {
+      "id": "griffith",
+      "university": "Griffith University",
+      "short": "Griffith",
+      "country": "Úc",
+      "city": "Brisbane / Gold Coast",
+      "headline": "Vice Chancellor's 50% · Academic Merit 20%",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Vice Chancellor's International Scholarship 50% cạnh tranh; Academic Merit 20% theo thành tích.",
+      "campus_image_url": "assets/griffith-campus.jpg",
+      "logo_url": "assets/griffith-logo.png",
+      "active": true
+    },
+    {
+      "id": "cdu",
+      "university": "Charles Darwin University",
+      "short": "CDU",
+      "country": "Úc",
+      "city": "Darwin",
+      "headline": "Global Merit Scholarship 30%",
+      "value_percent": 30,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học bổng Global Merit 30% cho chương trình đủ điều kiện.",
+      "campus_image_url": "assets/cdu-campus.jpg",
+      "logo_url": "assets/cdu-logo.png",
+      "active": true
+    },
+    {
+      "id": "uow",
+      "university": "University of Wollongong",
+      "short": "UOW",
+      "country": "Úc",
+      "city": "Wollongong",
+      "headline": "Học bổng tự động 30% học phí",
+      "value_percent": 30,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "UOW Excellence 30% tự động xét theo thành tích.",
+      "campus_image_url": "assets/uow-campus.jpg",
+      "logo_url": "assets/uow-logo.png",
+      "active": true
+    },
+    {
+      "id": "uon",
+      "university": "University of Newcastle",
+      "short": "UoN",
+      "country": "Úc",
+      "city": "Newcastle",
+      "headline": "Học bổng tự động 20% học phí",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "International Excellence Scholarship 20% tự động.",
+      "campus_image_url": "assets/uon-campus.jpg",
+      "logo_url": "assets/uon-logo.png",
+      "active": true
+    },
+    {
+      "id": "acu",
+      "university": "Australian Catholic University",
+      "short": "ACU",
+      "country": "Úc",
+      "city": "Sydney / Melbourne / Brisbane",
+      "headline": "Học bổng lên đến 25% học phí/năm",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Global Horizons lên đến 25%/năm, tự động theo khoa.",
+      "campus_image_url": "assets/acu-campus.jpg",
+      "logo_url": "assets/acu-logo.png",
+      "active": true
+    },
+    {
+      "id": "canberra",
+      "university": "University of Canberra",
+      "short": "UC",
+      "country": "Úc",
+      "city": "Canberra",
+      "headline": "Học bổng lên đến 30% học phí",
+      "value_percent": 30,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học bổng quốc tế theo thành tích, chi tiết theo chương trình.",
+      "campus_image_url": "assets/canberra-campus.jpg",
+      "logo_url": "assets/canberra-logo.png",
+      "active": true
+    },
+    {
+      "id": "tasmania",
+      "university": "University of Tasmania",
+      "short": "UTAS",
+      "country": "Úc",
+      "city": "Hobart / Launceston",
+      "headline": "Học bổng lên đến 30% học phí",
+      "value_percent": 30,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Tasmanian International Scholarship theo thành tích.",
+      "campus_image_url": "assets/tasmania-campus.jpg",
+      "logo_url": "assets/tasmania-logo.png",
+      "active": true
+    },
+    {
+      "id": "murdoch",
+      "university": "Murdoch University",
+      "short": "Murdoch",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "Học bổng lên đến 20% học phí",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học bổng quốc tế theo chương trình và thành tích.",
+      "campus_image_url": "assets/murdoch-campus.jpg",
+      "logo_url": "assets/murdoch-logo.png",
+      "active": true
+    },
+    {
+      "id": "torrens",
+      "university": "Torrens University Australia",
+      "short": "Torrens",
+      "country": "Úc",
+      "city": "Adelaide / Sydney / Melbourne / Brisbane",
+      "headline": "Học bổng lên đến 25% học phí",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học bổng theo ngành và kỳ nhập học, xét hồ sơ.",
+      "campus_image_url": "assets/torrens-campus.jpg",
+      "logo_url": "assets/torrens-logo.png",
+      "active": true
+    },
+    {
+      "id": "scu",
+      "university": "Southern Cross University",
+      "short": "SCU",
+      "country": "Úc",
+      "city": "Lismore / Gold Coast / Sydney / Melbourne",
+      "headline": "The Hotel School: học phí AUD 27,000/năm",
+      "value_percent": 0,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học phí quốc tế 2027 AUD 27,000/năm tại The Hotel School, kỳ tháng 3/6/10.",
+      "campus_image_url": "assets/scu-campus.jpg",
+      "logo_url": "assets/scu-logo.png",
+      "active": true
+    },
+    {
+      "id": "rmit",
+      "university": "RMIT University",
+      "short": "RMIT",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Học bổng Đông Nam Á 20% học phí",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Học bổng dành cho sinh viên Đông Nam Á theo chương trình đủ điều kiện.",
+      "campus_image_url": "assets/rmit-campus.jpg",
+      "logo_url": "assets/rmit-logo.png",
+      "active": true
+    },
+    {
+      "id": "waikato",
+      "university": "University of Waikato",
+      "short": "Waikato",
+      "country": "New Zealand",
+      "city": "Hamilton",
+      "headline": "UG lên đến NZ$15,000 · PG tối đa NZ$10,000",
+      "value_percent": 0,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Vice-Chancellor's International Excellence, nộp riêng sau khi có offer, GPA tương đương B+.",
+      "campus_image_url": "assets/waikato-campus.jpg",
+      "logo_url": "assets/waikato-logo.png",
+      "active": true
+    },
+    {
+      "id": "massey",
+      "university": "Massey University",
+      "short": "Massey",
+      "country": "New Zealand",
+      "city": "Auckland / Palmerston North / Wellington",
+      "headline": "UG NZ$15,000 · PG NZ$10,000",
+      "value_percent": 0,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Study Grants tự động cho chương trình chỉ định.",
+      "campus_image_url": "assets/massey-campus.jpg",
+      "logo_url": "assets/massey-logo.png",
+      "active": true
+    },
+    {
+      "id": "canterbury",
+      "university": "University of Canterbury",
+      "short": "UC NZ",
+      "country": "New Zealand",
+      "city": "Christchurch",
+      "headline": "UG NZ$15,000 · PG NZ$20,000",
+      "value_percent": 0,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Southeast Asia High Achievers, cần nộp hồ sơ học bổng riêng.",
+      "campus_image_url": "assets/canterbury-campus.jpg",
+      "logo_url": "assets/canterbury-logo.png",
+      "active": true
+    }
+  ]
+}
