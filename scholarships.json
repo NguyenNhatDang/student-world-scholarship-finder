@@ -1,6 +1,6 @@
 {
   "note": "Dữ liệu chủ: Google Sheet học bổng đồng bộ sang JSON. Chỉ học bổng đã xác minh mới hiển thị. Sửa Sheet/JSON, không cần sửa code.",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "scholarships": [
     {
       "id": "wsu",
@@ -286,6 +286,103 @@
       "campus_image_url": "assets/canterbury-campus.jpg",
       "logo_url": "assets/canterbury-logo.png",
       "active": true
+    },
+    {
+      "id": "glasgow",
+      "university": "University of Glasgow",
+      "short": "Glasgow",
+      "country": "Anh",
+      "city": "Glasgow",
+      "headline": "ASBS Vietnamese Excellence £12,500",
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học tháng 9/2027",
+      "intake_key": "2027-09",
+      "details": "Sinh viên Việt Nam, học lực tương đương UK First Class Honours, có offer PGT đủ điều kiện tại Adam Smith Business School; hạn 29/04/2027.",
+      "campus_image_url": "assets/glasgow-campus.jpg",
+      "logo_url": "assets/glasgow-logo.svg",
+      "source_url": "https://www.gla.ac.uk/scholarships/asbsvietnameseexcellenceaward/",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "southampton",
+      "university": "University of Southampton",
+      "short": "Southampton",
+      "country": "Anh",
+      "city": "Southampton",
+      "headline": "Excellence £3,000/năm",
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Thường trú Việt Nam từ 3 năm, self-funded, có offer Undergraduate full-time on-campus trừ Medicine; trường tự xét.",
+      "campus_image_url": "assets/southampton-campus.jpg",
+      "logo_url": "assets/southampton-logo.png",
+      "source_url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/undergraduate-global-excellence",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "iowaState",
+      "university": "Iowa State University",
+      "short": "Iowa State",
+      "country": "Mỹ",
+      "city": "Ames",
+      "headline": "International Merit $5,000–$10,000/năm",
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ Fall",
+      "intake_key": "",
+      "details": "Award of Achievement cho sinh viên quốc tế năm nhất, cạnh tranh, xét SAT/ACT và điểm THPT; tối đa 8 học kỳ.",
+      "campus_image_url": "assets/iowaState-campus.jpg",
+      "logo_url": "assets/iowaState-logo.png",
+      "source_url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/international-merit-scholarships",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "curtin",
+      "university": "Curtin University",
+      "short": "Curtin",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "Global Merit Scholarship 20%",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 20% học phí suốt khóa đủ điều kiện, xét cùng hồ sơ nhập học.",
+      "campus_image_url": "assets/curtin-campus.jpg",
+      "logo_url": "assets/curtin-logo.svg",
+      "source_url": "https://www.curtin.edu.au/study/scholarships/international-scholarships/?nocache=1",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "elte",
+      "university": "Eötvös Loránd University",
+      "short": "ELTE",
+      "country": "Hungary",
+      "city": "Budapest",
+      "headline": "Stipendium Hungaricum: miễn học phí",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Hạn nộp 01/02/2027",
+      "intake_key": "2027",
+      "details": "Miễn học phí, HUF 43,700/tháng bậc cử nhân/thạc sĩ, ký túc xá hoặc HUF 40,000/tháng hỗ trợ chỗ ở, bảo hiểm y tế; cần đề cử nước gửi sinh viên.",
+      "campus_image_url": "assets/elte-campus.jpg",
+      "logo_url": "assets/elte-logo.jpg",
+      "source_url": "https://elte.hu/en/current-students/stipendium-hungaricum/before",
+      "active": true,
+      "verification_status": "verified"
     }
   ]
 }
