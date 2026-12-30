@@ -1419,10 +1419,8 @@
         reviewSending = true; submitBtn.disabled = true; submitBtn.textContent = 'Đang gửi…';
         try {
           if (REVIEWS_ENDPOINT) {
-            const res = await fetch(REVIEWS_ENDPOINT, { method: 'POST',
+            await fetch(REVIEWS_ENDPOINT, { method: 'POST', mode: 'no-cors',
               body: new URLSearchParams(payload) });
-            const data = await res.json().catch(() => null);
-            if (!data || data.ok !== true) throw new Error('endpoint');
             setStatus('Cảm ơn bạn! Đánh giá đã được gửi và sẽ hiển thị sau khi Student World duyệt.', 'ok');
           } else {
             try {
