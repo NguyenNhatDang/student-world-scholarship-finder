@@ -723,6 +723,1391 @@
       "source_url": "https://www.rwth-aachen.de/go/id/inno/lidx/1",
       "active": true,
       "verification_status": "verified"
+    },
+    {
+      "id": "raffles",
+      "university": "Raffles University",
+      "short": "Raffles University",
+      "country": "Malaysia",
+      "city": "Iskandar Puteri, Johor",
+      "headline": "Regional Scholarship lên đến 30% học phí cho ứng viên Việt Nam",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "Regional Scholarship lên đến 30% học phí cho ứng viên Việt Nam; High Achiever 50% (giới hạn 1 suất/khoa/kỳ, phỏng vấn)",
+      "campus_image_url": "assets/raffles-campus.jpg",
+      "logo_url": "assets/raffles-logo.png",
+      "active": true,
+      "source_url": "https://raffles-university.edu.my/scholarships/"
+    },
+    {
+      "id": "uowMalaysia",
+      "university": "University of Wollongong Malaysia",
+      "short": "University of Wollongong Malaysia",
+      "country": "Malaysia",
+      "city": "Shah Alam, Selangor",
+      "headline": "High Achiever Award — miễn giảm học phí",
+      "value_percent": null,
+      "study_level": [
+        "Foundation",
+        "Diploma",
+        "Bachelor"
+      ],
+      "intake": "Tất cả kỳ nhập học 2027",
+      "intake_key": "2027",
+      "details": "High Achiever Award — miễn giảm học phí (mức do trường xét duyệt, trang chính thức không công bố số tiền)",
+      "campus_image_url": "assets/uowMalaysia-campus.jpg",
+      "logo_url": "assets/uowMalaysia-logo.png",
+      "active": true,
+      "source_url": "https://www.uow.edu.my/enrolment/"
+    },
+    {
+      "id": "sunway",
+      "university": "Sunway University",
+      "short": "Sunway University",
+      "country": "Malaysia",
+      "city": "Bandar Sunway, Selangor",
+      "headline": "International Bursary Bachelor RM6,000–RM11,000",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "International Bursary Bachelor RM6,000–RM11,000 (Việt Nam lớp 12: 7.5 nhận RM6,000; 8.5 nhận RM11,000)",
+      "campus_image_url": "assets/sunway-campus.jpg",
+      "logo_url": "assets/sunway-logo.png",
+      "active": true,
+      "source_url": "https://scholarship.sunway.edu.my/scholarships/international-bursaries"
+    },
+    {
+      "id": "sutd",
+      "university": "Singapore University of Technology and Design (SUTD)",
+      "short": "Singapore University of Technology and Design (SUTD)",
+      "country": "Singapore",
+      "city": "Singapore",
+      "headline": "ASEAN Undergraduate Scholarship: toàn bộ học phí đã trợ cấp",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "ASEAN Undergraduate Scholarship: toàn bộ học phí đã trợ cấp (sau Tuition Grant, tối đa 4 năm) + trợ cấp sinh hoạt S$5,800/năm + nhà ở S$3,000/năm",
+      "campus_image_url": "assets/sutd-campus.jpg",
+      "logo_url": "assets/sutd-logo.png",
+      "active": true,
+      "source_url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/asean-undergraduate-scholarship"
+    },
+    {
+      "id": "curtinSingapore",
+      "university": "Curtin University Singapore",
+      "short": "Curtin University Singapore",
+      "country": "Singapore",
+      "city": "Singapore",
+      "headline": "Global Scholars Program Scholarship AUD 15,000 trừ vào học phí",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "Global Scholars Program Scholarship AUD 15,000 trừ vào học phí (học năm đầu tại Curtin Singapore, chuyển tiếp Curtin Perth)",
+      "campus_image_url": "assets/curtinSingapore-campus.jpg",
+      "logo_url": "assets/curtinSingapore-logo.png",
+      "active": true,
+      "source_url": "https://www.curtin.edu.sg/global-scholars-program/"
+    },
+    {
+      "id": "ecuSriLanka",
+      "university": "Edith Cowan University Sri Lanka",
+      "short": "Edith Cowan University Sri Lanka",
+      "country": "Sri Lanka",
+      "city": "Colombo",
+      "headline": "Undergraduate Deans Scholarship 10% học phí cho sinh viên quốc tế đạt WAM 85%+ ở kỳ học đầu",
+      "value_percent": 85,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học 2/2027, 7/2027 hoặc 11/2027",
+      "intake_key": "2027-02",
+      "details": "Undergraduate Deans Scholarship 10% học phí cho sinh viên quốc tế đạt WAM 85%+ ở kỳ học đầu (áp dụng phần còn lại của khóa tại Colombo)",
+      "campus_image_url": "assets/ecuSriLanka-campus.jpg",
+      "logo_url": "assets/ecuSriLanka-logo.png",
+      "active": true,
+      "source_url": "https://www.ecu.edu.au/scholarships/details/2027-ecu-sri-lanka-undergraduate-deans-scholarship-for-academic-achievement"
+    },
+    {
+      "id": "aduDubai",
+      "university": "Abu Dhabi University — Dubai Campus",
+      "short": "Abu Dhabi University — Dubai Campus",
+      "country": "UAE",
+      "city": "Dubai",
+      "headline": "Merit-Based Graduate Scholarship 25% học phí Master",
+      "value_percent": 25,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "Merit-Based Graduate Scholarship 25% học phí Master (CGPA cử nhân từ 3.5, duy trì CGPA 3.5)",
+      "campus_image_url": "assets/aduDubai-campus.jpg",
+      "logo_url": "assets/aduDubai-logo.png",
+      "active": true,
+      "source_url": "https://www.adu.ac.ae/study/financials/scholarships"
+    },
+    {
+      "id": "murdochDubai",
+      "university": "Murdoch University Dubai",
+      "short": "Murdoch University Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "headline": "Academic Merit Scholarships 15%–40% học phí",
+      "value_percent": 40,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Mọi kỳ trimester 2027",
+      "intake_key": "2027",
+      "details": "Academic Merit Scholarships 15%–40% học phí (xét tự động theo kết quả học tập, không cần đơn riêng)",
+      "campus_image_url": "assets/murdochDubai-campus.jpg",
+      "logo_url": "assets/murdochDubai-logo.png",
+      "active": true,
+      "source_url": "https://www.murdochuniversitydubai.com/study/scholarships/academic-merit-scholarships/"
+    },
+    {
+      "id": "csu",
+      "university": "Charles Sturt University",
+      "short": "Charles Sturt University",
+      "country": "Úc",
+      "city": "Bathurst / Wagga Wagga",
+      "headline": "2027 International Student Success Merit Scholarship 30% học phí từ session thứ hai",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "2027 International Student Success Merit Scholarship 30% học phí từ session thứ hai (sinh viên quốc tế mới 2027); Vice-Chancellor International Excellence 50%",
+      "campus_image_url": "assets/csu-campus.jpg",
+      "logo_url": "assets/csu-logo.png",
+      "active": true,
+      "source_url": "https://www.csu.edu.au/scholarships/scholarships-grants/find-scholarship/international/international-student-success-merit-scholarship"
+    },
+    {
+      "id": "notredame",
+      "university": "University of Notre Dame Australia",
+      "short": "University of Notre Dame Australia",
+      "country": "Úc",
+      "city": "Sydney / Fremantle",
+      "headline": "International Welcome Scholarship: Undergraduate 25%/năm toàn khóa",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "International Welcome Scholarship: Undergraduate 25%/năm toàn khóa (trừ Nursing 20%), Postgraduate 20%/năm",
+      "campus_image_url": "assets/notredame-campus.jpg",
+      "logo_url": "assets/notredame-logo.png",
+      "active": true,
+      "source_url": "https://www.notredame.edu.au/__data/assets/pdf_file/0039/863994/international-program-guide-2027.pdf"
+    },
+    {
+      "id": "unswcollege",
+      "university": "UNSW College",
+      "short": "UNSW College",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "UNSW International Student Award 20% học phí toàn chương trình",
+      "value_percent": 20,
+      "study_level": [
+        "Diploma",
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "UNSW International Student Award 20% học phí toàn chương trình (áp dụng cả diploma UNSW College, Việt Nam trong danh sách nước đủ điều kiện, bắt đầu 2026/2027)",
+      "campus_image_url": "assets/unswcollege-campus.jpg",
+      "logo_url": "assets/unswcollege-logo.png",
+      "active": true,
+      "source_url": "https://www.unsw.edu.au/study/your-future/international-scholarships"
+    },
+    {
+      "id": "utscollege",
+      "university": "UTS College",
+      "short": "UTS College",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "Global Achiever's Scholarship AUD 10,000 cho Foundation/Diploma nhập học 2027/2028",
+      "value_percent": null,
+      "study_level": [
+        "Foundation",
+        "Diploma"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Global Achiever's Scholarship AUD 10,000 cho Foundation/Diploma nhập học 2027/2028; học bổng Diploma/Foundation/Pre-Master's AUD 4,000–8,000",
+      "campus_image_url": "assets/utscollege-campus.jpg",
+      "logo_url": "assets/utscollege-logo.png",
+      "active": true,
+      "source_url": "https://utscollege.edu.au/how-to-apply/scholarships/global-achiever-s-scholarship"
+    },
+    {
+      "id": "uts",
+      "university": "University of Technology Sydney",
+      "short": "University of Technology Sydney",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "UTS Southeast Asia International Scholarship 20% học phí, công dân Việt Nam đủ điều kiện, under",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "UTS Southeast Asia International Scholarship 20% học phí, công dân Việt Nam đủ điều kiện, undergraduate/postgraduate coursework",
+      "campus_image_url": "assets/uts-campus.jpg",
+      "logo_url": "assets/uts-logo.png",
+      "active": true,
+      "source_url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-southeast-asia-international-scholarship"
+    },
+    {
+      "id": "uwacollege",
+      "university": "UWA College",
+      "short": "UWA College",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "UWA College Success Scholarship tối đa AUD 10,000 cho Foundation/Diploma",
+      "value_percent": null,
+      "study_level": [
+        "Foundation",
+        "Diploma"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "UWA College Success Scholarship tối đa AUD 10,000 cho Foundation/Diploma (mức tùy chương trình)",
+      "campus_image_url": "assets/uwacollege-campus.jpg",
+      "logo_url": "assets/uwacollege-logo.png",
+      "active": true,
+      "source_url": "https://ipoint.uwa.edu.au/app/answers/detail/a_id/3624/~/scholarships-available-to-uwa-college-students"
+    },
+    {
+      "id": "bmihms",
+      "university": "Blue Mountains International Hotel Management School",
+      "short": "Blue Mountains International Hotel Management School",
+      "country": "Úc",
+      "city": "Leura (Blue Mountains)",
+      "headline": "Three Pillars BMIHMS Hospitality Scholarship tối đa 50% tổng học phí, Bachelor/Master Internati",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Three Pillars BMIHMS Hospitality Scholarship tối đa 50% tổng học phí, Bachelor/Master International Hotel Management, sinh viên quốc tế mới 2027",
+      "campus_image_url": "assets/bmihms-campus.jpg",
+      "logo_url": "assets/bmihms-logo.png",
+      "active": true,
+      "source_url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships/three-pillars-bmihms-hospitality-scholarship"
+    },
+    {
+      "id": "bond",
+      "university": "Bond University",
+      "short": "Bond University",
+      "country": "Úc",
+      "city": "Gold Coast",
+      "headline": "International Stand Out Scholarship 25% học phí",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "International Stand Out Scholarship 25% học phí (Việt Nam đủ điều kiện); International Undergraduate Excellence Scholarship 50%",
+      "campus_image_url": "assets/bond-campus.jpg",
+      "logo_url": "assets/bond-logo.png",
+      "active": true,
+      "source_url": "https://bond.edu.au/scholarship/international-stand-out-scholarship"
+    },
+    {
+      "id": "cqu",
+      "university": "Central Queensland University",
+      "short": "Central Queensland University",
+      "country": "Úc",
+      "city": "Brisbane / Rockhampton",
+      "headline": "CQUniversity ASEAN Student Scholarship 50% học phí, công dân Đông Nam Á, bắt đầu 2026/2027",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "CQUniversity ASEAN Student Scholarship 50% học phí, công dân Đông Nam Á, bắt đầu 2026/2027 (đóng nộp 01/02/2027)",
+      "campus_image_url": "assets/cqu-campus.jpg",
+      "logo_url": "assets/cqu-logo.png",
+      "active": true,
+      "source_url": "https://www.cqu.edu.au/study/prepare/scholarships/find-a-scholarship/1271035/asean-student-scholarship"
+    },
+    {
+      "id": "chisholm",
+      "university": "Chisholm Institute",
+      "short": "Chisholm Institute",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Chisholm International Early Acceptance Bursary 2027: AUD 2,000 một lần, tối đa 50 suất, chương",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Chisholm International Early Acceptance Bursary 2027: AUD 2,000 một lần, tối đa 50 suất, chương trình higher education, intake 2/2027 và 7/2027",
+      "campus_image_url": "assets/chisholm-campus.jpg",
+      "logo_url": "assets/chisholm-logo.jpg",
+      "active": true,
+      "source_url": "https://www.chisholm.edu.au/students/international/applying-to-chisholm/scholarships-for-international-students"
+    },
+    {
+      "id": "ecu",
+      "university": "Edith Cowan University",
+      "short": "Edith Cowan University",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "2027 ECU Success Scholarship 15% năm đầu, tăng 20% rồi 25% theo tiến độ, undergraduate/Master b",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "2027 ECU Success Scholarship 15% năm đầu, tăng 20% rồi 25% theo tiến độ, undergraduate/Master by Coursework nhập học 2027",
+      "campus_image_url": "assets/ecu-campus.jpg",
+      "logo_url": "assets/ecu-logo.jpg",
+      "active": true,
+      "source_url": "https://www.ecu.edu.au/scholarships/details/2027-ecu-success-scholarship"
+    },
+    {
+      "id": "ecc",
+      "university": "Edith Cowan College",
+      "short": "Edith Cowan College",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "2027 ECC Merit Based Scholarship 25% học phí năm đầu",
+      "value_percent": 65,
+      "study_level": [
+        "Foundation",
+        "Diploma"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "2027 ECC Merit Based Scholarship 25% học phí năm đầu (8 units) cho Diploma/Foundation, top 10% và WAM từ 65% kỳ đầu; intake 2, 6/7, 10/2027",
+      "campus_image_url": "assets/ecc-campus.jpg",
+      "logo_url": "assets/ecc-logo.jpg",
+      "active": true,
+      "source_url": "https://www.edithcowancollege.edu.au/future-students/scholarships-bursaries/scholarships/"
+    },
+    {
+      "id": "federation",
+      "university": "Federation University Australia",
+      "short": "Federation University Australia",
+      "country": "Úc",
+      "city": "Ballarat / Melbourne",
+      "headline": "2027 Global Merit Scholarship 25% học phí toàn khóa, undergraduate/postgraduate, điểm trung bìn",
+      "value_percent": 75,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "2027 Global Merit Scholarship 25% học phí toàn khóa, undergraduate/postgraduate, điểm trung bình trước đó từ 75%",
+      "campus_image_url": "assets/federation-campus.jpg",
+      "logo_url": "assets/federation-logo.png",
+      "active": true,
+      "source_url": "https://www.federation.edu.au/study/scholarships/details/international/2027-global-merit-scholarship/"
+    },
+    {
+      "id": "jcubrisbane",
+      "university": "James Cook University Brisbane",
+      "short": "James Cook University Brisbane",
+      "country": "Úc",
+      "city": "Brisbane",
+      "headline": "JCU International Excellence Scholarship 25% học phí toàn khóa, undergraduate/postgraduate cour",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "JCU International Excellence Scholarship 25% học phí toàn khóa, undergraduate/postgraduate coursework",
+      "campus_image_url": "assets/jcubrisbane-campus.jpg",
+      "logo_url": "assets/jcubrisbane-logo.jpg",
+      "active": true,
+      "source_url": "https://www.jcu.edu.au/scholarships/search/international-excellence-scholarship"
+    },
+    {
+      "id": "kaplanbs",
+      "university": "Kaplan Business School",
+      "short": "Kaplan Business School",
+      "country": "Úc",
+      "city": "Sydney / Melbourne / Brisbane",
+      "headline": "Southeast Asia International Student Scholarship 2027 giảm 10% học phí cho sinh viên Đông Nam Á",
+      "value_percent": 10,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Southeast Asia International Student Scholarship 2027 giảm 10% học phí cho sinh viên Đông Nam Á (offshore)",
+      "campus_image_url": "assets/kaplanbs-campus.jpg",
+      "logo_url": "assets/kaplanbs-logo.png",
+      "active": true,
+      "source_url": "https://www.kbs.edu.au/admissions/scholarships"
+    },
+    {
+      "id": "murdochcollege",
+      "university": "Murdoch College",
+      "short": "Murdoch College",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "Academic Program Scholarship giảm 15–20% học phí chương trình học thuật Murdoch College nhập họ",
+      "value_percent": 20,
+      "study_level": [
+        "Foundation",
+        "Diploma"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Academic Program Scholarship giảm 15–20% học phí chương trình học thuật Murdoch College nhập học 2027",
+      "campus_image_url": "assets/murdochcollege-campus.jpg",
+      "logo_url": "assets/murdochcollege-logo.png",
+      "active": true,
+      "source_url": "https://www.murdochcollege.edu.au/scholarships"
+    },
+    {
+      "id": "unisc",
+      "university": "University of the Sunshine Coast (ECA)",
+      "short": "University of the Sunshine Coast (ECA)",
+      "country": "Úc",
+      "city": "Sunshine Coast",
+      "headline": "UniSC Global Future Scholarship 20% học phí toàn khóa 2027, Việt Nam trong danh sách nước đủ đi",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "UniSC Global Future Scholarship 20% học phí toàn khóa 2027, Việt Nam trong danh sách nước đủ điều kiện; cộng International Welcome Grant tối đa AUD 2,500",
+      "campus_image_url": "assets/unisc-campus.jpg",
+      "logo_url": "assets/unisc-logo.png",
+      "active": true,
+      "source_url": "https://www.unisc.edu.au/international/programs-and-fees/international-scholarships"
+    },
+    {
+      "id": "qut",
+      "university": "QUT",
+      "short": "QUT",
+      "country": "Úc",
+      "city": "Brisbane",
+      "headline": "International Merit Scholarship 25% học phí mỗi semester/toàn chương trình nếu duy trì điều kiệ",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "International Merit Scholarship 25% học phí mỗi semester/toàn chương trình nếu duy trì điều kiện; International Talent Scholarship 20%",
+      "campus_image_url": "assets/qut-campus.jpg",
+      "logo_url": "assets/qut-logo.png",
+      "active": true,
+      "source_url": "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/international-merit-scholarship"
+    },
+    {
+      "id": "mudt",
+      "university": "Munich University of Digital Technologies & Applied Sciences",
+      "short": "Munich University of Digital Technologies & Applied Sciences",
+      "country": "Đức",
+      "city": "Munich",
+      "headline": "Best Performer 10–20% học phí theo GPA trung học",
+      "value_percent": 80,
+      "study_level": [
+        "Bachelor",
+        "Master",
+        "(xét",
+        "theo",
+        "chương",
+        "trình)"
+      ],
+      "intake": "Kỳ 04/2027 và 10/2027",
+      "intake_key": "2027-04",
+      "details": "Best Performer 10–20% học phí theo GPA trung học; Project Based 10–80% học phí cho ứng viên có kỹ năng coding, chứng chỉ/cuộc thi và dự án IT cá nhân",
+      "campus_image_url": "assets/mudt-campus.jpg",
+      "logo_url": "assets/mudt-logo.png",
+      "active": true,
+      "source_url": "https://uni-munich.de/scholarships-financing/"
+    },
+    {
+      "id": "lancaster-leipzig",
+      "university": "Lancaster University Leipzig",
+      "short": "Lancaster University Leipzig",
+      "country": "Đức",
+      "city": "Leipzig",
+      "headline": "Foundation Entry Scholarship tổng €12",
+      "value_percent": null,
+      "study_level": [
+        "Foundation",
+        "Bachelor"
+      ],
+      "intake": "Kỳ 01/2027",
+      "intake_key": "2027-01",
+      "details": "Foundation Entry Scholarship tổng €12.500: €6.500 năm Foundation + €2.000/năm Years 1–3 (năm 3 phụ thuộc kết quả năm 2)",
+      "campus_image_url": "assets/lancaster-leipzig-campus.jpg",
+      "logo_url": "assets/lancaster-leipzig-logo.png",
+      "active": true,
+      "source_url": "https://www.lancasterleipzig.de/study/undergraduate/scholarships/"
+    },
+    {
+      "id": "srh-berlin",
+      "university": "SRH University Berlin",
+      "short": "SRH University Berlin",
+      "country": "Đức",
+      "city": "Berlin",
+      "headline": "SRH International Incentive Programme: lên đến 50% học phí năm đầu",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 04/2027 và 10/2027",
+      "intake_key": "2027-04",
+      "details": "SRH International Incentive Programme: lên đến 50% học phí năm đầu",
+      "campus_image_url": "assets/srh-berlin-campus.jpg",
+      "logo_url": "assets/srh-berlin-logo.png",
+      "active": true,
+      "source_url": "https://www.srh-university.de/en/you-want-to-study/financing/"
+    },
+    {
+      "id": "whitecliffe-berlin",
+      "university": "Whitecliffe University of Applied Sciences",
+      "short": "Whitecliffe University of Applied Sciences",
+      "country": "Đức",
+      "city": "Berlin",
+      "headline": "Whitecliffe Global Scholarship 2027: €1",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 03/2027 và 10/2027",
+      "intake_key": "2027-03",
+      "details": "Whitecliffe Global Scholarship 2027: €1.500 tổng, chia theo thời gian chuẩn của chương trình",
+      "campus_image_url": "assets/whitecliffe-berlin-campus.jpg",
+      "logo_url": "assets/whitecliffe-berlin-logo.png",
+      "active": true,
+      "source_url": "https://whitecliffe.de/en/news/financial-incentives/"
+    },
+    {
+      "id": "ue-germany",
+      "university": "University of Europe for Applied Sciences",
+      "short": "University of Europe for Applied Sciences",
+      "country": "Đức",
+      "city": "Berlin / Hamburg / Iserlohn / Potsdam",
+      "headline": "Cultural Diversity Scholarship: 50% học phí năm đầu, 5 suất mỗi học kỳ",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master",
+        "MBA"
+      ],
+      "intake": "Kỳ 03/2027 và 09/2027",
+      "intake_key": "2027-03",
+      "details": "Cultural Diversity Scholarship: 50% học phí năm đầu, 5 suất mỗi học kỳ",
+      "campus_image_url": "assets/ue-germany-campus.jpg",
+      "logo_url": "assets/ue-germany-logo.png",
+      "active": true,
+      "source_url": "https://www.ue-germany.com/study-with-us/fees-and-finance/ue-scholarships"
+    },
+    {
+      "id": "gisma",
+      "university": "GISMA University of Applied Sciences",
+      "short": "GISMA University of Applied Sciences",
+      "country": "Đức",
+      "city": "Berlin / Potsdam",
+      "headline": "Women in Tech mỗi năm: 4 suất 100% và 12 suất 50% học phí",
+      "value_percent": 100,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 2027 theo chương trình",
+      "intake_key": "2027",
+      "details": "Women in Tech mỗi năm: 4 suất 100% và 12 suất 50% học phí; Think Digital giảm €1.000 học phí năm đầu một số chương trình digital tại Potsdam",
+      "campus_image_url": "assets/gisma-campus.jpg",
+      "logo_url": "assets/gisma-logo.png",
+      "active": true,
+      "source_url": "https://www.gisma.com/blog/introducing-gisma-universitys-new-women-in-tech-scholarship"
+    },
+    {
+      "id": "universidad-europea-madrid",
+      "university": "Universidad Europea de Madrid",
+      "short": "Universidad Europea de Madrid",
+      "country": "Tây Ban Nha",
+      "city": "Madrid (Villaviciosa de Odón)",
+      "headline": "High Academic Performance Scholarship: 40 suất 25% học phí",
+      "value_percent": 70,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ 09/2027, nộp hồ sơ đến 20/07",
+      "intake_key": "2027-09",
+      "details": "High Academic Performance Scholarship: 40 suất 25% học phí (CAU dưới 8.49), 10 suất 40% (CAU từ 8.49); Medicine 1 suất 70% và 5 suất 50%",
+      "campus_image_url": "assets/universidad-europea-madrid-campus.jpg",
+      "logo_url": "assets/universidad-europea-madrid-logo.png",
+      "active": true,
+      "source_url": "https://universidadeuropea.com/en/admission-finance/scholarship-financial-aid/high-academic-performance/"
+    },
+    {
+      "id": "european-university-georgia",
+      "university": "European University",
+      "short": "European University",
+      "country": "Georgia",
+      "city": "Tbilisi",
+      "headline": "Học bổng thành tích sau nhập học: 300 GEL cho chương trình tiếng Anh khi đạt A",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 2027, xét sau học kỳ đầu",
+      "intake_key": "2027",
+      "details": "Học bổng thành tích sau nhập học: 300 GEL cho chương trình tiếng Anh khi đạt A (91–100) ở tất cả môn học kỳ trước",
+      "campus_image_url": "assets/european-university-georgia-campus.jpg",
+      "logo_url": "assets/european-university-georgia-logo.png",
+      "active": true,
+      "source_url": "https://eu.edu.ge/en/for-students/scholarship-and-financial-support/"
+    },
+    {
+      "id": "uclan-cyprus",
+      "university": "UCLan Cyprus",
+      "short": "UCLan Cyprus",
+      "country": "Síp",
+      "city": "Pyla, Larnaca",
+      "headline": "Năm học 2026/27: Undergraduate bursary €950/năm",
+      "value_percent": 40,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Năm học 2026/27, kỳ 02/2027",
+      "intake_key": "2027-02",
+      "details": "Năm học 2026/27: Undergraduate bursary €950/năm (học phí còn €9.000/năm), Postgraduate bursary €1.000 (còn €9.500); học bổng theo chương trình 30–40% Undergraduate, 30% Postgraduate một số ngành",
+      "campus_image_url": "assets/uclan-cyprus-campus.jpg",
+      "logo_url": "assets/uclan-cyprus-logo.png",
+      "active": true,
+      "source_url": "https://www.uclancyprus.ac.cy/study/fees-scholarships/"
+    },
+    {
+      "id": "cyprus-west",
+      "university": "Cyprus West University",
+      "short": "Cyprus West University",
+      "country": "Síp",
+      "city": "Famagusta",
+      "headline": "Năm học 2026–27: Undergraduate quốc tế giảm 75% học phí",
+      "value_percent": 75,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Năm học 2026–27",
+      "intake_key": "2027",
+      "details": "Năm học 2026–27: Undergraduate quốc tế giảm 75% học phí (€6.500 còn €1.625/năm); MBA/graduate giảm 50% (€5.000 còn €2.500)",
+      "campus_image_url": "assets/cyprus-west-campus.jpg",
+      "logo_url": "assets/cyprus-west-logo.png",
+      "active": true,
+      "source_url": "https://www.cwu.edu.tr/undergraduate-scholarships/"
+    },
+    {
+      "id": "bonn",
+      "university": "University of Bonn",
+      "short": "University of Bonn",
+      "country": "Đức",
+      "city": "Bonn",
+      "headline": "Trường công miễn học phí chương trình Bachelor/Master thông thường, kể cả sinh viên quốc tế",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 10/2027",
+      "intake_key": "2027-10",
+      "details": "Trường công miễn học phí chương trình Bachelor/Master thông thường, kể cả sinh viên quốc tế (chỉ đóng semester fee mỗi học kỳ)",
+      "campus_image_url": "assets/bonn-campus.jpg",
+      "logo_url": "assets/bonn-logo.png",
+      "active": true,
+      "source_url": "https://www.uni-bonn.de/en/studying/consultation-and-service/financing-and-support"
+    },
+    {
+      "id": "arden",
+      "university": "Arden University",
+      "short": "Arden University",
+      "country": "Anh",
+      "city": "London / Manchester",
+      "headline": "Arden University UK Offer: giảm đến £4,500 học phí",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Arden University UK Offer: giảm đến £4,500 học phí (kỳ 11/2026, 02/2027, 05/2027; UG London £16,000→£13,500, PG £17,500→£14,000)",
+      "campus_image_url": "assets/arden-campus.jpg",
+      "logo_url": "assets/arden-logo.png",
+      "active": true,
+      "source_url": "https://arden.ac.uk/international-students/scholarships-funding"
+    },
+    {
+      "id": "roehampton",
+      "university": "University of Roehampton",
+      "short": "University of Roehampton",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Country Scholarship A £2,500/năm cho sinh viên Việt Nam",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Country Scholarship A £2,500/năm cho sinh viên Việt Nam (International Excellence đến £4,000/năm)",
+      "campus_image_url": "assets/roehampton-campus.jpg",
+      "logo_url": "assets/roehampton-logo.png",
+      "active": true,
+      "source_url": "https://www.roehampton.ac.uk/study/fees-and-funding/international-fees-and-financial-support/undergraduate-scholarships/"
+    },
+    {
+      "id": "bpp",
+      "university": "BPP University",
+      "short": "BPP University",
+      "country": "Anh",
+      "city": "London",
+      "headline": "International Postgraduate Bursary £1,000",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Postgraduate Bursary £1,000 (bằng cử nhân hạng First, tự động xét)",
+      "campus_image_url": "assets/bpp-campus.jpg",
+      "logo_url": "assets/bpp-logo.png",
+      "active": true,
+      "source_url": "https://www.bpp.com/students/funding-your-studies/scholarships"
+    },
+    {
+      "id": "ravensbourne",
+      "university": "Ravensbourne University London",
+      "short": "Ravensbourne University London",
+      "country": "Anh",
+      "city": "London",
+      "headline": "International Scholarships đến £5,000/năm cho sinh viên overseas",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Scholarships đến £5,000/năm cho sinh viên overseas",
+      "campus_image_url": "assets/ravensbourne-campus.jpg",
+      "logo_url": "assets/ravensbourne-logo.png",
+      "active": true,
+      "source_url": "https://www.ravensbourne.ac.uk/bursaries-and-scholarships"
+    },
+    {
+      "id": "gloucestershire",
+      "university": "University of Gloucestershire",
+      "short": "University of Gloucestershire",
+      "country": "Anh",
+      "city": "Cheltenham / Gloucester",
+      "headline": "Global Scholarship £1,500 năm đầu, tự động xét",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Global Scholarship £1,500 năm đầu, tự động xét (tự túc, full-time)",
+      "campus_image_url": "assets/gloucestershire-campus.jpg",
+      "logo_url": "assets/gloucestershire-logo.png",
+      "active": true,
+      "source_url": "https://www.glos.ac.uk/finance/global-scholarships/"
+    },
+    {
+      "id": "cccu",
+      "university": "Canterbury Christ Church University",
+      "short": "Canterbury Christ Church University",
+      "country": "Anh",
+      "city": "Canterbury",
+      "headline": "CCCU International Student Scholarship £1,500/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "CCCU International Student Scholarship £1,500/năm (UG tổng £4,500/3 năm), tự động trừ phí",
+      "campus_image_url": "assets/cccu-campus.jpg",
+      "logo_url": "assets/cccu-logo.png",
+      "active": true,
+      "source_url": "https://www.canterbury.ac.uk/study-here/fees-and-funding/scholarships-and-bursaries/international-student-scholarship"
+    },
+    {
+      "id": "uca",
+      "university": "University for the Creative Arts",
+      "short": "University for the Creative Arts",
+      "country": "Anh",
+      "city": "Canterbury / Epsom / Farnham",
+      "headline": "Học bổng quốc tế UCA £4,500 năm đầu",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Học bổng quốc tế UCA £4,500 năm đầu (vượt chuẩn đầu vào) · £3,000 tự động nếu đủ điều kiện",
+      "campus_image_url": "assets/uca-campus.jpg",
+      "logo_url": "assets/uca-logo.png",
+      "active": true,
+      "source_url": "https://www.uca.ac.uk/discover/india-pg/"
+    },
+    {
+      "id": "wrexham",
+      "university": "Wrexham University",
+      "short": "Wrexham University",
+      "country": "Anh",
+      "city": "Wrexham",
+      "headline": "International Scholarships từ £2,000",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Scholarships từ £2,000 (UG) / từ £1,000 (PG), học phí 2027/28",
+      "campus_image_url": "assets/wrexham-campus.jpg",
+      "logo_url": "assets/wrexham-logo.png",
+      "active": true,
+      "source_url": "https://wrexham.ac.uk/international-students/international-fees/"
+    },
+    {
+      "id": "middlesex",
+      "university": "Middlesex University",
+      "short": "Middlesex University",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Regional / International Merit Awards đến £2,000 năm đầu",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Regional / International Merit Awards đến £2,000 năm đầu",
+      "campus_image_url": "assets/middlesex-campus.jpg",
+      "logo_url": "assets/middlesex-logo.png",
+      "active": true,
+      "source_url": "https://www.mdx.ac.uk/study/fees-and-funding/scholarships-and-bursaries/"
+    },
+    {
+      "id": "stmarys",
+      "university": "St Mary's University Twickenham",
+      "short": "St Mary's University Twickenham",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Excellence Scholarship đến £4,000/năm · Country Scholarship £1,500/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Excellence Scholarship đến £4,000/năm · Country Scholarship £1,500/năm (kỳ 01/2027, 09/2027, 01/2028)",
+      "campus_image_url": "assets/stmarys-campus.jpg",
+      "logo_url": "assets/stmarys-logo.png",
+      "active": true,
+      "source_url": "https://www.stmarys.ac.uk/scholarships/international.aspx"
+    },
+    {
+      "id": "huddersfieldLondon",
+      "university": "University of Huddersfield London",
+      "short": "University of Huddersfield London",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Merit-based Scholarship đến £4,000 cho sinh viên quốc tế, tự động xét",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Merit-based Scholarship đến £4,000 cho sinh viên quốc tế, tự động xét",
+      "campus_image_url": "assets/huddersfieldLondon-campus.jpg",
+      "logo_url": "assets/huddersfieldLondon-logo.png",
+      "active": true,
+      "source_url": "https://london.hud.ac.uk/how-to-apply/fees"
+    },
+    {
+      "id": "bathSpaLondon",
+      "university": "Bath Spa University London",
+      "short": "Bath Spa University London",
+      "country": "Anh",
+      "city": "London",
+      "headline": "International Recruitment Office Scholarship £4,000 cho MBA London",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Recruitment Office Scholarship £4,000 cho MBA London (Asia Pacific Regional Scholarship)",
+      "campus_image_url": "assets/bathSpaLondon-campus.jpg",
+      "logo_url": "assets/bathSpaLondon-logo.png",
+      "active": true,
+      "source_url": "https://www.bathspa.ac.uk/students/student-finance/scholarships-and-bursaries/regional-scholarship-asia-pacific/"
+    },
+    {
+      "id": "birkbeck",
+      "university": "Birkbeck University of London",
+      "short": "Birkbeck University of London",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Vice-Chancellor's International Scholarship cho Việt Nam: UG £1,000/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Vice-Chancellor's International Scholarship cho Việt Nam: UG £1,000/năm (tổng £3,000) · Master £3,000 (kỳ thu 2026/01/2027)",
+      "campus_image_url": "assets/birkbeck-campus.jpg",
+      "logo_url": "assets/birkbeck-logo.png",
+      "active": true,
+      "source_url": "https://www.bbk.ac.uk/international/finance/vice-chancellors-international-scholarship"
+    },
+    {
+      "id": "londonMet",
+      "university": "London Metropolitan University",
+      "short": "London Metropolitan University",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Vietnam Bright Futures Scholarship £5,000 cho sinh viên Việt Nam",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Vietnam Bright Futures Scholarship £5,000 cho sinh viên Việt Nam (kỳ 01/2027, 05/2027)",
+      "campus_image_url": "assets/londonMet-campus.jpg",
+      "logo_url": "assets/londonMet-logo.png",
+      "active": true,
+      "source_url": "https://www.londonmet.ac.uk/international/applying/countries/students-from-vietnam/"
+    },
+    {
+      "id": "ibu",
+      "university": "International Business University",
+      "short": "International Business University",
+      "country": "Canada",
+      "city": "Toronto",
+      "headline": "International Graduate Awards",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Graduate Awards (bursary tự động khi nhập học): sinh viên onshore từ Việt Nam/Philippines nhận CAD 2,500 tổng khóa MBA (CAD 625/kỳ); nhóm nước khác CAD 5,000",
+      "campus_image_url": "assets/ibu-campus.jpg",
+      "logo_url": "assets/ibu-logo.png",
+      "active": true,
+      "source_url": "https://ibu.ca/admission/graduate-admissions/graduate-tuition-fees/toronto-campus-tuition-and-fees/"
+    },
+    {
+      "id": "ucw",
+      "university": "University Canada West",
+      "short": "University Canada West",
+      "country": "Canada",
+      "city": "Vancouver",
+      "headline": "Rising Scholars Grant: CAD 25,440 tổng khóa Bachelor",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Winter/Spring/Summer 2027",
+      "intake_key": "2027",
+      "details": "Rising Scholars Grant: CAD 25,440 tổng khóa Bachelor (BCom/BA Business Communication) cho kỳ 2027, công dân Việt Nam thuộc danh sách đủ điều kiện; trừ học phí từ kỳ đầu, prorated theo tín chỉ",
+      "campus_image_url": "assets/ucw-campus.jpg",
+      "logo_url": "assets/ucw-logo.png",
+      "active": true,
+      "source_url": "https://www.ucanwest.ca/admissions/awards-scholarships"
+    },
+    {
+      "id": "unfc",
+      "university": "University of Niagara Falls Canada",
+      "short": "University of Niagara Falls Canada",
+      "country": "Canada",
+      "city": "Niagara Falls",
+      "headline": "UNF NextGen Leaders Entrance Award",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "UNF NextGen Leaders Entrance Award (tự động, sinh viên quốc tế trừ cư trú Trung Quốc/Hong Kong/Đài Loan): Honours BBA CAD 12,040 tổng khóa; các Master CAD 4,375–10,500 tùy ngành",
+      "campus_image_url": "assets/unfc-campus.jpg",
+      "logo_url": "assets/unfc-logo.png",
+      "active": true,
+      "source_url": "https://www.unfc.ca/admissions/awards-and-scholarships/international-awards-and-scholarships"
+    },
+    {
+      "id": "windsor",
+      "university": "University of Windsor",
+      "short": "University of Windsor",
+      "country": "Canada",
+      "city": "Windsor",
+      "headline": "Global Lancer Entrance Scholarship: CAD 4,000–24,000/4 năm cho sinh viên quốc tế vào thẳng từ T",
+      "value_percent": 99,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Global Lancer Entrance Scholarship: CAD 4,000–24,000/4 năm cho sinh viên quốc tế vào thẳng từ THPT, theo điểm trung bình quy đổi (95%+: CAD 24,000; 90–94.99%: CAD 20,000; 80–89.99%: CAD 10,000; dưới 80%: CAD 4,000)",
+      "campus_image_url": "assets/windsor-campus.jpg",
+      "logo_url": "assets/windsor-logo.svg",
+      "active": true,
+      "source_url": "https://www.uwindsor.ca/studentawards/sites/uwindsor.ca.studentawards/files/2026-2027_entrance_award_regulations_intl_2026-5.pdf"
+    },
+    {
+      "id": "capilano",
+      "university": "Capilano University",
+      "short": "Capilano University",
+      "country": "Canada",
+      "city": "North Vancouver",
+      "headline": "International Entrance & Performance Award",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Spring/Summer/Fall 2027",
+      "intake_key": "2027",
+      "details": "International Entrance & Performance Award (IEPA): giảm CAD 150/tín chỉ khi học ≥12 tín chỉ/kỳ (CAD 1,800/kỳ), tối đa CAD 18,000 cho bằng 4 năm, chương trình chọn lọc, GPA nhập học ≥2.50",
+      "campus_image_url": "assets/capilano-campus.jpg",
+      "logo_url": "assets/capilano-logo.png",
+      "active": true,
+      "source_url": "https://www.capilanou.ca/admissions/fees--finances/financial-aid--awards/funding-for-international-students/"
+    },
+    {
+      "id": "sofia",
+      "university": "Sofia University",
+      "short": "Sofia University",
+      "country": "Mỹ",
+      "city": "Palo Alto",
+      "headline": "International Student Scholarship: USD 2,500 năm học đầu cho sinh viên F-1 đang học chương trìn",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Student Scholarship: USD 2,500 năm học đầu cho sinh viên F-1 đang học chương trình cấp bằng, nộp personal statement",
+      "campus_image_url": "assets/sofia-campus.jpg",
+      "logo_url": "assets/sofia-logo.png",
+      "active": true,
+      "source_url": "https://www.sofia.edu/admissions/financial-aid/scholarships/"
+    },
+    {
+      "id": "millenniaAtlantic",
+      "university": "Millennia Atlantic University",
+      "short": "Millennia Atlantic University",
+      "country": "Mỹ",
+      "city": "Doral",
+      "headline": "MAU Entrepreneurship Talent Scholarship: tới USD 2,800 học phí, mở cho sinh viên trong nước và",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "MAU Entrepreneurship Talent Scholarship: tới USD 2,800 học phí, mở cho sinh viên trong nước và quốc tế bậc Bachelor/Master có thành tích khởi nghiệp",
+      "campus_image_url": "assets/millenniaAtlantic-campus.jpg",
+      "logo_url": "assets/millenniaAtlantic-logo.png",
+      "active": true,
+      "source_url": "https://maufl.edu/scholarship-information/"
+    },
+    {
+      "id": "strayer",
+      "university": "Strayer University",
+      "short": "Strayer University",
+      "country": "Mỹ",
+      "city": "Arlington, Virginia",
+      "headline": "International Student Scholarship: giảm 25% học phí cho sinh viên không phải công dân Mỹ",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Student Scholarship: giảm 25% học phí cho sinh viên không phải công dân Mỹ (gồm F-1 tại Mỹ và học online từ nước ngoài), chương trình Bachelor/Master chọn lọc",
+      "campus_image_url": "assets/strayer-campus.jpg",
+      "logo_url": "assets/strayer-logo.png",
+      "active": true,
+      "source_url": "https://www.strayer.edu/lp/international/?seicid=451b744b666e4e12a1b4a553befd8a29&MarketingCode=DG1594"
+    },
+    {
+      "id": "sfsu",
+      "university": "San Francisco State University",
+      "short": "San Francisco State University",
+      "country": "Mỹ",
+      "city": "San Francisco",
+      "headline": "International Student/Associated Students Scholarship: USD 1,500, giải ngân Fall 2027, sinh viê",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Fall 2027",
+      "intake_key": "2027-09",
+      "details": "International Student/Associated Students Scholarship: USD 1,500, giải ngân Fall 2027, sinh viên quốc tế bậc Bachelor học ít nhất 6 units, GPA ≥2.5, hạn 31/01/2027",
+      "campus_image_url": "assets/sfsu-campus.jpg",
+      "logo_url": "assets/sfsu-logo.png",
+      "active": true,
+      "source_url": "https://sfsu.academicworks.com/opportunities/22495"
+    },
+    {
+      "id": "mercy",
+      "university": "Mercy University",
+      "short": "Mercy University",
+      "country": "Mỹ",
+      "city": "Dobbs Ferry",
+      "headline": "Undergraduate Academic Merit Scholarships cho sinh viên quốc tế: tân sinh viên USD 4,000–10,000",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Undergraduate Academic Merit Scholarships cho sinh viên quốc tế: tân sinh viên USD 4,000–10,000/năm; chuyển tiếp USD 3,000–8,000/năm",
+      "campus_image_url": "assets/mercy-campus.jpg",
+      "logo_url": "assets/mercy-logo.png",
+      "active": true,
+      "source_url": "https://www.mercy.edu/media/2022-international-fact-sheet"
+    },
+    {
+      "id": "syracuse",
+      "university": "Syracuse University",
+      "short": "Syracuse University",
+      "country": "Mỹ",
+      "city": "Syracuse",
+      "headline": "Coronat Scholarship: 100% học phí 4 năm Bachelor",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Coronat Scholarship: 100% học phí 4 năm Bachelor (5 năm nếu chương trình 5 năm được duyệt), chỉ College of Arts and Sciences/Maxwell School, cạnh tranh rất cao, tự động xét khi nộp hồ sơ; sinh viên quốc tế được xét merit scholarship",
+      "campus_image_url": "assets/syracuse-campus.jpg",
+      "logo_url": "assets/syracuse-logo.png",
+      "active": true,
+      "source_url": "https://artsandsciences.syracuse.edu/admissions/undergraduate/scholarships/"
+    },
+    {
+      "id": "louisville",
+      "university": "University of Louisville",
+      "short": "University of Louisville",
+      "country": "Mỹ",
+      "city": "Louisville",
+      "headline": "Global Cardinal Scholarship: USD 5,000–8,000/năm cho tân sinh viên quốc tế F-1 theo GPA THPT",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Global Cardinal Scholarship: USD 5,000–8,000/năm cho tân sinh viên quốc tế F-1 theo GPA THPT (3.25–3.49: USD 5,000; 3.5–3.74: USD 6,500; 3.75+: USD 8,000), tự động khi nhập học",
+      "campus_image_url": "assets/louisville-campus.jpg",
+      "logo_url": "assets/louisville-logo.png",
+      "active": true,
+      "source_url": "https://louisville.edu/cost-aid/undergraduate-scholarships-aid/international-scholarships-aid"
+    },
+    {
+      "id": "williamPaterson",
+      "university": "William Paterson University",
+      "short": "William Paterson University",
+      "country": "Mỹ",
+      "city": "Wayne",
+      "headline": "Pioneer Award: giảm 80% chênh lệch học phí in-state/out-of-state cho sinh viên quốc tế F-1/J-1",
+      "value_percent": 80,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Pioneer Award: giảm 80% chênh lệch học phí in-state/out-of-state cho sinh viên quốc tế F-1/J-1 main campus, ước tính 2026-27 khoảng USD 8,500/năm Bachelor và USD 7,279/năm Master",
+      "campus_image_url": "assets/williamPaterson-campus.jpg",
+      "logo_url": "assets/williamPaterson-logo.png",
+      "active": true,
+      "source_url": "https://www.wpunj.edu/admissions/international/pioneer-award"
+    },
+    {
+      "id": "umassDartmouth",
+      "university": "University of Massachusetts Dartmouth",
+      "short": "University of Massachusetts Dartmouth",
+      "country": "Mỹ",
+      "city": "Dartmouth",
+      "headline": "Merit Scholarship sinh viên quốc tế: tân sinh viên USD 10,000–15,500/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Merit Scholarship sinh viên quốc tế: tân sinh viên USD 10,000–15,500/năm (GPA THPT ≥2.75), chuyển tiếp USD 10,000/năm (GPA ≥3.0), tối đa 4 năm, tự động xét",
+      "campus_image_url": "assets/umassDartmouth-campus.jpg",
+      "logo_url": "assets/umassDartmouth-logo.svg",
+      "active": true,
+      "source_url": "https://www.umassd.edu/undergraduate/international/financial/"
+    },
+    {
+      "id": "tiffin",
+      "university": "Tiffin University",
+      "short": "Tiffin University",
+      "country": "Mỹ",
+      "city": "Tiffin",
+      "headline": "International Merit Scholarships 2027-28: USD 12,000–19,000/năm Bachelor theo GPA THPT",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Merit Scholarships 2027-28: USD 12,000–19,000/năm Bachelor theo GPA THPT (Trustee GPA ≥3.8: USD 19,000), cộng supplementary grant USD 1,000/năm nếu đủ điều kiện",
+      "campus_image_url": "assets/tiffin-campus.jpg",
+      "logo_url": "assets/tiffin-logo.png",
+      "active": true,
+      "source_url": "https://www.tiffin.edu/admissions/financial-aid/grants-scholarships-international/"
+    },
+    {
+      "id": "tennessee",
+      "university": "University of Tennessee",
+      "short": "University of Tennessee",
+      "country": "Mỹ",
+      "city": "Knoxville",
+      "headline": "Global Ambassador Scholarship: USD 10,000–15,000/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Global Ambassador Scholarship: USD 10,000–15,000/năm (tổng USD 40,000–60,000/4 năm) cho tân sinh viên quốc tế theo GPA quy đổi (3.0–3.49: USD 10,000; 3.5–3.79: USD 12,500; 3.8+: USD 15,000)",
+      "campus_image_url": "assets/tennessee-campus.jpg",
+      "logo_url": "assets/tennessee-logo.svg",
+      "active": true,
+      "source_url": "https://onestop.utk.edu/scholarships-financial-aid/scholarships/global-ambassador-scholarship/"
+    },
+    {
+      "id": "avila",
+      "university": "Avila University",
+      "short": "Avila University",
+      "country": "Mỹ",
+      "city": "Kansas City",
+      "headline": "Học bổng sinh viên quốc tế: Bachelor USD 25,815/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Học bổng sinh viên quốc tế: Bachelor USD 25,815/năm (tổng USD 103,260, học phí sau học bổng USD 15,725/năm); Master USD 2,500/năm khi học ≥18 tín chỉ/năm",
+      "campus_image_url": "assets/avila-campus.jpg",
+      "logo_url": "assets/avila-logo.png",
+      "active": true,
+      "source_url": "https://www.avila.edu/wp-content/uploads/2026/10/CIPGS-International-brochure-_Acessible-2026_27.pdf"
+    },
+    {
+      "id": "kansas",
+      "university": "University of Kansas",
+      "short": "University of Kansas",
+      "country": "Mỹ",
+      "city": "Lawrence",
+      "headline": "KU Merit Scholarships cho tân sinh viên quốc tế/out-of-state: USD 8,000–16,000/năm theo GPA THP",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "KU Merit Scholarships cho tân sinh viên quốc tế/out-of-state: USD 8,000–16,000/năm theo GPA THPT (KU Access 3.25–3.49: USD 8,000 đến KU Excellence 3.95+: USD 16,000), tổng tối đa USD 64,000/4 năm",
+      "campus_image_url": "assets/kansas-campus.jpg",
+      "logo_url": "assets/kansas-logo.png",
+      "active": true,
+      "source_url": "https://admissions.ku.edu/afford/scholarships"
+    },
+    {
+      "id": "sgu",
+      "university": "St George's University",
+      "short": "St George's University",
+      "country": "Grenada",
+      "city": "St. George's (True Blue)",
+      "headline": "Chancellor's Circle Legacy of Excellence Scholarship",
+      "value_percent": null,
+      "study_level": [
+        "MD"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Chancellor's Circle Legacy of Excellence Scholarship (CCLOE): USD 120,000 cho chương trình MD 4 năm (GPA đại học ≥3.7, science GPA ≥3.5, MCAT ≥506); Legacy of Excellence tới USD 70,000",
+      "campus_image_url": "assets/sgu-campus.jpg",
+      "logo_url": "assets/sgu-logo.png",
+      "active": true,
+      "source_url": "https://www.sgu.edu/md/canada/scholarships/"
     }
   ]
 }
