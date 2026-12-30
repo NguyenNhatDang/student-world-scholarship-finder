@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student World Admin</title>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<style>
+  :root{--blue:#2DAAE1;--link:#00749e;--ice:#D2EDF6;--gold:#FBB11A;--navy:#22215A;--ink:#162e47;--muted:#536b80;--line:#d9e8f0;--pale:#edf8fd}
+  *{box-sizing:border-box} body{margin:0;font:400 15px/1.55 Arial,'Segoe UI',sans-serif;color:var(--ink);background:#f4fafd}
+  header{background:#fff;border-bottom:1px solid var(--line);padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  header h1{font-size:20px;margin:0;color:var(--navy)} header p{margin:2px 0 0;color:var(--muted);font-size:13px}
+  main{max-width:1120px;margin:0 0 0 248px;padding:24px 28px 60px} header{margin-left:248px} .sidebar{position:fixed;inset:0 auto 0 0;width:248px;background:var(--navy);color:#fff;padding:24px 18px;z-index:20}.sidebar .brand{font-size:20px;font-weight:800;line-height:1.25}.sidebar .brand span{color:var(--blue)}.sidebar p{color:#c9d7ff;font-size:13px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.stat b{display:block;font-size:26px;color:var(--navy)}.stat span{color:var(--muted);font-size:13px}.modal{position:fixed;inset:0;background:rgba(20,25,70,.55);display:none;align-items:center;justify-content:center;padding:18px;z-index:50}.modal.open{display:flex}.modal-card{background:#fff;border-radius:20px;max-width:620px;width:100%;max-height:90vh;overflow:auto;padding:20px}.preview-card{border:1px solid var(--line);border-radius:18px;overflow:hidden}.preview-card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--pale)}.preview-card div{padding:16px}.toast{position:fixed;right:18px;bottom:18px;background:var(--navy);color:#fff;border-radius:14px;padding:13px 16px;display:none;gap:12px;align-items:center;z-index:60;box-shadow:0 12px 32px rgba(0,0,0,.22)}.toast.open{display:flex}.toast button{border:0;border-radius:99px;padding:7px 13px;font-weight:800;background:var(--gold);cursor:pointer}
+  nav.tabs{display:grid;gap:8px;margin-top:26px}
+  nav.tabs button{text-align:left;padding:12px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:transparent;font-weight:700;cursor:pointer;color:#fff}
+  nav.tabs button.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+  section.panel{display:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+  section.panel.active{display:block}
+  h2{margin:0 0 4px;font-size:19px;color:var(--navy)} .hint{color:var(--muted);margin:0 0 16px;font-size:13.5px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px} .full{grid-column:1/-1}
+  label{display:block;font-weight:700;font-size:13.5px;margin-bottom:5px}
+  input,select,textarea{width:100%;padding:11px 12px;border:1px solid #c8dde9;border-radius:10px;font:inherit;background:#fff}
+  textarea{min-height:84px;resize:vertical}
+  .check{display:flex;gap:9px;align-items:center;font-weight:700} .check input{width:auto}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:99px;border:1px solid var(--line);background:#fff;font-weight:700;cursor:pointer;color:var(--ink)}
+  .btn.primary{background:var(--gold);border-color:var(--gold);color:#172b43}
+  .btn.blue{background:var(--link);border-color:var(--link);color:#fff}
+  .btn.danger{color:#b3261e} .btn.small{padding:7px 14px;font-size:13.5px}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .list{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+  .item{display:flex;gap:14px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:#fff}
+  .item img{width:92px;height:58px;object-fit:cover;border-radius:9px;background:var(--pale);flex:none}
+  .item .grow{flex:1;min-width:0} .item b{display:block} .item span{color:var(--muted);font-size:13.5px}
+  .badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;background:var(--ice);color:var(--navy)}
+  .badge.off{background:#eee;color:#777} .badge.past{background:#f3e8cf}
+  .status{min-height:24px;margin-top:12px;font-weight:700} .status.err{color:#b3261e} .status.ok{color:#137333}
+  .preview{max-width:320px;border-radius:12px;margin-top:10px;border:1px solid var(--line)}
+  .search{margin-bottom:12px}
+  .btn:disabled{opacity:.55;cursor:not-allowed} input[readonly]{background:#f4fafd;color:var(--muted)}
+  @media(max-width:820px){.sidebar{position:static;width:auto;padding:16px}.sidebar p{display:none}nav.tabs{display:flex;margin-top:14px}nav.tabs button{flex:1;text-align:center}main,header{margin-left:0}main{padding:16px 12px 60px}.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.item{flex-wrap:wrap}header h1{font-size:18px}}
+</style>
+</head>
+<body>
+<aside class="sidebar"><div class="brand">Student <span>World</span><br>Admin</div><p>Chắp cách ước mơ du học — đồng hành trước và sau khi bay.</p><div id="sidebar-nav"></div></aside>
+<header>
+  <div><h1>Tổng quan quản trị</h1><p id="who">Đang tải…</p></div>
+  <a class="btn small" href="https://nguyennhatdang.github.io/student-world-scholarship-finder/" target="_blank" rel="noopener">Xem web chính</a>
+</header>
+
+<div id="login-gate" style="max-width:520px;margin:48px auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center">
+  <h2>Đăng nhập quản trị</h2>
+  <p class="hint">Chỉ tài khoản Google của Đăng mới vào được. Đăng nhập để quản lý sự kiện, học bổng và ảnh.</p>
+  <div id="gis-button" style="display:flex;justify-content:center;margin:18px 0"></div>
+  <p class="status" id="login-status" role="status"></p>
+</div>
+<main id="admin-main" hidden>
+  <div class="stats" id="overview-stats"></div>
+
+  <nav class="tabs" aria-label="Mục quản trị">
+    <button type="button" data-tab="events" class="active">Sự kiện</button>
+    <button type="button" data-tab="scholarships">Học bổng</button>
+    <button type="button" data-tab="images">Ảnh</button>
+  </nav>
+
+  <!-- SỰ KIỆN -->
+  <section class="panel active" id="panel-events">
+    <h2>Thêm / sửa sự kiện</h2>
+    <p class="hint">Chỉ sự kiện <b>Đã xuất bản</b> mới hiện trên web chính; bản nháp thì không. Trạng thái Sắp tới / Đã diễn ra tự suy ra từ giờ kết thúc (Asia/Ho_Chi_Minh), không chọn tay được.</p>
+    <form id="event-form">
+      <input type="hidden" id="ev-id">
+      <div class="grid">
+        <div class="full"><label for="ev-title">Tên sự kiện *</label><input id="ev-title" required placeholder="Ví dụ: Hội thảo du học Úc &amp; New Zealand 2027"></div>
+        <div><label for="ev-start">Ngày giờ bắt đầu *</label><input id="ev-start" type="datetime-local" required></div>
+        <div><label for="ev-end">Ngày giờ kết thúc (bắt buộc khi xuất bản, sau giờ bắt đầu)</label><input id="ev-end" type="datetime-local"></div>
+        <div><label for="ev-publish-status">Xuất bản</label>
+          <select id="ev-publish-status"><option value="DRAFT">Bản nháp (chưa hiện trên web)</option><option value="PUBLISHED">Đã xuất bản (hiện trên web)</option></select></div>
+        <div><label>Trạng thái hiển thị (tự suy ra từ giờ kết thúc)</label>
+          <input id="ev-derived-status" readonly value="Chưa có giờ kết thúc"></div>
+        <div><label for="ev-location">Địa điểm</label><input id="ev-location" placeholder="Ví dụ: Level 2, CirCO Building, 222 Điện Biên Phủ, TP.HCM"></div>
+        <div class="full"><label for="ev-image">Ảnh sự kiện (upload ở mục Ảnh rồi dán link, hoặc dán link ảnh sẵn)</label><input id="ev-image" placeholder="https://…">
+          <img class="preview" id="ev-preview" alt="" hidden></div>
+        <div class="full"><label for="ev-banner-alt">Mô tả ảnh sự kiện (bannerAlt) — bắt buộc khi xuất bản</label>
+          <input id="ev-banner-alt" maxlength="180" placeholder="Ví dụ: Học sinh tham dự hội thảo du học tại TP.HCM"></div>
+        <div class="full"><label for="ev-desc">Mô tả ngắn</label><textarea id="ev-desc" placeholder="Nội dung chính, khách mời, quyền lợi khi tham dự…"></textarea></div>
+        <div class="full"><label for="ev-register">Link đăng ký</label><input id="ev-register" placeholder="https://… (để trống thì nút dẫn về form tư vấn)"></div>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" data-save-mode="DRAFT" data-form="event-form">Lưu nháp</button><button class="btn" type="button" id="ev-preview-btn">Xem trước</button><button class="btn primary" type="submit" data-publish="1">Đăng sự kiện</button>
+        <button class="btn" type="button" id="ev-new">Tạo sự kiện mới</button>
+      </div>
+      <p class="status" id="ev-status-msg" role="status"></p>
+    </form>
+    <div class="list"><h2>Danh sách sự kiện</h2><div id="event-list" style="margin-top:12px"></div></div>
+  </section>
+
+  <!-- HỌC BỔNG -->
+  <section class="panel" id="panel-scholarships">
+    <h2>Thêm / sửa học bổng</h2>
+    <p class="hint">Dữ liệu lấy từ Sheet quản lý. Chỉ dòng <b>Đã xuất bản</b> mới hiện trên web chính (tối đa 5 phút); bản nháp thì không.</p>
+    <form id="school-form">
+      <input type="hidden" id="sc-row"><input type="hidden" id="sc-id">
+      <div class="grid">
+        <div><label for="sc-name">Tên trường *</label><input id="sc-name" required placeholder="Ví dụ: Western Sydney University"></div>
+        <div><label for="sc-short">Viết tắt</label><input id="sc-short" placeholder="WSU"></div>
+        <div><label for="sc-slug">Slug (đã có thì không sửa được)</label><input id="sc-slug" placeholder="western-sydney-university"></div>
+        <div><label for="sc-publish-status">Xuất bản</label>
+          <select id="sc-publish-status"><option value="DRAFT">Bản nháp (chưa hiện trên web)</option><option value="PUBLISHED">Đã xuất bản (hiện trên web)</option></select></div>
+        <div><label for="sc-priority">Ưu tiên hiển thị (số nguyên 0–100, càng lớn càng lên trước)</label>
+          <input id="sc-priority" type="number" step="1" min="0" max="100" inputmode="numeric" placeholder="0"></div>
+        <div><label for="sc-country">Quốc gia</label><input id="sc-country" placeholder="Úc"></div>
+        <div><label for="sc-city">Thành phố</label><input id="sc-city" placeholder="Sydney"></div>
+        <div class="full"><label for="sc-scholarship">Học bổng *</label><input id="sc-scholarship" required placeholder="Ví dụ: Học bổng lên đến 50% học phí"></div>
+        <div><label for="sc-value">Giá trị % (nếu có)</label><input id="sc-value" inputmode="numeric" placeholder="50"></div>
+        <div><label for="sc-level">Bậc học</label>
+          <select id="sc-level"><option value="">Chưa chọn</option><option>Bachelor</option><option>Master</option><option>Bachelor Master</option></select></div>
+        <div><label for="sc-intake">Kỳ nhập học</label><input id="sc-intake" placeholder="Chuẩn bị hồ sơ kỳ 7/2027"></div>
+        <div><label for="sc-deadline-type">Loại hạn nộp</label>
+          <select id="sc-deadline-type"><option value="UNKNOWN">Chưa công bố (UNKNOWN)</option><option value="FIXED">Ngày cố định (FIXED)</option><option value="ROLLING">Xét liên tục (ROLLING)</option></select></div>
+        <div><label for="sc-deadline">Hạn nộp (bắt buộc nếu FIXED và xuất bản)</label><input id="sc-deadline" placeholder="01/02/2027"></div>
+        <div><label for="sc-image">Ảnh campus (link)</label><input id="sc-image" placeholder="https://… hoặc upload ở mục Ảnh"></div>
+        <div><label for="sc-logo">Logo trường (link)</label><input id="sc-logo" placeholder="https://… hoặc upload ở mục Ảnh"></div>
+        <div class="full"><label for="sc-details">Chi tiết / điều kiện</label><textarea id="sc-details" placeholder="Điều kiện chính, cách xét, lưu ý…"></textarea></div>
+        <div class="full"><label for="sc-source">Link nguồn chính thức (bắt buộc khi xuất bản)</label><input id="sc-source" placeholder="https://…"></div>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" data-save-mode="DRAFT" data-form="school-form">Lưu nháp</button><button class="btn" type="button" id="sc-preview-btn">Xem trước</button><button class="btn primary" type="submit" data-publish="1">Đăng học bổng</button>
+        <button class="btn" type="button" id="sc-new">Thêm trường mới</button>
+      </div>
+      <p class="status" id="sc-status-msg" role="status"></p>
+    </form>
+    <div class="list">
+      <h2>Danh sách trường</h2>
+      <input class="search" id="sc-search" type="search" placeholder="Tìm trường để sửa… ví dụ: Massey" style="margin-top:12px">
+      <div id="school-list"></div>
+    </div>
+  </section>
+
+  <!-- ẢNH -->
+  <section class="panel" id="panel-images">
+    <h2>Upload ảnh</h2>
+    <p class="hint">Chỉ nhận JPEG/PNG/WebP (SVG/HTML bị chặn). Ảnh luôn được vẽ lại qua canvas để loại EXIF, nén/scale tới dưới 1,95MB trước khi upload. Alt text bắt buộc. Ảnh sự kiện tự cắt 1600×900, campus 1200×675, logo tối đa 600px giữ trong suốt. Ảnh xuất từ Canva Pro (PNG/JPG 16:9) nhận trực tiếp. Upload xong copy link hoặc gắn thẳng vào mẫu.</p>
+    <div class="grid">
+      <div><label for="img-kind">Loại ảnh</label>
+        <select id="img-kind"><option value="event">Ảnh sự kiện</option><option value="campus">Ảnh campus trường</option><option value="logo">Logo trường</option></select></div>
+      <div><label for="img-file">Chọn ảnh từ máy</label><input id="img-file" type="file" accept="image/jpeg,image/png,image/webp"></div>
+      <div class="full"><label for="img-alt">Alt text (mô tả ảnh) *</label>
+        <input id="img-alt" required maxlength="180" placeholder="Ví dụ: Khuôn viên trường tại Sydney nhìn từ cổng chính"></div>
+    </div>
+    <img class="preview" id="img-preview" alt="" hidden>
+    <div class="actions"><button class="btn blue" type="button" id="img-upload">Upload ảnh</button></div>
+    <p class="status" id="img-status" role="status"></p>
+    <div id="img-result" hidden>
+      <label for="img-url">Link ảnh</label>
+      <input id="img-url" readonly>
+      <div class="actions">
+        <button class="btn small" type="button" id="img-copy">Copy link</button>
+        <button class="btn small" type="button" data-apply="ev-image">Gắn vào sự kiện</button>
+        <button class="btn small" type="button" data-apply="sc-image">Gắn vào ảnh campus</button>
+        <button class="btn small" type="button" data-apply="sc-logo">Gắn vào logo</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="preview-modal" role="dialog" aria-modal="true"><div class="modal-card"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Xem trước</h2><button class="btn small" id="preview-close" type="button">Đóng</button></div><div id="preview-body"></div></div></div><div class="toast" id="undo-toast"><span id="undo-text"></span><button id="undo-btn" type="button">Hoàn tác</button></div>
+<script>
+'use strict';
+var $ = function (id) { return document.getElementById(id); };
+var state = { events: [], scholarships: [] };
+
+/* ===== CẤU HÌNH: parent điền sau khi tạo OAuth Client ID + deploy API ===== */
+var GOOGLE_CLIENT_ID = '980710523267-mth1e0vi9vbl6leukjpgvsinlpd5bufc.apps.googleusercontent.com';      // OAuth Client ID (Web) — origin nguyennhatdang.github.io
+var ADMIN_API_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzRizTV5t-2iigZZL5QvMMEG4Fr7oVeGD6id_9dadeVOBi2oThEQcPef7PzC47gPMas9w/exec';    // URL /exec của admin/Code.gs
+var idToken = sessionStorage.getItem('sw-admin-id-token') || '';
+
+var MOCK = !GOOGLE_CLIENT_ID || !ADMIN_API_ENDPOINT;
+
+/* ===== clientReqId ổn định cho mỗi lần submit + chống double-submit =====
+   Mỗi write action mang clientReqId để server/mock dedupe khi retry.
+   ID được giữ nguyên nếu submit lỗi và bấm lại (không sửa form);
+   sửa form thì ID cũ bị hủy, lưu thành công thì lần sau cấp ID mới. */
+function newClientReqId() {
+  if (window.crypto && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
+  if (window.crypto && crypto.getRandomValues) {
+    var b = new Uint8Array(16); crypto.getRandomValues(b);
+    b[6] = (b[6] & 0x0f) | 0x40; b[8] = (b[8] & 0x3f) | 0x80;
+    var h = Array.from(b, function (x) { return x.toString(16).padStart(2, '0'); }).join('');
+    return h.slice(0, 8) + '-' + h.slice(8, 12) + '-' + h.slice(12, 16) + '-' + h.slice(16, 20) + '-' + h.slice(20);
+  }
+  return 'req-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12);
+}
+var WRITE_ACTIONS = { saveEvent: 1, deleteEvent: 1, restoreEvent: 1, saveScholarship: 1, deleteScholarship: 1, restoreScholarship: 1, uploadImage: 1 };
+var inFlightSubmits = {};   /* key -> clientReqId đang chạy */
+var pendingReqIds = {};     /* key -> clientReqId giữ cho lần retry cùng nội dung */
+function beginWrite(key) {
+  if (inFlightSubmits[key]) return null; /* đang submit: chặn double-submit */
+  var id = pendingReqIds[key] || (pendingReqIds[key] = newClientReqId());
+  inFlightSubmits[key] = id;
+  return id;
+}
+function endWrite(key, ok) {
+  delete inFlightSubmits[key];
+  if (ok) delete pendingReqIds[key]; /* lỗi: giữ ID để retry dedupe được */
+}
+function invalidateReqId(key) { if (!inFlightSubmits[key]) delete pendingReqIds[key]; }
+function setBusy(formId, busy) {
+  var form = $(formId); if (!form) return;
+  form.setAttribute('aria-busy', busy ? 'true' : 'false');
+  form.querySelectorAll('button[type="submit"]').forEach(function (b) { b.disabled = busy; });
+}
+var mockEvents = [
+  {id:'ev-mau-1',title:'Hội thảo du học Úc & New Zealand 2027',publishStatus:'PUBLISHED',visible:true,startAt:'2027-01-16T09:00',endAt:'2027-01-16T11:30',location:'Level 2, CirCO Building, 222 Điện Biên Phủ, TP.HCM',imageUrl:'',bannerAlt:'Hội thảo du học Úc và New Zealand tại TP.HCM',imageAlt:'Hội thảo du học Úc và New Zealand tại TP.HCM',description:'Gặp đại diện trường, tính chi phí thật và lộ trình học bổng kỳ 7/2027.',registerUrl:'',deleted:false},
+  {id:'ev-mau-2',title:'Ngày hội học bổng New Zealand (bản nháp mẫu)',publishStatus:'DRAFT',visible:false,startAt:'2026-12-12T09:00',endAt:'2026-12-12T11:00',location:'TP.HCM',imageUrl:'',bannerAlt:'',imageAlt:'',description:'Sự kiện mẫu dạng bản nháp, chưa hiện trên web.',registerUrl:'',deleted:false}
+];
+var mockSchools = [
+  {row:2,id:'wsu',slug:'wsu',name:'Western Sydney University',short:'WSU',country:'Úc',city:'Sydney',scholarship:'Học bổng lên đến 50% học phí',valuePercent:'50',level:'Bachelor Master',intake:'Chuẩn bị hồ sơ kỳ 7/2027',deadlineType:'UNKNOWN',deadline:'',priority:10,publishStatus:'PUBLISHED',visible:true,details:'',imageUrl:'',logoUrl:'',sourceUrl:'',deleted:false},
+  {row:3,id:'massey',slug:'massey',name:'Massey University',short:'Massey',country:'New Zealand',city:'Palmerston North',scholarship:'UG NZ$15.000 · PG NZ$10.000',valuePercent:'',level:'Bachelor Master',intake:'Chuẩn bị hồ sơ kỳ 7/2027',deadlineType:'ROLLING',deadline:'',priority:5,publishStatus:'PUBLISHED',visible:true,details:'',imageUrl:'',logoUrl:'',sourceUrl:'',deleted:false},
+  {row:4,id:'mau-an',slug:'mau-an',name:'Trường mẫu đang là bản nháp',short:'',country:'Anh',city:'London',scholarship:'Học bổng mẫu £3,000',valuePercent:'',level:'Master',intake:'Nhập học năm 2027',deadlineType:'FIXED',deadline:'01/02/2027',priority:0,publishStatus:'DRAFT',visible:false,details:'',imageUrl:'',logoUrl:'',sourceUrl:'',deleted:false}
+];
+var mockSeenReqIds = {}; /* clientReqId -> kết quả đã xử lý (dedupe retry/double-submit) */
+function mockClone(x) { return JSON.parse(JSON.stringify(x)); }
+function mockRun(action, payload) {
+  return new Promise(function (resolve) { setTimeout(function () {
+    var reqId = payload && payload.clientReqId;
+    if (WRITE_ACTIONS[action] && reqId && mockSeenReqIds[reqId]) {
+      resolve(mockClone(mockSeenReqIds[reqId])); return; /* đã xử lý: trả kết quả cũ, không áp dụng lại */
+    }
+    var result = null;
+    if (action === 'getAdminData') result = {ok:true,email:'xem-thu-local (chưa nối API)',events:mockClone(mockEvents),scholarships:mockClone(mockSchools)};
+    else if (action === 'saveEvent') {
+      payload.id = payload.id || 'ev-' + Date.now();
+      payload.publishStatus = payload.publishStatus === 'PUBLISHED' ? 'PUBLISHED' : 'DRAFT';
+      payload.visible = payload.publishStatus === 'PUBLISHED';
+      payload.bannerAlt = payload.bannerAlt || payload.imageAlt || '';
+      payload.imageAlt = payload.imageAlt || payload.bannerAlt;
+      payload.deleted = false;
+      var i = mockEvents.findIndex(function (e) { return e.id === payload.id; });
+      if (i >= 0) mockEvents[i] = payload; else mockEvents.unshift(payload);
+      result = {ok:true,id:payload.id,events:mockClone(mockEvents)};
+    }
+    else if (action === 'deleteEvent') { /* xóa mềm: giữ dữ liệu, chỉ đánh dấu deleted + về DRAFT */
+      mockEvents.forEach(function (e) { if (e.id === payload.id) { e.deleted = true; e.publishStatus = 'DRAFT'; e.visible = false; } });
+      result = {ok:true,id:payload.id,events:mockClone(mockEvents)};
+    }
+    else if (action === 'restoreEvent') { mockEvents.forEach(function(e){if(e.id===payload.id){e.deleted=false;e.publishStatus='DRAFT';e.visible=false;}}); result={ok:true,id:payload.id,events:mockClone(mockEvents)}; }
+    else if (action === 'restoreScholarship') { mockSchools.forEach(function(x){if(x.row===payload.row||x.slug===payload.slug){x.deleted=false;x.publishStatus='DRAFT';x.visible=false;}}); result={ok:true,row:payload.row,scholarships:mockClone(mockSchools)}; }
+    else if (action === 'saveScholarship') {
+      var existing = mockSchools.filter(function (x) { return x.row === payload.row; })[0];
+      payload.slug = (existing && existing.slug) || payload.slug || payload.id ||
+        String(payload.name || 'truong').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      payload.id = payload.slug;
+      payload.publishStatus = payload.publishStatus === 'PUBLISHED' ? 'PUBLISHED' : 'DRAFT';
+      payload.visible = payload.publishStatus === 'PUBLISHED';
+      payload.priority = parseInt(payload.priority, 10) || 0;
+      payload.deadlineType = ['FIXED', 'ROLLING', 'UNKNOWN'].indexOf(payload.deadlineType) >= 0 ? payload.deadlineType : 'UNKNOWN';
+      if (payload.deadlineType !== 'FIXED') payload.deadline = '';
+      payload.deleted = false;
+      if (!payload.row) payload.row = mockSchools.reduce(function (m, x) { return Math.max(m, x.row || 1); }, 1) + 1;
+      var j = mockSchools.findIndex(function (x) { return x.row === payload.row; });
+      if (j >= 0) mockSchools[j] = payload; else mockSchools.unshift(payload);
+      result = {ok:true,id:payload.id,slug:payload.slug,row:payload.row,scholarships:mockClone(mockSchools)};
+    }
+    else if (action === 'deleteScholarship') { /* xóa mềm học bổng */
+      mockSchools.forEach(function (x) {
+        if (x.row === payload.row || (payload.slug && x.slug === payload.slug)) { x.deleted = true; x.publishStatus = 'DRAFT'; x.visible = false; }
+      });
+      result = {ok:true,row:payload.row,slug:payload.slug,scholarships:mockClone(mockSchools)};
+    }
+    else if (action === 'uploadImage') result = {ok:true,id:'local-' + (reqId || Date.now()),name:payload.name,url:payload.dataUrl,alt:payload.alt,width:payload.width,height:payload.height,mime:payload.mime,mimeType:payload.mimeType || payload.mime,sizeBytes:payload.sizeBytes};
+    if (WRITE_ACTIONS[action] && reqId && result) mockSeenReqIds[reqId] = mockClone(result);
+    resolve(result);
+  }, 60); });
+}
+
+/* Gọi Apps Script API: POST text/plain tránh CORS preflight, token xác thực phía server. */
+var inFlightWrites = {}; /* action:clientReqId -> Promise đang chạy */
+function run(action, payload) {
+  payload = payload || {};
+  if (WRITE_ACTIONS[action] && !payload.clientReqId) payload.clientReqId = newClientReqId();
+  var flightKey = WRITE_ACTIONS[action] ? action + ':' + payload.clientReqId : '';
+  if (flightKey && inFlightWrites[flightKey]) return inFlightWrites[flightKey]; /* double-submit cùng ID: dùng chung 1 request */
+  var promise;
+  if (MOCK) promise = mockRun(action, payload);
+  else if (!idToken) promise = Promise.reject(new Error('Chưa đăng nhập.'));
+  else promise = fetch(ADMIN_API_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify({ action: action, idToken: idToken, clientReqId: payload.clientReqId || '', payload: payload })
+  }).then(function (res) { return res.json(); }).then(function (data) {
+    if (!data || data.ok === false) {
+      var err = new Error((data && data.error) || 'API lỗi.');
+      if (/đăng nhập|hết hạn|quyền/i.test(err.message)) showLogin(err.message);
+      throw err;
+    }
+    return data;
+  });
+  if (flightKey) {
+    inFlightWrites[flightKey] = promise;
+    promise.then(function () { delete inFlightWrites[flightKey]; }, function () { delete inFlightWrites[flightKey]; });
+  }
+  return promise;
+}
+
+function showLogin(message) {
+  idToken = ''; sessionStorage.removeItem('sw-admin-id-token');
+  $('admin-main').hidden = true; $('login-gate').hidden = false;
+  if (message) { var el = $('login-status'); el.textContent = message; el.className = 'status err'; }
+}
+function onGoogleCredential(response) {
+  idToken = response.credential;
+  sessionStorage.setItem('sw-admin-id-token', idToken);
+  loadData();
+}
+function initLogin() {
+  if (MOCK) { $('login-gate').hidden = true; $('admin-main').hidden = false; loadData(); return; }
+  if (idToken) { loadData(); return; }
+  var wait = setInterval(function () {
+    if (window.google && google.accounts && google.accounts.id) {
+      clearInterval(wait);
+      google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: onGoogleCredential });
+      google.accounts.id.renderButton($('gis-button'), { theme: 'outline', size: 'large', text: 'signin_with', locale: 'vi' });
+    }
+  }, 200);
+}
+
+function msg(id, text, kind) { var el = $(id); el.textContent = text || ''; el.className = 'status ' + (kind || ''); }
+function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+/* Giờ sự kiện nhập theo Asia/Ho_Chi_Minh (UTC+7, không DST).
+   Chuỗi datetime-local không có múi giờ được hiểu là giờ Việt Nam. */
+function parseVnDateTime(v) {
+  if (!v) return null;
+  var raw = String(v).trim();
+  var d = /(?:Z|[+-]\d{2}:?\d{2})$/i.test(raw) ? new Date(raw) : new Date(raw + '+07:00');
+  return isNaN(d) ? null : d;
+}
+function fmtDate(v) {
+  if (!v) return '';
+  var d = parseVnDateTime(v);
+  if (!d) return v;
+  return d.toLocaleString('vi-VN', {timeZone:'Asia/Ho_Chi_Minh',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+}
+/* Trạng thái hiển thị LUÔN suy ra từ endAt (thiếu endAt thì tạm theo startAt).
+   Không còn override chọn tay quyết định việc hiện trên web. */
+function eventStatus(ev) {
+  var end = parseVnDateTime(ev && ev.endAt);
+  if (end) return end < new Date() ? 'past' : 'upcoming';
+  var start = parseVnDateTime(ev && ev.startAt);
+  if (start) return start < new Date() ? 'past' : 'upcoming';
+  return 'upcoming';
+}
+function publishStatusOf(item) {
+  if (item && (item.publishStatus === 'PUBLISHED' || item.publishStatus === 'DRAFT')) return item.publishStatus;
+  return item && item.visible ? 'PUBLISHED' : 'DRAFT'; /* tương thích dữ liệu cũ chỉ có visible */
+}
+
+/* Tabs */
+document.querySelectorAll('nav.tabs button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    document.querySelectorAll('nav.tabs button').forEach(function (b) { b.classList.toggle('active', b === btn); });
+    document.querySelectorAll('section.panel').forEach(function (p) { p.classList.toggle('active', p.id === 'panel-' + btn.dataset.tab); });
+  });
+});
+function openTab(name) { document.querySelector('nav.tabs button[data-tab="' + name + '"]').click(); }
+
+/* Sự kiện */
+function renderEvents() {
+  var box = $('event-list');
+  var rows = state.events.filter(function (ev) { return ev && !ev.deleted && !ev.deletedAt; });
+  if (!rows.length) { box.innerHTML = '<p class="hint">Chưa có sự kiện nào. Điền mẫu ở trên để thêm sự kiện đầu tiên.</p>'; return; }
+  box.innerHTML = rows.map(function (ev) {
+    var st = eventStatus(ev);
+    var published = publishStatusOf(ev) === 'PUBLISHED';
+    return '<div class="item">' +
+      (ev.imageUrl ? '<img src="' + esc(ev.imageUrl) + '" alt="' + esc(ev.bannerAlt || ev.imageAlt || '') + '">' : '') +
+      '<div class="grow"><b>' + esc(ev.title) + '</b><span>' + esc(fmtDate(ev.startAt)) +
+      (ev.location ? ' · ' + esc(ev.location) : '') + '</span><br>' +
+      '<span class="badge' + (published ? '' : ' off') + '">' + (published ? 'Đã xuất bản' : 'Bản nháp') + '</span> ' +
+      '<span class="badge' + (st === 'past' ? ' past' : '') + '">' + (st === 'past' ? 'Đã diễn ra' : 'Sắp tới') + '</span></div>' +
+      '<button class="btn small" type="button" data-edit-event="' + esc(ev.id) + '">Sửa</button>' +
+      '<button class="btn small danger" type="button" data-delete-event="' + esc(ev.id) + '">Xóa mềm</button></div>';
+  }).join('');
+  box.querySelectorAll('[data-edit-event]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var ev = state.events.filter(function (e) { return e.id === b.dataset.editEvent; })[0];
+      if (!ev) return;
+      $('ev-id').value = ev.id; $('event-form').dataset.updatedAt = ev.updatedAt || ''; $('ev-title').value = ev.title || '';
+      $('ev-start').value = (ev.startAt || '').slice(0, 16); $('ev-end').value = (ev.endAt || '').slice(0, 16);
+      $('ev-publish-status').value = publishStatusOf(ev); $('ev-location').value = ev.location || '';
+      $('ev-image').value = ev.imageUrl || ''; $('ev-banner-alt').value = ev.bannerAlt || ev.imageAlt || '';
+      $('ev-desc').value = ev.description || ''; $('ev-register').value = ev.registerUrl || '';
+      invalidateReqId('saveEvent');
+      updateEventPreview(); updateDerivedEventStatus(); window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  });
+  box.querySelectorAll('[data-delete-event]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!confirm('Xóa mềm sự kiện này? Sự kiện sẽ ẩn khỏi web nhưng dữ liệu vẫn được giữ lại để khôi phục.')) return;
+      var key = 'deleteEvent:' + b.dataset.deleteEvent;
+      var reqId = beginWrite(key);
+      if (!reqId) return; /* đang xóa: chặn double-submit */
+      b.disabled = true;
+      run('deleteEvent', {id: b.dataset.deleteEvent, clientReqId: reqId}).then(function (res) {
+        endWrite(key, true);
+        state.events = res.events; renderEvents(); renderOverview();
+        msg('ev-status-msg', 'Đã xóa mềm sự kiện.', 'ok'); showUndo('Đã xóa sự kiện', function(){ run('restoreEvent',{id:b.dataset.deleteEvent}).then(function(r){state.events=r.events;renderEvents();renderOverview();}); });
+      }).catch(function (e) { endWrite(key, false); b.disabled = false; msg('ev-status-msg', e.message, 'err'); });
+    });
+  });
+}
+function updateEventPreview() {
+  var url = $('ev-image').value.trim(), img = $('ev-preview');
+  img.hidden = !url; if (url) img.src = url;
+}
+$('ev-image').addEventListener('input', updateEventPreview);
+function updateDerivedEventStatus() {
+  var published = $('ev-publish-status').value === 'PUBLISHED';
+  $('ev-banner-alt').required = published;
+  $('ev-end').required = published;
+  var end = parseVnDateTime($('ev-end').value);
+  $('ev-derived-status').value = end
+    ? (end < new Date() ? 'Đã diễn ra' : 'Sắp tới') + ' (theo giờ kết thúc, Asia/Ho_Chi_Minh)'
+    : 'Chưa có giờ kết thúc';
+}
+['ev-start', 'ev-end', 'ev-publish-status'].forEach(function (id) {
+  $(id).addEventListener('input', updateDerivedEventStatus);
+  $(id).addEventListener('change', updateDerivedEventStatus);
+});
+$('event-form').addEventListener('input', function () { invalidateReqId('saveEvent'); });
+$('ev-new').addEventListener('click', function () {
+  $('event-form').reset(); $('ev-id').value = ''; $('ev-publish-status').value = 'DRAFT';
+  invalidateReqId('saveEvent');
+  updateEventPreview(); updateDerivedEventStatus(); msg('ev-status-msg', '');
+});
+$('event-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var publishStatus = $('ev-publish-status').value === 'PUBLISHED' ? 'PUBLISHED' : 'DRAFT';
+  var startAt = $('ev-start').value, endAt = $('ev-end').value;
+  var bannerAlt = $('ev-banner-alt').value.trim();
+  var start = parseVnDateTime(startAt), end = parseVnDateTime(endAt);
+  if (publishStatus === 'PUBLISHED' && !$('ev-image').value.trim()) {
+    msg('ev-status-msg', 'Khi xuất bản, bắt buộc có ảnh banner sự kiện.', 'err');
+    $('ev-image').focus(); return;
+  }
+  if (publishStatus === 'PUBLISHED' && bannerAlt.length < 3) {
+    msg('ev-status-msg', 'Khi xuất bản, bắt buộc nhập mô tả ảnh sự kiện (bannerAlt, từ 3 ký tự).', 'err');
+    $('ev-banner-alt').focus(); return;
+  }
+  if (publishStatus === 'PUBLISHED' && !endAt) {
+    msg('ev-status-msg', 'Khi xuất bản, bắt buộc nhập ngày giờ kết thúc.', 'err');
+    $('ev-end').focus(); return;
+  }
+  if (endAt && (!start || !end || end <= start)) {
+    msg('ev-status-msg', 'Giờ kết thúc phải sau giờ bắt đầu.', 'err');
+    $('ev-end').focus(); return;
+  }
+  var reqId = beginWrite('saveEvent');
+  if (!reqId) return; /* đang lưu: chặn double-submit */
+  setBusy('event-form', true);
+  msg('ev-status-msg', 'Đang lưu…');
+  run('saveEvent', {
+    id: $('ev-id').value, title: $('ev-title').value, startAt: startAt, endAt: endAt,
+    publishStatus: publishStatus,
+    visible: publishStatus === 'PUBLISHED', /* tương thích schema cũ */
+    statusOverride: 'auto', /* trung hòa override cũ nếu backend merge: trạng thái luôn suy ra từ endAt */
+    location: $('ev-location').value, imageUrl: $('ev-image').value,
+    bannerAlt: bannerAlt, imageAlt: bannerAlt,
+    description: $('ev-desc').value, registerUrl: $('ev-register').value,
+    expectedUpdatedAt: $('event-form').dataset.updatedAt || '', clientReqId: reqId
+  }).then(function (res) {
+    endWrite('saveEvent', true);
+    state.events = res.events; $('ev-id').value = res.id; renderEvents();
+    msg('ev-status-msg', publishStatus === 'PUBLISHED'
+      ? 'Đã lưu và xuất bản. Sự kiện sẽ hiện trên web chính.'
+      : 'Đã lưu bản nháp. Sự kiện chưa hiện trên web chính.', 'ok');
+  }).catch(function (err) {
+    endWrite('saveEvent', false);
+    msg('ev-status-msg', conflictMessage(err), 'err');
+  }).then(function () { setBusy('event-form', false); });
+});
+updateDerivedEventStatus();
+
+/* Học bổng */
+function deadlineLabel(s) {
+  if (s.deadlineType === 'ROLLING') return 'Hạn nộp: xét liên tục';
+  if (s.deadlineType === 'FIXED') return 'Hạn nộp: ' + (s.deadline || 'chưa nhập');
+  return s.deadline ? 'Hạn nộp: ' + s.deadline : 'Hạn nộp: chưa công bố';
+}
+function renderSchools() {
+  var q = $('sc-search').value.trim().toLowerCase();
+  var live = state.scholarships.filter(function (s) { return s && !s.deleted && !s.deletedAt; });
+  var rows = live.filter(function (s) {
+    return !q || (s.name + ' ' + (s.short || '') + ' ' + (s.slug || s.id || '') + ' ' + s.country).toLowerCase().indexOf(q) >= 0;
+  }).sort(function (a, b) { return (parseInt(b.priority, 10) || 0) - (parseInt(a.priority, 10) || 0); }).slice(0, 60);
+  var box = $('school-list');
+  if (!rows.length) { box.innerHTML = '<p class="hint">Không tìm thấy trường nào.</p>'; return; }
+  box.innerHTML = rows.map(function (s) {
+    var published = publishStatusOf(s) === 'PUBLISHED';
+    return '<div class="item"><div class="grow"><b>' + esc(s.name) + '</b><span>' +
+      esc([s.city, s.country].filter(Boolean).join(', ')) + ' · ' + esc(s.scholarship) + '</span><br>' +
+      '<span class="badge' + (published ? '' : ' off') + '">' + (published ? 'Đã xuất bản' : 'Bản nháp') + '</span> ' +
+      '<span class="badge">Ưu tiên ' + esc(parseInt(s.priority, 10) || 0) + '</span> ' +
+      '<span>' + esc(deadlineLabel(s)) + (s.slug || s.id ? ' · slug: ' + esc(s.slug || s.id) : '') + '</span></div>' +
+      '<button class="btn small" type="button" data-edit-school="' + s.row + '">Sửa</button>' +
+      '<button class="btn small danger" type="button" data-delete-school="' + s.row + '">Xóa mềm</button></div>';
+  }).join('') + (live.length > rows.length && !q
+    ? '<p class="hint">Đang hiện 60 trường đầu theo ưu tiên. Gõ tên vào ô tìm để sửa trường khác. Tổng ' + live.length + ' dòng.</p>' : '');
+  box.querySelectorAll('[data-edit-school]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var s = state.scholarships.filter(function (x) { return String(x.row) === b.dataset.editSchool; })[0];
+      if (!s) return;
+      $('sc-row').value = s.row; $('school-form').dataset.updatedAt = s.updatedAt || ''; $('sc-id').value = s.id || s.slug || ''; $('sc-name').value = s.name || '';
+      $('sc-short').value = s.short || ''; $('sc-country').value = s.country || ''; $('sc-city').value = s.city || '';
+      var slug = s.slug || s.id || '';
+      $('sc-slug').value = slug; $('sc-slug').readOnly = !!slug; /* slug đã có thì khóa, tránh vỡ link/ảnh */
+      $('sc-publish-status').value = publishStatusOf(s);
+      $('sc-priority').value = parseInt(s.priority, 10) || 0;
+      $('sc-scholarship').value = s.scholarship || ''; $('sc-value').value = s.valuePercent || '';
+      $('sc-level').value = s.level || ''; $('sc-intake').value = s.intake || '';
+      $('sc-deadline-type').value = ['FIXED', 'ROLLING', 'UNKNOWN'].indexOf(s.deadlineType) >= 0
+        ? s.deadlineType : (s.deadline ? 'FIXED' : 'UNKNOWN');
+      $('sc-deadline').value = s.deadline || '';
+      $('sc-image').value = s.imageUrl || ''; $('sc-logo').value = s.logoUrl || '';
+      $('sc-details').value = s.details || ''; $('sc-source').value = s.sourceUrl || '';
+      invalidateReqId('saveScholarship');
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  });
+  box.querySelectorAll('[data-delete-school]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var s = state.scholarships.filter(function (x) { return String(x.row) === b.dataset.deleteSchool; })[0];
+      if (!s) return;
+      if (!confirm('Xóa mềm "' + s.name + '"? Trường sẽ ẩn khỏi web nhưng dữ liệu vẫn được giữ lại để khôi phục.')) return;
+      var key = 'deleteScholarship:' + s.row;
+      var reqId = beginWrite(key);
+      if (!reqId) return;
+      b.disabled = true;
+      run('deleteScholarship', {row: s.row, slug: s.slug || s.id || '', id: s.id || s.slug || '', clientReqId: reqId}).then(function (res) {
+        endWrite(key, true);
+        state.scholarships = res.scholarships; renderOverview();
+        if (String($('sc-row').value) === String(s.row)) $('sc-new').click();
+        renderSchools();
+        msg('sc-status-msg', 'Đã xóa mềm "' + s.name + '".', 'ok'); showUndo('Đã xóa '+s.name, function(){ run('restoreScholarship',{row:s.row,slug:s.slug||s.id,id:s.id||s.slug}).then(function(r){state.scholarships=r.scholarships;renderSchools();renderOverview();}); });
+      }).catch(function (e) { endWrite(key, false); b.disabled = false; msg('sc-status-msg', e.message, 'err'); });
+    });
+  });
+}
+$('sc-search').addEventListener('input', renderSchools);
+$('school-form').addEventListener('input', function () { invalidateReqId('saveScholarship'); });
+$('sc-new').addEventListener('click', function () {
+  $('school-form').reset(); $('sc-row').value = ''; $('sc-id').value = '';
+  $('sc-slug').value = ''; $('sc-slug').readOnly = false;
+  $('sc-publish-status').value = 'DRAFT'; $('sc-priority').value = 0; $('sc-deadline-type').value = 'UNKNOWN';
+  invalidateReqId('saveScholarship');
+  msg('sc-status-msg', '');
+});
+$('school-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var publishStatus = $('sc-publish-status').value === 'PUBLISHED' ? 'PUBLISHED' : 'DRAFT';
+  var priorityRaw = $('sc-priority').value.trim();
+  var priority = priorityRaw === '' ? 0 : Number(priorityRaw);
+  if (!Number.isInteger(priority) || priority < 0 || priority > 100) {
+    msg('sc-status-msg', 'Ưu tiên phải là số nguyên từ 0 đến 100.', 'err'); $('sc-priority').focus(); return;
+  }
+  var deadlineType = $('sc-deadline-type').value;
+  if (['FIXED', 'ROLLING', 'UNKNOWN'].indexOf(deadlineType) < 0) deadlineType = 'UNKNOWN';
+  var deadline = deadlineType === 'FIXED' ? $('sc-deadline').value.trim() : '';
+  if (publishStatus === 'PUBLISHED' && deadlineType === 'FIXED' && !deadline) {
+    msg('sc-status-msg', 'Xuất bản với hạn FIXED bắt buộc nhập ngày hạn nộp.', 'err'); $('sc-deadline').focus(); return;
+  }
+  if (publishStatus === 'PUBLISHED' && !$('sc-source').value.trim()) {
+    msg('sc-status-msg', 'Xuất bản học bổng bắt buộc có link nguồn chính thức.', 'err'); $('sc-source').focus(); return;
+  }
+  var slug = $('sc-slug').value.trim();
+  var reqId = beginWrite('saveScholarship');
+  if (!reqId) return;
+  setBusy('school-form', true);
+  msg('sc-status-msg', 'Đang lưu…');
+  run('saveScholarship', {
+    row: Number($('sc-row').value) || 0, id: slug || $('sc-id').value, slug: slug,
+    name: $('sc-name').value,
+    short: $('sc-short').value, country: $('sc-country').value, city: $('sc-city').value,
+    scholarship: $('sc-scholarship').value, valuePercent: $('sc-value').value,
+    level: $('sc-level').value, intake: $('sc-intake').value,
+    deadlineType: deadlineType, deadline: deadline,
+    priority: priority, publishStatus: publishStatus,
+    visible: publishStatus === 'PUBLISHED', /* tương thích schema cũ */
+    imageUrl: $('sc-image').value, logoUrl: $('sc-logo').value,
+    details: $('sc-details').value, sourceUrl: $('sc-source').value,
+    expectedUpdatedAt: $('school-form').dataset.updatedAt || '', clientReqId: reqId
+  }).then(function (res) {
+    endWrite('saveScholarship', true);
+    state.scholarships = res.scholarships;
+    if (res.row) $('sc-row').value = res.row;
+    if (res.slug || res.id) {
+      $('sc-slug').value = res.slug || res.id; $('sc-slug').readOnly = true; $('sc-id').value = res.id || res.slug;
+    }
+    renderSchools();
+    msg('sc-status-msg', publishStatus === 'PUBLISHED'
+      ? 'Đã lưu và xuất bản vào Sheet. Web chính cập nhật trong tối đa 5 phút.'
+      : 'Đã lưu bản nháp vào Sheet. Trường chưa hiện trên web chính.', 'ok');
+  }).catch(function (err) {
+    endWrite('saveScholarship', false);
+    msg('sc-status-msg', conflictMessage(err), 'err');
+  }).then(function () { setBusy('school-form', false); });
+});
+
+/* ===== Ảnh: chỉ JPEG/PNG/WebP, luôn vẽ lại canvas (strip EXIF), nén lặp < 1,95MB ===== */
+var pendingImage = null;
+var IMAGE_TARGET_BYTES = 1940000; /* mục tiêu an toàn < 1,95MB (giới hạn cứng 2MB sau nén) */
+var IMAGE_MAX_BYTES = 2000000;
+var ALLOWED_IMAGE_TYPES = { 'image/jpeg': 1, 'image/png': 1, 'image/webp': 1 };
+
+function sniffImageType(bytes) {
+  if (bytes.length >= 3 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return 'image/jpeg';
+  if (bytes.length >= 8 && bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47) return 'image/png';
+  if (bytes.length >= 12 && String.fromCharCode(bytes[0], bytes[1], bytes[2], bytes[3]) === 'RIFF' &&
+      String.fromCharCode(bytes[8], bytes[9], bytes[10], bytes[11]) === 'WEBP') return 'image/webp';
+  return ''; /* SVG/HTML/file đổi đuôi đều rơi vào đây */
+}
+function canvasToBlob(canvas, type, quality) {
+  return new Promise(function (resolve) { canvas.toBlob(resolve, type, quality); });
+}
+function blobToDataUrl(blob) {
+  return new Promise(function (resolve, reject) {
+    var r = new FileReader();
+    r.onload = function () { resolve(r.result); };
+    r.onerror = reject;
+    r.readAsDataURL(blob);
+  });
+}
+/* Vẽ lại từ ảnh gốc ở kích thước w×h rồi encode. Logo không tô nền để giữ trong suốt;
+   ảnh sự kiện/campus tô nền trắng phòng khi nguồn PNG có alpha mà phải fallback JPEG. */
+function encodeResized(img, w, h, kind, type, quality) {
+  var canvas = document.createElement('canvas');
+  canvas.width = w; canvas.height = h;
+  var ctx = canvas.getContext('2d');
+  if (kind !== 'logo') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
+  var iw=img.naturalWidth||img.width, ih=img.naturalHeight||img.height, target=w/h, srcRatio=iw/ih, sw=iw, sh=ih, sx=0, sy=0; if(kind!=='logo'){ if(srcRatio>target){sw=ih*target;sx=(iw-sw)/2;}else{sh=iw/target;sy=(ih-sh)/2;} } ctx.drawImage(img,sx,sy,sw,sh,0,0,w,h);
+  return canvasToBlob(canvas, type, quality);
+}
+/* Nén/scale lặp: giảm quality trước, chưa đủ thì scale nhỏ dần, tới khi ≤ mục tiêu.
+   Logo: WebP (giữ alpha) -> PNG nếu trình duyệt không encode được WebP.
+   Sự kiện/campus: WebP -> JPEG nếu WebP không hỗ trợ. */
+function compressImage(img, kind) {
+  var fixed = kind === 'event' ? [1600,900] : kind === 'campus' ? [1200,675] : null;
+  var maxSide = kind === 'logo' ? 600 : 1600;
+  var scale = fixed ? 1 : Math.min(1, maxSide / Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height));
+  var qualities = [0.88, 0.8, 0.72, 0.64, 0.56, 0.48, 0.4];
+  function attempt(currentScale, type) {
+    var w = fixed ? Math.max(1, Math.round(fixed[0] * currentScale)) : Math.max(1, Math.round((img.naturalWidth || img.width) * currentScale));
+    var h = fixed ? Math.max(1, Math.round(fixed[1] * currentScale)) : Math.max(1, Math.round((img.naturalHeight || img.height) * currentScale));
+    var chain = Promise.resolve(null);
+    var tries = type === 'image/png' ? [undefined] : qualities;
+    tries.forEach(function (q) {
+      chain = chain.then(function (best) {
+        if (best && best.blob.size <= IMAGE_TARGET_BYTES) return best;
+        return encodeResized(img, w, h, kind, type, q).then(function (blob) {
+          if (!blob) return best;
+          var out = { blob: blob, width: w, height: h, mime: blob.type };
+          return (!best || blob.size < best.blob.size) ? out : best;
+        });
+      });
+    });
+    return chain.then(function (best) {
+      if (best && best.blob.size <= IMAGE_TARGET_BYTES) return best;
+      if (Math.max(w, h) <= 320) return best; /* đã scale tới sàn, trả bản nhỏ nhất */
+      return attempt(currentScale * 0.85, type).then(function (smaller) {
+        return (smaller && (!best || smaller.blob.size < best.blob.size)) ? smaller : best;
+      });
+    });
+  }
+  var primary = 'image/webp';
+  return attempt(scale, primary).then(function (best) {
+    if (best && best.mime === 'image/webp' && best.blob.size <= IMAGE_TARGET_BYTES) return best;
+    /* WebP không encode được (blob trả về type khác) hoặc vẫn quá nặng:
+       logo fallback PNG (giữ trong suốt), sự kiện/campus fallback JPEG. */
+    var fallback = kind === 'logo' ? 'image/png' : 'image/jpeg';
+    if (best && best.mime === fallback && best.blob.size <= IMAGE_TARGET_BYTES) return best;
+    return attempt(scale, fallback).then(function (fb) {
+      if (fb && fb.blob.size <= IMAGE_TARGET_BYTES) return fb;
+      var candidates = [best, fb].filter(Boolean).sort(function (a, b) { return a.blob.size - b.blob.size; });
+      return candidates[0] || null;
+    });
+  });
+}
+function processImageFile(file) {
+  var kind = $('img-kind').value;
+  pendingImage = null;
+  $('img-upload').disabled = true;
+  if (!file) return Promise.resolve();
+  var ext = (file.name.split('.').pop() || '').toLowerCase();
+  if (!ALLOWED_IMAGE_TYPES[file.type] || ['svg', 'html', 'htm'].indexOf(ext) >= 0) {
+    msg('img-status', 'Chỉ nhận ảnh JPEG, PNG hoặc WebP. File SVG/HTML bị chặn.', 'err');
+    return Promise.resolve();
+  }
+  msg('img-status', 'Đang kiểm tra và nén ảnh…');
+  return file.slice(0, 12).arrayBuffer().then(function (buf) {
+    var sniffed = sniffImageType(new Uint8Array(buf));
+    if (!sniffed) throw new Error('Nội dung file không phải JPEG/PNG/WebP thật (SVG/HTML bị chặn).');
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      var url = URL.createObjectURL(file);
+      img.onload = function () { resolve({ img: img, url: url }); };
+      img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('Không đọc được file ảnh này.')); };
+      img.src = url;
+    });
+  }).then(function (loaded) {
+    /* Luôn vẽ lại qua canvas kể cả ảnh nhỏ: EXIF/metadata gốc không đi theo bản upload. */
+    return compressImage(loaded.img, kind).then(function (out) {
+      URL.revokeObjectURL(loaded.url);
+      if (!out || out.blob.size > IMAGE_MAX_BYTES) {
+        throw new Error('Ảnh nén xong vẫn trên 2MB. Hãy chọn ảnh nhỏ hơn.');
+      }
+      return blobToDataUrl(out.blob).then(function (dataUrl) {
+        var extOut = out.mime === 'image/png' ? 'png' : out.mime === 'image/webp' ? 'webp' : 'jpg';
+        pendingImage = {
+          name: file.name.replace(/\.[^.]+$/, '') + '.' + extOut,
+          kind: kind, dataUrl: dataUrl,
+          alt: $('img-alt').value.trim(),
+          width: out.width, height: out.height,
+          mime: out.mime, sizeBytes: out.blob.size
+        };
+        invalidateReqId('uploadImage');
+        $('img-preview').src = dataUrl; $('img-preview').hidden = false;
+        $('img-upload').disabled = false;
+        msg('img-status', 'Ảnh đã vẽ lại (đã loại EXIF) và nén còn ' + out.width + '×' + out.height +
+          ', ' + Math.round(out.blob.size / 1024) + ' KB (' + out.mime + '). Nhập alt text rồi bấm Upload ảnh.');
+      });
+    });
+  }).catch(function (err) {
+    pendingImage = null;
+    msg('img-status', err.message, 'err');
+  });
+}
+$('img-file').addEventListener('change', function () { processImageFile(this.files[0]); });
+$('img-kind').addEventListener('change', function () {
+  var file = $('img-file').files[0];
+  if (file) processImageFile(file); /* đổi loại ảnh thì nén lại theo quy tắc logo/event/campus */
+});
+$('img-alt').addEventListener('input', function () {
+  if (pendingImage) pendingImage.alt = this.value.trim();
+  invalidateReqId('uploadImage');
+});
+$('img-upload').addEventListener('click', function () {
+  if (!pendingImage) { msg('img-status', 'Hãy chọn ảnh trước.', 'err'); return; }
+  var alt = $('img-alt').value.trim();
+  if (alt.length < 3) { msg('img-status', 'Alt text bắt buộc (từ 3 ký tự): hãy mô tả ảnh trước khi upload.', 'err'); $('img-alt').focus(); return; }
+  pendingImage.alt = alt;
+  pendingImage.kind = $('img-kind').value;
+  var reqId = beginWrite('uploadImage');
+  if (!reqId) return;
+  $('img-upload').disabled = true;
+  msg('img-status', 'Đang upload…');
+  run('uploadImage', {
+    name: pendingImage.name, kind: pendingImage.kind, dataUrl: pendingImage.dataUrl,
+    alt: pendingImage.alt, width: pendingImage.width, height: pendingImage.height,
+    mime: pendingImage.mime, mimeType: pendingImage.mime, sizeBytes: pendingImage.sizeBytes,
+    clientReqId: reqId
+  }).then(function (res) {
+    endWrite('uploadImage', true);
+    $('img-url').value = res.url; $('img-result').hidden = false;
+    msg('img-status', 'Upload xong. Copy link hoặc gắn thẳng vào mẫu bên dưới.', 'ok');
+  }).catch(function (err) {
+    endWrite('uploadImage', false);
+    msg('img-status', err.message, 'err');
+  }).then(function () { $('img-upload').disabled = !pendingImage; });
+});
+$('img-copy').addEventListener('click', function () {
+  $('img-url').select();
+  if (navigator.clipboard) navigator.clipboard.writeText($('img-url').value);
+  msg('img-status', 'Đã copy link ảnh.', 'ok');
+});
+document.querySelectorAll('[data-apply]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    $(b.dataset.apply).value = $('img-url').value;
+    if (b.dataset.apply === 'ev-image') {
+      if (!$('ev-banner-alt').value.trim() && $('img-alt').value.trim()) {
+        $('ev-banner-alt').value = $('img-alt').value.trim();
+      }
+      invalidateReqId('saveEvent');
+      updateEventPreview(); openTab('events');
+    } else {
+      invalidateReqId('saveScholarship');
+      openTab('scholarships');
+    }
+  });
+});
+
+
+/* Figma/Kite: sidebar navy, tổng quan động theo dữ liệu thật */
+(function(){var nav=document.querySelector('nav.tabs'); if(nav) $('sidebar-nav').appendChild(nav);})();
+function renderOverview(){
+  var schools=state.scholarships.filter(function(x){return !x.deleted&&!x.deletedAt;});
+  var published=schools.filter(function(x){return publishStatusOf(x)==='PUBLISHED';});
+  var countries={}; published.forEach(function(x){if(x.country)countries[x.country]=1;});
+  var events=state.events.filter(function(x){return !x.deleted&&!x.deletedAt;});
+  var drafts=schools.filter(function(x){return publishStatusOf(x)!=='PUBLISHED';}).length+events.filter(function(x){return publishStatusOf(x)!=='PUBLISHED';}).length;
+  $('overview-stats').innerHTML='<div class="stat"><b>'+published.length+'</b><span>học bổng đã đăng</span></div><div class="stat"><b>'+Object.keys(countries).length+'</b><span>quốc gia</span></div><div class="stat"><b>'+events.length+'</b><span>sự kiện</span></div><div class="stat"><b>'+drafts+'</b><span>bản nháp</span></div>';
+}
+var undoAction=null, undoTimer=null;
+function showUndo(text, fn){ undoAction=fn; $('undo-text').textContent=text; $('undo-toast').classList.add('open'); clearTimeout(undoTimer); undoTimer=setTimeout(function(){$('undo-toast').classList.remove('open');undoAction=null;},12000); }
+$('undo-btn').addEventListener('click',function(){ if(!undoAction)return; var fn=undoAction; undoAction=null; $('undo-toast').classList.remove('open'); fn(); });
+function openPreview(html){ $('preview-body').innerHTML=html; $('preview-modal').classList.add('open'); }
+$('preview-close').addEventListener('click',function(){$('preview-modal').classList.remove('open');});
+$('preview-modal').addEventListener('click',function(e){if(e.target===this)this.classList.remove('open');});
+$('ev-preview-btn').addEventListener('click',function(){
+  openPreview('<div class="preview-card">'+($('ev-image').value?'<img src="'+esc($('ev-image').value)+'" alt="'+esc($('ev-banner-alt').value)+'">':'')+'<div><span class="badge">'+($('ev-publish-status').value==='PUBLISHED'?'Đã xuất bản':'Bản nháp')+'</span><h2 style="margin-top:10px">'+esc($('ev-title').value||'Tên sự kiện')+'</h2><p>'+esc(fmtDate($('ev-start').value))+( $('ev-location').value?' · '+esc($('ev-location').value):'')+'</p><p>'+esc($('ev-desc').value)+'</p></div></div>');
+});
+$('sc-preview-btn').addEventListener('click',function(){
+  openPreview('<div class="preview-card">'+($('sc-image').value?'<img src="'+esc($('sc-image').value)+'" alt="">':'')+'<div>'+($('sc-logo').value?'<img src="'+esc($('sc-logo').value)+'" alt="" style="width:auto;height:44px;object-fit:contain;aspect-ratio:auto">':'')+'<h2>'+esc($('sc-name').value||'Tên trường')+'</h2><p>'+esc([$ ('sc-city').value,$('sc-country').value].filter(Boolean).join(', '))+'</p><p><b>'+esc($('sc-scholarship').value)+'</b></p><p>'+esc($('sc-details').value)+'</p></div></div>');
+});
+document.querySelectorAll('[data-save-mode]').forEach(function(b){b.addEventListener('click',function(){
+  var form=$(b.dataset.form); var select=form.id==='event-form'?$('ev-publish-status'):$('sc-publish-status'); select.value='DRAFT';
+  if(form.id==='event-form')updateDerivedEventStatus(); form.requestSubmit();
+});});
+document.querySelectorAll('[data-publish]').forEach(function(b){b.addEventListener('click',function(){
+  var form=b.closest('form'); var select=form.id==='event-form'?$('ev-publish-status'):$('sc-publish-status'); select.value='PUBLISHED';
+  if(form.id==='event-form')updateDerivedEventStatus();
+});});
+function conflictMessage(err){ return /CONFLICT|tab khác/.test(err.message||'') ? err.message+' Bấm tải lại trang để lấy bản mới nhất.' : err.message; }
+
+/* Tải dữ liệu */
+function loadData() {
+run('getAdminData').then(function (data) {
+  $('login-gate').hidden = true; $('admin-main').hidden = false;
+  state.events = data.events || [];
+  state.scholarships = data.scholarships || [];
+  $('who').textContent = 'Đăng nhập: ' + data.email + ' · ' +
+    state.events.filter(function (e) { return !e.deleted && !e.deletedAt; }).length +
+    ' sự kiện · ' + state.scholarships.filter(function (x) { return !x.deleted && !x.deletedAt; }).length + ' dòng học bổng';
+  renderEvents(); renderSchools(); renderOverview();
+}).catch(function (err) {
+  if (!MOCK) showLogin(err.message);
+  $('who').textContent = 'Không tải được dữ liệu.';
+  msg('ev-status-msg', conflictMessage(err), 'err');
+});
+}
+initLogin();
+</script>
+</body>
+</html>

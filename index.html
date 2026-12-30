@@ -418,6 +418,26 @@
   
     /* Finder: chức năng mới ghép vào giao diện gốc */
 /* Đánh giá tại chỗ: sao + ghi chú, duyệt trước khi hiện */
+
+    /* Sự kiện (admin cập nhật qua Sheet _Events) */
+    .events{padding:clamp(52px,4.2vw,64px) 0;background:#fff}
+    .events-group{margin-top:34px}
+    .events-group h3{font-size:22px;color:var(--navy);margin-bottom:18px}
+    .events-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+    .event-card{display:flex;flex-direction:column;border:1px solid #deebf2;border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+    .event-photo{aspect-ratio:1.7;background:var(--pale)}
+    .event-photo img{width:100%;height:100%;object-fit:cover}
+    .event-info{display:flex;flex-direction:column;gap:8px;flex:1;padding:20px}
+    .event-info h4{margin:0;font-size:19px;line-height:1.35;color:var(--navy)}
+    .event-meta{display:flex;gap:7px;align-items:center;color:#48667c;font-size:14px;font-weight:500}
+    .event-meta .ic{width:17px;height:17px;color:var(--link)}
+    .event-desc{color:var(--text);font-size:15px}
+    .event-cta{margin-top:auto;padding-top:8px}
+    .event-badge{align-self:flex-start;display:inline-block;padding:3px 12px;border-radius:99px;background:var(--ice);color:var(--navy);font-size:12.5px;font-weight:700}
+    .event-badge.past{background:#f3e8cf}
+    @media(max-width:1000px){.events-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:619px){.events-grid{grid-template-columns:1fr}}
+
 .reviews{padding:72px 0;background:#f4fafd}
 .reviews-box{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;background:#fff;border:1px solid #dfeef6;border-radius:24px;padding:36px;box-shadow:0 14px 34px rgba(34,33,90,.06)}
 .reviews-box p{color:var(--text);margin-top:12px;max-width:62ch}
@@ -512,6 +532,7 @@
         <a href="#hoc-bong" data-filter="New Zealand">Du học New Zealand <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></a>
         <a href="#hoc-bong" data-filter="all">Học bổng</a>
         <a href="#diem-den">Điểm đến</a>
+        <a href="#su-kien">Sự kiện</a>
         <a href="#danh-gia">Đánh giá</a>
         <a href="#lien-he">Liên hệ</a>
       </nav>
@@ -627,6 +648,40 @@
         </div>
       </div>
     </section>
+
+
+    <section class="events" id="su-kien" tabindex="-1" aria-labelledby="events-title" hidden>
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Sự kiện</p>
+            <h2 id="events-title">Sự kiện Student World</h2>
+          </div>
+        </div>
+        <div class="events-group" id="events-upcoming" hidden>
+          <h3>Sự kiện sắp tới</h3>
+          <div class="events-grid" id="events-upcoming-grid"></div>
+        </div>
+        <div class="events-group" id="events-past" hidden>
+          <h3>Sự kiện đã diễn ra</h3>
+          <div class="events-grid" id="events-past-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <template id="event-card">
+      <article class="event-card">
+        <div class="event-photo"><img loading="lazy" decoding="async" alt=""></div>
+        <div class="event-info">
+          <span class="event-badge"></span>
+          <h4></h4>
+          <p class="event-meta"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><span class="event-when"></span></p>
+          <p class="event-meta event-where-row"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="event-where"></span></p>
+          <p class="event-desc"></p>
+          <div class="event-cta"><a class="pill primary event-register" href="#dang-ky">Đăng ký tham dự</a></div>
+        </div>
+      </article>
+    </template>
 
     <section class="reviews" id="danh-gia" tabindex="-1" aria-labelledby="reviews-title">
       <div class="wrap reveal">
@@ -839,6 +894,33 @@
     /* SHEET_SYNC_ENDPOINT: dán URL /exec của docs/sheet-sync-apps-script.gs sau khi deploy.
        Trống = dùng dữ liệu tĩnh nhúng sẵn. Có URL = Sheet private tự đồng bộ (chỉ dòng TRUE). */
     const SHEET_SYNC_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzud9_dT5XtHfz3juiOvLAFWIBhM6Guk4qrYW1e1uMF9QGf7TGxmedjo6JcE58les1bhg/exec';
+    /* Cache last-good: chỉ lưu dữ liệu public mà endpoint đã trả thành công,
+       để render fallback khi lần sync sau lỗi/rỗng. Không lưu bản nháp/đã xóa mềm. */
+    const LAST_GOOD_KEYS = { events: 'sw-last-good-events-v1', scholarships: 'sw-last-good-scholarships-v1' };
+    function isPublicRow(row) {
+      return !!row && row.publishStatus !== 'DRAFT' && !row.deleted && !row.deletedAt && row.visible !== false;
+    }
+    function pickFields(row, fields) {
+      const out = {};
+      fields.forEach(f => { if (row[f] !== undefined) out[f] = row[f]; });
+      return out;
+    }
+    function writeLastGood(kind, rows) {
+      try {
+        const fields = kind === 'events'
+          ? ['id', 'title', 'startAt', 'endAt', 'status', 'location', 'imageUrl', 'imageAlt', 'bannerAlt', 'description', 'registerUrl', 'publishStatus']
+          : ['id', 'slug', 'name', 'short', 'country', 'city', 'scholarship', 'valuePercent', 'level', 'intake', 'intakeKey', 'deadline', 'deadlineType', 'priority', 'details', 'imageUrl', 'logoUrl', 'sourceUrl', 'publishStatus'];
+        const slim = rows.filter(isPublicRow).map(r => pickFields(r, fields));
+        if (slim.length) localStorage.setItem(LAST_GOOD_KEYS[kind], JSON.stringify({ savedAt: Date.now(), rows: slim }));
+      } catch (_) { /* localStorage đầy/bị chặn: bỏ qua, không ảnh hưởng render */ }
+    }
+    function readLastGood(kind) {
+      try {
+        const data = JSON.parse(localStorage.getItem(LAST_GOOD_KEYS[kind]) || 'null');
+        const rows = data && Array.isArray(data.rows) ? data.rows.filter(isPublicRow) : [];
+        return rows;
+      } catch (_) { return []; }
+    }
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     const form = $('#dang-ky');
     const countryField = $('#country');
@@ -1701,7 +1783,7 @@
 
     function schoolRecord(row) {
       if (!row || !clean(row.name)) return null;
-      const id = partnerId(row) || clean(row.id).replace(/[^A-Za-z0-9_-]/g,'') || schoolKey(row.name);
+      const id = partnerId(row) || clean(row.slug).replace(/[^A-Za-z0-9_-]/g,'') || clean(row.id).replace(/[^A-Za-z0-9_-]/g,'') || schoolKey(row.name);
       const school = partners[id] || {name:clean(row.name), city:clean(row.city), country:countryName(row.country), aliases:[]};
       const rawIntake = clean(row.intake);
       const july = /(?:^|\D)0?7[.\/-]2027(?:$|\D)|(?:july|jul|tháng\s*0?7)\s+2027/i;
@@ -1711,6 +1793,8 @@
       return {
         id, name:school.name, city:clean(row.city) || school.city, country:countryName(row.country) || school.country,
         scholarship:award, imageUrl:clean(row.imageUrl), logoUrl:clean(row.logoUrl), link:clean(row.link),
+        slug:clean(row.slug) || id, priority:parseInt(row.priority, 10) || 0,
+        deadlineType:['FIXED', 'ROLLING', 'UNKNOWN'].includes(row.deadlineType) ? row.deadlineType : (clean(row.deadline) ? 'FIXED' : 'UNKNOWN'),
         details:clean(row.details), deadline:clean(row.deadline),
         intake:!rawIntake || july.test(rawIntake) || openNotice.test(rawIntake) ? (school.intake || rawIntake || prepIntake) : rawIntake,
         intakeKey:clean(row.intakeKey) || school.intakeKey || '', level:clean(row.level) || school.level || '', sourceUrl:clean(row.sourceUrl) || school.sourceUrl || ''
@@ -1784,7 +1868,9 @@
       document.getElementById('drawer-loc').textContent=[data.city,data.country].filter(Boolean).join(', ');
       document.getElementById('drawer-award').textContent=data.scholarship||'Liên hệ để tìm học bổng phù hợp.';
       document.getElementById('drawer-level').textContent=data.level||'Bachelor / Master (xác nhận theo ngành)';
-      document.getElementById('drawer-intake').textContent=(data.intake||'Liên hệ về kỳ học')+(data.deadline?' · Hạn nộp: '+data.deadline:'');
+      const deadlineText = data.deadlineType === 'ROLLING' ? ' · Hạn nộp: xét liên tục'
+        : (data.deadlineType === 'FIXED' && data.deadline) ? ' · Hạn nộp: ' + data.deadline : '';
+      document.getElementById('drawer-intake').textContent=(data.intake||'Liên hệ về kỳ học')+deadlineText;
       document.getElementById('drawer-cond').textContent=data.details||'Điều kiện chi tiết theo ngành và hồ sơ. Student World kiểm tra miễn phí điều kiện áp dụng cho bạn, không cần cam kết.';
       const src=document.getElementById('drawer-source');
       if(data.sourceUrl){src.href=data.sourceUrl;src.hidden=false;}else src.hidden=true;
@@ -1898,7 +1984,9 @@
       }
     }
     function receiveSchools(rows) {
-      const records = Array.isArray(rows) ? rows.map(schoolRecord).filter(Boolean) : [];
+      const records = (Array.isArray(rows) ? rows.filter(isPublicRow) : [])
+        .map(schoolRecord).filter(Boolean)
+        .sort((a, b) => b.priority - a.priority);
       schools = records.length ? records : examples;
       $('.sample-note').hidden = !!records.length;
       rebuildFinderOptions();
@@ -1914,10 +2002,16 @@
           const res = await fetch(SHEET_SYNC_ENDPOINT, {signal: ctrl.signal});
           clearTimeout(timer);
           const data = await res.json();
-          const rows = data && Array.isArray(data.scholarships) ? data.scholarships : [];
-          if (data && data.ok && rows.length >= 10) { receiveSchools(rows); return; }
+          const rows = data && Array.isArray(data.scholarships) ? data.scholarships.filter(isPublicRow) : [];
+          if (data && data.ok && rows.length >= 10) {
+            writeLastGood('scholarships', rows);
+            receiveSchools(rows);
+            return;
+          }
           throw new Error('sync-empty');
         } catch (_) {
+          const cached = readLastGood('scholarships');
+          if (cached.length >= 10) { receiveSchools(cached); return; }
           try {
             const res = await fetch('data/scholarships.json');
             const data = await res.json();
@@ -2242,6 +2336,83 @@
     }
 
     loadSchools();
+    /* Sự kiện từ admin (Sheet _Events qua sync endpoint).
+       Public chỉ hiện dữ liệu endpoint trả (đã xuất bản, chưa xóa mềm);
+       sync lỗi/rỗng thì render bản last-good đã cache, không có cache thì ẩn section. */
+    function parseVnDateTime(v) {
+      if (!v) return null;
+      const raw = String(v).trim();
+      const d = /(?:Z|[+-]\d{2}:?\d{2})$/i.test(raw) ? new Date(raw) : new Date(raw + '+07:00');
+      return isNaN(d) ? null : d;
+    }
+    function eventStatus(ev) {
+      const end = parseVnDateTime(ev.endAt); /* endAt là nguồn sự thật, tính lại cả với cache cũ */
+      if (end) return end < new Date() ? 'past' : 'upcoming';
+      if (ev.status === 'past' || ev.status === 'upcoming') return ev.status;
+      const start = parseVnDateTime(ev.startAt);
+      return start && start < new Date() ? 'past' : 'upcoming';
+    }
+    function renderEvents(events) {
+      const section = $('#su-kien');
+      const rows = (Array.isArray(events) ? events : [])
+        .filter(ev => ev && ev.title && ev.startAt && isPublicRow(ev));
+      if (!rows.length) { section.hidden = true; return; }
+      const tpl = $('#event-card');
+      const fmt = v => {
+        const d = parseVnDateTime(v);
+        return !d ? v : d.toLocaleString('vi-VN', {timeZone:'Asia/Ho_Chi_Minh',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+      };
+      const fill = (gridId, groupId, list, past) => {
+        const grid = $(gridId);
+        grid.textContent = '';
+        list.forEach(ev => {
+          const node = tpl.content.firstElementChild.cloneNode(true);
+          const img = $('img', node);
+          const src = imageSource(ev.imageUrl || '');
+          if (src) { img.src = src; img.alt = ev.imageAlt || ev.bannerAlt || ev.title; } else { $('.event-photo', node).hidden = true; }
+          const badge = $('.event-badge', node);
+          badge.textContent = past ? 'Đã diễn ra' : 'Sắp tới';
+          badge.classList.toggle('past', past);
+          $('h4', node).textContent = ev.title;
+          $('.event-when', node).textContent = fmt(ev.startAt) + (ev.endAt ? ' – ' + fmt(ev.endAt) : '');
+          if (ev.location) $('.event-where', node).textContent = ev.location;
+          else $('.event-where-row', node).hidden = true;
+          const desc = $('.event-desc', node);
+          if (ev.description) desc.textContent = ev.description; else desc.hidden = true;
+          const cta = $('.event-register', node);
+          if (past) { cta.textContent = 'Đăng ký tư vấn'; cta.href = '#dang-ky'; }
+          else if (/^https:\/\//i.test(ev.registerUrl || '')) { cta.href = ev.registerUrl; cta.target = '_blank'; cta.rel = 'noopener'; }
+          grid.appendChild(node);
+        });
+        $(groupId).hidden = !list.length;
+      };
+      const upcoming = rows.filter(ev => eventStatus(ev) !== 'past');
+      const past = rows.filter(ev => eventStatus(ev) === 'past').reverse();
+      fill('#events-upcoming-grid', '#events-upcoming', upcoming, false);
+      fill('#events-past-grid', '#events-past', past, true);
+      section.hidden = !(upcoming.length || past.length);
+    }
+    async function loadEvents() {
+      if (!SHEET_SYNC_ENDPOINT) { renderEvents(readLastGood('events')); return; }
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 8000);
+        const res = await fetch(SHEET_SYNC_ENDPOINT + '?type=events', {signal: ctrl.signal});
+        clearTimeout(timer);
+        const data = await res.json();
+        const rows = data && Array.isArray(data.events) ? data.events.filter(isPublicRow) : [];
+        if (data && data.ok && rows.length) {
+          writeLastGood('events', rows);
+          renderEvents(rows);
+          return;
+        }
+        throw new Error('sync-empty');
+      } catch (_) {
+        renderEvents(readLastGood('events')); /* rỗng nếu chưa từng sync tốt: section tự ẩn */
+      }
+    }
+    loadEvents();
+
   }, {once:true});
   </script>
   <!-- Ảnh campus WebP dùng ở cả bản xem trước và Apps Script. Trường source ghi nguồn, trang không tải lại ảnh từ URL đó. -->
