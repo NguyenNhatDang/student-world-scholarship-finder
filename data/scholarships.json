@@ -383,6 +383,346 @@
       "source_url": "https://elte.hu/en/current-students/stipendium-hungaricum/before",
       "active": true,
       "verification_status": "verified"
+    },
+    {
+      "id": "bradford",
+      "university": "University of Bradford",
+      "short": "Bradford",
+      "country": "Anh",
+      "city": "Bradford",
+      "headline": "60th Anniversary Scholarship £2,200",
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Thạc sĩ quốc tế tự túc, full-time on-campus; tự động giảm học phí theo quốc tịch, không cần đơn riêng.",
+      "campus_image_url": "assets/bradford-campus.jpg",
+      "logo_url": "assets/bradford-logo.png",
+      "source_url": "https://www.bradford.ac.uk/scholarships/university-of-bradford-60th-anniversary-scholarship-2026-27",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "dundee",
+      "university": "University of Dundee",
+      "short": "Dundee",
+      "country": "Anh",
+      "city": "Dundee",
+      "headline": "Global Excellence £7,500–£8,000/năm",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Bachelor £7,500/năm, Master £8,000/năm cho hồ sơ học lực cao, full-time on-campus; không cần đơn riêng.",
+      "campus_image_url": "assets/dundee-campus.jpg",
+      "logo_url": "assets/dundee-logo.svg",
+      "source_url": "https://www.dundee.ac.uk/corporate-information/key-facts-global-excellence-scholarship",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "bangor",
+      "university": "Bangor University",
+      "short": "Bangor",
+      "country": "Anh",
+      "city": "Bangor",
+      "headline": "International Scholarship từ £4,000/năm",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Bachelor tối thiểu £4,000/năm, Master £6,000; xét tự động theo học lực khi nộp hồ sơ.",
+      "campus_image_url": "assets/bangor-campus.jpg",
+      "logo_url": "assets/bangor-logo.png",
+      "source_url": "https://www.bangor.ac.uk/international/future/international-scholarship",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "portsmouth",
+      "university": "University of Portsmouth",
+      "short": "Portsmouth",
+      "country": "Anh",
+      "city": "Portsmouth",
+      "headline": "Global Development Scholarship £2,500",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Giảm £2,500 học phí năm đầu cho sinh viên Việt Nam tự túc, full-time on-campus.",
+      "campus_image_url": "assets/portsmouth-campus.jpg",
+      "logo_url": "assets/portsmouth-logo.png",
+      "source_url": "http://policies.docstore.port.ac.uk/sites/default/files/docstore/policies/policy-160.pdf",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "greenwich",
+      "university": "University of Greenwich",
+      "short": "Greenwich",
+      "country": "Anh",
+      "city": "London",
+      "headline": "Early Application Scholarship £7,000/3 năm",
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học tháng 9/2027",
+      "intake_key": "2027-09",
+      "details": "Tổng £7,000 trong 3 năm cho sinh viên nộp sớm, nhận offer và đóng deposit đúng hạn.",
+      "campus_image_url": "assets/greenwich-campus.jpg",
+      "logo_url": "assets/greenwich-logo.png",
+      "source_url": "https://www.gre.ac.uk/bursaries/early-application-undergraduate-scholarship",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "maynooth",
+      "university": "Maynooth University",
+      "short": "Maynooth",
+      "country": "Ireland",
+      "city": "Maynooth",
+      "headline": "International Scholar Award €7,500",
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "2 suất €7,500 cho thạc sĩ xuất sắc; còn International Excellence €5,000 và Merit €2,000. Hạn đơn 30/04/2027.",
+      "campus_image_url": "assets/maynooth-campus.jpg",
+      "logo_url": "assets/maynooth-logo.png",
+      "source_url": "https://www.maynoothuniversity.ie/international/scholarships",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "deakin",
+      "university": "Deakin University",
+      "short": "Deakin",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Vice-Chancellor's Scholarship 50–100%",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 50% hoặc 100% học phí, cạnh tranh, điểm trung bình từ 85%, nộp đơn học bổng riêng.",
+      "campus_image_url": "assets/deakin-campus.jpg",
+      "logo_url": "assets/deakin-logo.png",
+      "source_url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/deakin-vice-chancellors-international-scholarship",
+      "active": true,
+      "verification_status": "verified",
+      "value_percent": 50
+    },
+    {
+      "id": "latrobe",
+      "university": "La Trobe University",
+      "short": "La Trobe",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Vice Chancellor Scholarship 50–100%",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 50% hoặc 100% học phí, cạnh tranh, WAM tối thiểu 80, nộp đơn riêng.",
+      "campus_image_url": "assets/latrobe-campus.jpg",
+      "logo_url": "assets/latrobe-logo.png",
+      "source_url": "https://www.latrobe.edu.au/study/scholarships/other/la-trobe-vice-chancellor-scholarship",
+      "active": true,
+      "verification_status": "verified",
+      "value_percent": 50
+    },
+    {
+      "id": "macquarie",
+      "university": "Macquarie University",
+      "short": "Macquarie",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "Early Acceptance AUD 15,000/năm",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "AUD 15,000/năm cho sinh viên Việt Nam nhập học 2027, tự động xét, kết quả kèm offer.",
+      "campus_image_url": "assets/macquarie-campus.jpg",
+      "logo_url": "assets/macquarie-logo.png",
+      "source_url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-15-000-early-acceptance-scholarship/",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "uq",
+      "university": "University of Queensland",
+      "short": "UQ",
+      "country": "Úc",
+      "city": "Brisbane",
+      "headline": "International Excellence 25% học phí",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 25% học phí mỗi kỳ cho sinh viên quốc tế xuất sắc, tự động xét.",
+      "campus_image_url": "assets/uq-campus.jpg",
+      "logo_url": "assets/uq-logo.png",
+      "source_url": "https://study.uq.edu.au/stories/discover-5-must-know-scholarships-international-students",
+      "active": true,
+      "verification_status": "verified",
+      "value_percent": 25
+    },
+    {
+      "id": "flinders",
+      "university": "Flinders University",
+      "short": "Flinders",
+      "country": "Úc",
+      "city": "Adelaide",
+      "headline": "Vice-Chancellor Excellence 50% học phí",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 50% học phí, cạnh tranh: Bachelor tương đương ATAR 95+, Master GPA tương đương 6.5/7+.",
+      "campus_image_url": "assets/flinders-campus.jpg",
+      "logo_url": "assets/flinders-logo.png",
+      "source_url": "https://www.flinders.edu.au/international/apply/scholarships/academic/vc-scholarship",
+      "active": true,
+      "verification_status": "verified",
+      "value_percent": 50
+    },
+    {
+      "id": "vu",
+      "university": "Victoria University",
+      "short": "VU",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Block Model Scholarship đến 30%",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 10–30% học phí năm đầu theo kết quả học tập, tự động xét, gia hạn theo WAM.",
+      "campus_image_url": "assets/vu-campus.jpg",
+      "logo_url": "assets/vu-logo.png",
+      "source_url": "https://www.vu.edu.au/apply-to-study/scholarships/international-scholarships/vu-block-model-international-scholarship",
+      "active": true,
+      "verification_status": "verified",
+      "value_percent": 30
+    },
+    {
+      "id": "swinburne",
+      "university": "Swinburne University of Technology",
+      "short": "Swinburne",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "International Excellence 30% học phí",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Giảm 30% học phí toàn khóa cho sinh viên quốc tế thành tích cao nhập học lần đầu 2027, tự động xét.",
+      "campus_image_url": "assets/swinburne-campus.jpg",
+      "logo_url": "assets/swinburne-logo.png",
+      "source_url": "https://www.swinburne.edu.au/courses/scholarships/international-scholarships/",
+      "active": true,
+      "verification_status": "verified",
+      "value_percent": 30
+    },
+    {
+      "id": "asu",
+      "university": "Arizona State University",
+      "short": "ASU",
+      "country": "Mỹ",
+      "city": "Tempe",
+      "headline": "New American University đến $17,500",
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Học bổng merit $10,000–$17,500 theo GPA cho sinh viên quốc tế năm nhất, tự động xét khi nộp hồ sơ.",
+      "campus_image_url": "assets/asu-campus.jpg",
+      "logo_url": "assets/asu-logo.png",
+      "source_url": "https://tuition.asu.edu/new-american-university/international",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "usf",
+      "university": "University of South Florida",
+      "short": "USF",
+      "country": "Mỹ",
+      "city": "Tampa",
+      "headline": "Green and Gold Waiver đến $11,000/năm",
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Miễn giảm học phí đến $11,000/năm, tổng khoảng $44,000; tự động xét, cạnh tranh, số lượng hạn chế.",
+      "campus_image_url": "assets/usf-campus.jpg",
+      "logo_url": "assets/usf-logo.png",
+      "source_url": "https://www.usf.edu/admissions/international/admission-information/cost-of-attendance/scholarships.aspx",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "tru",
+      "university": "Thompson Rivers University",
+      "short": "TRU",
+      "country": "Canada",
+      "city": "Kamloops",
+      "headline": "Exceptional Student Award đến CAD 4,000",
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Đến CAD 4,000 cho sinh viên quốc tế mới GPA năm cuối từ 80% và vào thẳng chương trình học thuật.",
+      "campus_image_url": "assets/tru-campus.jpg",
+      "logo_url": "assets/tru-logo.png",
+      "source_url": "https://www.tru.ca/truworld/future-students/scholarships.html",
+      "active": true,
+      "verification_status": "verified"
+    },
+    {
+      "id": "rwth",
+      "university": "RWTH Aachen University",
+      "short": "RWTH",
+      "country": "Đức",
+      "city": "Aachen",
+      "headline": "Miễn học phí trường công lập",
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Chương trình thường không thu học phí, chỉ đóng phí kỳ khoảng €300 gồm vé học kỳ; Bachelor chủ yếu dạy tiếng Đức.",
+      "campus_image_url": "assets/rwth-campus.jpg",
+      "logo_url": "assets/rwth-logo.png",
+      "source_url": "https://www.rwth-aachen.de/go/id/inno/lidx/1",
+      "active": true,
+      "verification_status": "verified"
     }
   ]
 }
