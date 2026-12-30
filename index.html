@@ -548,7 +548,7 @@
         <div class="finder" role="search" aria-label="Tìm kiếm và lọc học bổng">
           <div><label for="f-q">Tìm trường / học bổng</label><input id="f-q" type="search" placeholder="Ví dụ: Griffith, Massey, WSU…"></div>
           <div><label for="f-level">Bậc học</label><select id="f-level"><option value="">Tất cả</option><option>Bachelor</option><option>Master</option></select></div>
-          <div><label for="f-value">Giá trị học bổng</label><select id="f-value"><option value="0">Tất cả</option><option value="20">Từ 20% trở lên</option><option value="25">Từ 25% trở lên</option><option value="30">Từ 30% trở lên</option><option value="50">50%</option></select></div>
+          <div><label for="f-value">Lọc theo giá trị</label><select id="f-value"><option value="">Tất cả giá trị</option><option value="free">Miễn học phí</option><option value="50">50% học phí</option><option value="30">30–49% học phí</option><option value="20">20–29% học phí</option><option value="cash">Học bổng tiền mặt</option></select></div>
           <div><label for="f-intake">Kỳ nhập học</label><select id="f-intake"><option value="">Tất cả</option><option value="2027-07">Giữa năm 2027</option><option value="2027-09">Tháng 9/2027</option><option value="2027">Năm 2027</option></select></div>
           <div><label for="f-sort">Sắp xếp</label><select id="f-sort"><option value="featured">Nổi bật</option><option value="az">Tên trường A–Z</option><option value="value">Giá trị cao nhất</option></select></div>
         </div>
@@ -983,7 +983,7 @@
     const filterButtons = $$('.filters button');
     const clean = value => typeof value === 'string' || typeof value === 'number' ? String(value).trim() : '';
     let filter = 'all';
-    let finder = {q:'',level:'',value:0,intake:'',sort:'featured'};
+    let finder = {q:'',level:'',value:'',intake:'',sort:'featured'};
     let shown = 0;
     const pageSize = () => innerWidth <= 620 ? 6 : 12;
     let schools = null;
@@ -1104,7 +1104,16 @@
       let items = schools.filter(school => filter === 'all' || school.country === filter);
       const pct = t => { const m = String(t||'').match(/(\d+)\s*%/g); return m ? Math.max(...m.map(x=>parseInt(x))) : 0; };
       if (finder.q) items = items.filter(school => (school.name+' '+school.city+' '+school.scholarship).toLowerCase().includes(finder.q));
-      if (finder.value) items = items.filter(school => pct(school.scholarship) >= finder.value);
+      if (finder.value) items = items.filter(school => {
+        const text = String(school.scholarship || '');
+        const p = pct(text);
+        if (finder.value === 'free') return /miễn học phí/i.test(text);
+        if (finder.value === 'cash') return !p && !/miễn học phí/i.test(text);
+        if (finder.value === '50') return p >= 50;
+        if (finder.value === '30') return p >= 30 && p < 50;
+        if (finder.value === '20') return p >= 20 && p < 30;
+        return true;
+      });
       if (finder.level) items = items.filter(school => !school.level || school.level.includes(finder.level));
       if (finder.intake) items = items.filter(school => !school.intakeKey || school.intakeKey === finder.intake);
       if (finder.sort === 'az') items = [...items].sort((a,b)=>a.name.localeCompare(b.name));
@@ -1146,7 +1155,7 @@
       el.addEventListener('input', () => {
         finder = {q:document.getElementById('f-q').value.trim().toLowerCase(),
           level:document.getElementById('f-level').value,
-          value:+document.getElementById('f-value').value,
+          value:document.getElementById('f-value').value,
           intake:document.getElementById('f-intake').value,
           sort:document.getElementById('f-sort').value};
         shown = pageSize(); renderSchools();
