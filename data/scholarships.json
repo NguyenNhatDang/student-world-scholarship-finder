@@ -2108,6 +2108,1815 @@
       "logo_url": "assets/sgu-logo.png",
       "active": true,
       "source_url": "https://www.sgu.edu/md/canada/scholarships/"
+    },
+    {
+      "id": "ritsumeikanApu",
+      "university": "Ritsumeikan Asia Pacific University (APU)",
+      "short": "Ritsumeikan Asia Pacific University (APU)",
+      "country": "Nhật Bản",
+      "city": "Beppu",
+      "headline": "Tuition Reduction Scholarship giảm 30%/50%/65%/80%/100% học phí, xét trước nhập học, áp dụng suốt thời gian học chuẩn (xét lại mỗi kỳ)",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor,",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "Tuition Reduction Scholarship giảm 30%/50%/65%/80%/100% học phí, xét trước nhập học, áp dụng suốt thời gian học chuẩn (xét lại mỗi kỳ) Trang chính thức APU: học bổng giảm học phí cho sinh viên quốc tế UG/PG có visa College Student, 5 mức 30–100%. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus tòa tháp đồng hồ APU Beppu.",
+      "campus_image_url": "assets/ritsumeikanApu-campus.jpg",
+      "logo_url": "assets/ritsumeikanApu-logo.png",
+      "active": true,
+      "source_url": "https://en.apu.ac.jp/home/life/content30/"
+    },
+    {
+      "id": "tohoku",
+      "university": "Tohoku University",
+      "short": "Tohoku University",
+      "country": "Nhật Bản",
+      "city": "Sendai",
+      "headline": "Học bổng mới từ năm học 2027: miễn toàn bộ hoặc 50% học phí cho khoảng 1/3 sinh viên quốc tế trúng tuyển có thành tích cao nhất",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor,",
+        "Master"
+      ],
+      "intake": "Nhập học năm học 2027",
+      "intake_key": "2027",
+      "details": "Học bổng mới từ năm học 2027: miễn toàn bộ hoặc 50% học phí cho khoảng 1/3 sinh viên quốc tế trúng tuyển có thành tích cao nhất Thông báo chính thức Tohoku: chương trình mới cho sinh viên quốc tế nhập học từ 2027 (UG/Master/professional), toàn bộ hoặc nửa học phí, khoảng top 1/3; chi tiết cuối cùng trường sẽ công bố thêm. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/tohoku-campus.jpg",
+      "logo_url": "assets/tohoku-logo.png",
+      "active": true,
+      "source_url": "https://www.tohoku.ac.jp/en/news/university_news/new_scholarship_program_for_international_students_2027.html"
+    },
+    {
+      "id": "waseda",
+      "university": "Waseda University (Waseda Business School)",
+      "short": "Waseda University (Waseda Business School)",
+      "country": "Nhật Bản",
+      "city": "Tokyo",
+      "headline": "Partial Tuition-Waiver giảm 50% học phí 1 năm; Reserved Scholarship JPY 500,000/năm trong 1–2 năm cho ứng viên tự túc sống ngoài Nhật Bản",
+      "value_percent": 50,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Nhập học tháng 9/2027",
+      "intake_key": "2027-09",
+      "details": "Partial Tuition-Waiver giảm 50% học phí 1 năm; Reserved Scholarship JPY 500,000/năm trong 1–2 năm cho ứng viên tự túc sống ngoài Nhật Bản Trang chính thức Waseda Business School: 2 học bổng xét lúc nộp hồ sơ cho sinh viên quốc tế tự túc; lịch đăng ký học bổng AY2027 đã công bố (tân sinh viên đầu tháng 9/2027). Lưu ý không ghi MEXT University Recommendation vì trường báo tạm dừng từ 2027. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus tháp đồng hồ Waseda.",
+      "campus_image_url": "assets/waseda-campus.jpg",
+      "logo_url": "assets/waseda-logo.png",
+      "active": true,
+      "source_url": "https://www.waseda.jp/fcom/wbs/en/applicants/tuition"
+    },
+    {
+      "id": "koreaUniversity",
+      "university": "Korea University",
+      "short": "Korea University",
+      "country": "Hàn Quốc",
+      "city": "Seoul",
+      "headline": "Graduate School Scholarship: Type A miễn 100% phí nhập học + học phí + KRW 500,000/tháng sinh hoạt (4 tháng kỳ đầu); Type B giảm 60%, Type C giảm 65% học phí kỳ đầu",
+      "value_percent": 100,
+      "study_level": [
+        "Master,",
+        "PhD"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "Graduate School Scholarship: Type A miễn 100% phí nhập học + học phí + KRW 500,000/tháng sinh hoạt (4 tháng kỳ đầu); Type B giảm 60%, Type C giảm 65% học phí kỳ đầu Trang chính thức Graduate School: xét tự động cùng hồ sơ nhập học, điều kiện GPA + IELTS/TOPIK theo type; quyền lợi chỉ kỳ đầu, kỳ sau xét lại theo GPA; không nhận cùng GKS. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/koreaUniversity-campus.jpg",
+      "logo_url": "assets/koreaUniversity-logo.png",
+      "active": true,
+      "source_url": "https://graduate2.korea.ac.kr/scholarship/scholarships.html"
+    },
+    {
+      "id": "skku",
+      "university": "Sungkyunkwan University (SKKU)",
+      "short": "Sungkyunkwan University (SKKU)",
+      "country": "Hàn Quốc",
+      "city": "Seoul / Suwon",
+      "headline": "Admission Scholarship kỳ đầu giảm 10%/50%/70%/100% học phí theo thứ hạng trúng tuyển (top 2% nhận 100%); Samsung Global Sungkyun miễn toàn bộ học phí 4 năm cho ứng viên được đề cử",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "Admission Scholarship kỳ đầu giảm 10%/50%/70%/100% học phí theo thứ hạng trúng tuyển (top 2% nhận 100%); Samsung Global Sungkyun miễn toàn bộ học phí 4 năm cho ứng viên được đề cử Trang chính thức SKKU: học bổng nhập học cho sinh viên quốc tế, không cần đơn riêng, biết mức khi công bố trúng tuyển; merit kỳ 2–8 giảm 10–70% theo GPA. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus mùa đông SKKU.",
+      "campus_image_url": "assets/skku-campus.jpg",
+      "logo_url": "assets/skku-logo.png",
+      "active": true,
+      "source_url": "http://skb.skku.edu/eng_biomecha/under_grd_scholarship.do"
+    },
+    {
+      "id": "hanyang",
+      "university": "Hanyang University",
+      "short": "Hanyang University",
+      "country": "Hàn Quốc",
+      "city": "Seoul",
+      "headline": "Hanyang International Scholarship Program (HISP) giảm 50%/70%/100% học phí trong 8 kỳ (duy trì GPA 2.5); TOPIK 6 giảm 100%, TOPIK 5 giảm 50% học phí kỳ đầu",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ thu 2027",
+      "intake_key": "2027",
+      "details": "Hanyang International Scholarship Program (HISP) giảm 50%/70%/100% học phí trong 8 kỳ (duy trì GPA 2.5); TOPIK 6 giảm 100%, TOPIK 5 giảm 50% học phí kỳ đầu Admission Guideline chính thức của Office of International Affairs nêu HISP 50/70/100% 8 kỳ + học bổng TOPIK/tiếng Anh kỳ đầu; mức này vẫn được guideline Spring 2027 duy trì theo các bản tóm tắt đã kiểm chứng, nhưng cần xác nhận lại trên guideline Fall 2027 khi trường công bố trước khi chốt tư vấn. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/hanyang-campus.jpg",
+      "logo_url": "assets/hanyang-logo.png",
+      "active": true,
+      "source_url": "https://oia.hanyang.ac.kr/files/attach/filebox/2024/02/2024_2_undergraduate_en.pdf"
+    },
+    {
+      "id": "ntuTaiwan",
+      "university": "National Taiwan University (NTU)",
+      "short": "National Taiwan University (NTU)",
+      "country": "Đài Loan",
+      "city": "Đài Bắc",
+      "headline": "NTU International Undergraduate Student Scholarship: trợ cấp học phí tối đa NT$100,000/kỳ + NT$8,000/tháng sinh hoạt, duy trì GPA 3.38/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "NTU International Undergraduate Student Scholarship: trợ cấp học phí tối đa NT$100,000/kỳ + NT$8,000/tháng sinh hoạt, duy trì GPA 3.38/năm Trang học bổng chính thức NTU Admissions: sinh viên quốc tế bậc cử nhân tick ô học bổng trong hồ sơ nhập học, không cần hồ sơ riêng; người nhận Taiwan Scholarship không nộp học bổng NTU. Quy định học bổng ban hành 24/06/2026. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/ntuTaiwan-campus.jpg",
+      "logo_url": "assets/ntuTaiwan-logo.png",
+      "active": true,
+      "source_url": "https://admissions.ntu.edu.tw/fees-scholarships/scholarships"
+    },
+    {
+      "id": "fengChia",
+      "university": "Feng Chia University",
+      "short": "Feng Chia University",
+      "country": "Đài Loan",
+      "city": "Đài Trung",
+      "headline": "Admission Scholarship/Financial Aid năm đầu NT$20,000/NT$30,000/NT$60,000/NT$120,000, chi 2 đợt theo kỳ; từ năm 2 xét tiếp theo điểm trung bình",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor,",
+        "Master"
+      ],
+      "intake": "Nhập học kỳ thu 2027",
+      "intake_key": "2027",
+      "details": "Admission Scholarship/Financial Aid năm đầu NT$20,000/NT$30,000/NT$60,000/NT$120,000, chi 2 đợt theo kỳ; từ năm 2 xét tiếp theo điểm trung bình Trang chính thức Feng Chia: 4 mức năm đầu cho UG (scholarship) và Master/PhD (financial aid, có làm việc phục vụ trong trường); không nhận cùng học bổng chính phủ Đài Loan; tiền chi sau khi đăng ký + đóng học phí, không trừ trực tiếp. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus từ domain fcu.edu.tw.",
+      "campus_image_url": "assets/fengChia-campus.jpg",
+      "logo_url": "assets/fengChia-logo.png",
+      "active": true,
+      "source_url": "https://freshman.fcu.edu.tw/en/overseas-students/Scholarship-Financial-Aid/"
+    },
+    {
+      "id": "tamkang",
+      "university": "Tamkang University",
+      "short": "Tamkang University",
+      "country": "Đài Loan",
+      "city": "Tân Bắc",
+      "headline": "Entrance Scholarship for Outstanding International Students: miễn học phí + phí tạp 1 năm (16 suất); Master/PhD quốc tế xuất sắc 26 suất tương tự",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor,",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Entrance Scholarship for Outstanding International Students: miễn học phí + phí tạp 1 năm (16 suất); Master/PhD quốc tế xuất sắc 26 suất tương tự Trang chính thức Office of International and Cross-Strait Affairs: tick loại học bổng trên đơn nhập học, hội đồng xét; chỉ tiêu từng năm theo Admissions Booklet; từ năm 2 có thể xét Outstanding Foreign Student Scholarship NT$30,000/kỳ. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus Wikimedia Commons.",
+      "campus_image_url": "assets/tamkang-campus.jpg",
+      "logo_url": "assets/tamkang-logo.png",
+      "active": true,
+      "source_url": "https://www.oieie.tku.edu.tw/oieie/?page_id=20591"
+    },
+    {
+      "id": "cityuHongKong",
+      "university": "City University of Hong Kong (CityUHK)",
+      "short": "City University of Hong Kong (CityUHK)",
+      "country": "Hồng Kông",
+      "city": "Hồng Kông",
+      "headline": "Entrance Scholarship: Top Scholarship miễn toàn bộ học phí + tối đa HK$60,000/năm sinh hoạt/nhà ở; Full Tuition miễn toàn bộ; Half Tuition giảm 50%, gia hạn theo CGPA",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học 2027/28",
+      "intake_key": "2027",
+      "details": "Entrance Scholarship: Top Scholarship miễn toàn bộ học phí + tối đa HK$60,000/năm sinh hoạt/nhà ở; Full Tuition miễn toàn bộ; Half Tuition giảm 50%, gia hạn theo CGPA Trang chính thức CityUHK: sinh viên quốc tế vào chương trình cử nhân full-time được chính phủ tài trợ, tự động xét theo thành tích, không cần đơn riêng; scheme 2027/28 Full tối đa HK$240,000/năm, Half tối đa HK$120,000/năm. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/cityuHongKong-campus.jpg",
+      "logo_url": "assets/cityuHongKong-logo.png",
+      "active": true,
+      "source_url": "https://www.cityu.edu.hk/admo/entrance-scholarship-international-students"
+    },
+    {
+      "id": "hku",
+      "university": "The University of Hong Kong (HKU)",
+      "short": "The University of Hong Kong (HKU)",
+      "country": "Hồng Kông",
+      "city": "Hồng Kông",
+      "headline": "Entrance Scholarship xét tự động cùng hồ sơ nhập học cử nhân, không cần đơn riêng; ứng viên top có thể nhận tương đương toàn bộ học phí + trợ cấp nhà ở và sinh hoạt/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học tháng 9/2027",
+      "intake_key": "2027-09",
+      "details": "Entrance Scholarship xét tự động cùng hồ sơ nhập học cử nhân, không cần đơn riêng; ứng viên top có thể nhận tương đương toàn bộ học phí + trợ cấp nhà ở và sinh hoạt/năm FAQ chính thức HKU Admissions: nộp hồ sơ nhập học là tự động được xét entrance scholarship, kết quả công bố cùng offer, xét thành tích học thuật + hoạt động; mức tối đa toàn bộ học phí + nhà ở/sinh hoạt theo tài liệu General Information chính thức của trường. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh tòa nhà chính HKU.",
+      "campus_image_url": "assets/hku-campus.jpg",
+      "logo_url": "assets/hku-logo.png",
+      "active": true,
+      "source_url": "https://admissions.hku.hk/faqs/international"
+    },
+    {
+      "id": "mahidolMuic",
+      "university": "Mahidol University International College (MUIC)",
+      "short": "Mahidol University International College (MUIC)",
+      "country": "Thái Lan",
+      "city": "Salaya, Nakhon Pathom",
+      "headline": "MUIC Global Talents: THB 100,000/suất (chi 2 đợt THB 50,000) cho công dân châu Á ngoài Thái Lan, 2 suất mỗi kỳ nhập học",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "MUIC Global Talents: THB 100,000/suất (chi 2 đợt THB 50,000) cho công dân châu Á ngoài Thái Lan, 2 suất mỗi kỳ nhập học Trang chính thức MUIC: tốt nghiệp THPT tại nước châu Á ngoài Thái Lan, nộp trong kỳ tuyển sinh, đậu nhập học rồi phỏng vấn học bổng; trang liệt kê 2 suất/kỳ (tháng 1, tháng 4, tháng 9) — cần xác nhận đợt 2027 mới nhất trước khi tư vấn hạn nộp. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh tòa nhà MUIC có biển trường.",
+      "campus_image_url": "assets/mahidolMuic-campus.jpg",
+      "logo_url": "assets/mahidolMuic-logo.png",
+      "active": true,
+      "source_url": "https://muic.mahidol.ac.th/en/study-at-muic/scholarships-financial-aid"
+    },
+    {
+      "id": "chiangMai",
+      "university": "Chiang Mai University",
+      "short": "Chiang Mai University",
+      "country": "Thái Lan",
+      "city": "Chiang Mai",
+      "headline": "CMU Presidential Scholarship: học bổng toàn phần sau đại học, khoảng 200 suất/năm cho sinh viên Thái và quốc tế (Master/PhD có luận văn)",
+      "value_percent": null,
+      "study_level": [
+        "Master,",
+        "PhD"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "CMU Presidential Scholarship: học bổng toàn phần sau đại học, khoảng 200 suất/năm cho sinh viên Thái và quốc tế (Master/PhD có luận văn) Trang chính thức CMU: Presidential Scholarship toàn phần hằng năm cho Master/PhD, phải đậu nhập học trước rồi nộp học bổng trong cùng kỳ nhập học; announcement năm học 2025 có 240 suất (100 Master) — cần announcement năm nhập học để chốt điều kiện GPA/advisor. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/chiangMai-campus.jpg",
+      "logo_url": "assets/chiangMai-logo.png",
+      "active": true,
+      "source_url": "https://www.nurse.cmu.ac.th/web/en/Detail.aspx?id=4148"
+    },
+    {
+      "id": "intiMalaysia",
+      "university": "INTI International University",
+      "short": "INTI International University",
+      "country": "Malaysia",
+      "city": "Nilai, Negeri Sembilan",
+      "headline": "INTI International Education Scholarship giảm tối đa 45% học phí năm đầu cho sinh viên quốc tế mới, xét theo thứ tự nộp, số suất giới hạn",
+      "value_percent": 45,
+      "study_level": [
+        "Bachelor,",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "INTI International Education Scholarship giảm tối đa 45% học phí năm đầu cho sinh viên quốc tế mới, xét theo thứ tự nộp, số suất giới hạn Trang chính thức INTI: mọi sinh viên quốc tế mới (không áp dụng người Malaysia), mọi chương trình trừ tiếng Anh chuyên sâu; chỉ năm đầu, phải đậu mọi môn. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus có biển INTI.",
+      "campus_image_url": "assets/intiMalaysia-campus.jpg",
+      "logo_url": "assets/intiMalaysia-logo.png",
+      "active": true,
+      "source_url": "https://newinti.edu.my/international-students/international-scholarship/"
+    },
+    {
+      "id": "nus",
+      "university": "National University of Singapore (NUS)",
+      "short": "National University of Singapore (NUS)",
+      "country": "Singapore",
+      "city": "Singapore",
+      "headline": "ASEAN Undergraduate Scholarship: 100% học phí đã trợ cấp (sau MOE Tuition Grant) + S$5,800/năm sinh hoạt + S$3,000/năm nhà ở + S$1,750 máy tính một lần",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm học 2027/28",
+      "intake_key": "2027",
+      "details": "ASEAN Undergraduate Scholarship: 100% học phí đã trợ cấp (sau MOE Tuition Grant) + S$5,800/năm sinh hoạt + S$3,000/năm nhà ở + S$1,750 máy tính một lần Trang chính thức NUS: công dân ASEAN gồm Việt Nam, tự động xét qua hồ sơ cử nhân full-time, duy trì GPA 3.50; bắt buộc nhận MOE Tuition Grant kèm cam kết làm việc 3 năm tại Singapore sau tốt nghiệp. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/nus-campus.jpg",
+      "logo_url": "assets/nus-logo.png",
+      "active": true,
+      "source_url": "https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/asean-undergraduate-scholarship"
+    },
+    {
+      "id": "ntuSingapore",
+      "university": "Nanyang Technological University (NTU Singapore)",
+      "short": "Nanyang Technological University (NTU Singapore)",
+      "country": "Singapore",
+      "city": "Singapore",
+      "headline": "ASEAN Undergraduate Scholarship: toàn bộ học phí đã trợ cấp (sau Tuition Grant) + S$5,800/năm sinh hoạt + S$3,000/năm nhà ở + S$1,750 máy tính một lần",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm học 2027/28",
+      "intake_key": "2027",
+      "details": "ASEAN Undergraduate Scholarship: toàn bộ học phí đã trợ cấp (sau Tuition Grant) + S$5,800/năm sinh hoạt + S$3,000/năm nhà ở + S$1,750 máy tính một lần Trang chính thức NTU: công dân/thường trú ASEAN ngoài Singapore gồm Việt Nam, cử nhân full-time (trừ Renaissance Engineering), duy trì CGPA 3.5/5.0; Tuition Grant kèm cam kết làm việc 3 năm tại Singapore. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh tòa nhà Hive NTU, logo từ ntu.edu.sg.",
+      "campus_image_url": "assets/ntuSingapore-campus.jpg",
+      "logo_url": "assets/ntuSingapore-logo.png",
+      "active": true,
+      "source_url": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship"
+    },
+    {
+      "id": "jcuSingapore",
+      "university": "James Cook University Singapore",
+      "short": "James Cook University Singapore",
+      "country": "Singapore",
+      "city": "Singapore",
+      "headline": "ASEAN Undergraduate Scholarship cho sinh viên ASEAN xuất sắc gồm Việt Nam bắt đầu cử nhân tại JCU Singapore (mức giảm học phí theo thư mời, trang chính thức không công bố số tiền)",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "ASEAN Undergraduate Scholarship cho sinh viên ASEAN xuất sắc gồm Việt Nam bắt đầu cử nhân tại JCU Singapore (mức giảm học phí theo thư mời, trang chính thức không công bố số tiền) Trang chính thức JCU Singapore liệt kê ASEAN Undergraduate Scholarship + Program Scholarship + Early Acceptance Tuition Fee Reduction cho sinh viên mới kỳ đủ điều kiện; không ghi mức S$ của bên thứ ba vì trang chính thức không công bố quantum. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus có biển James Cook University, logo từ jcu.edu.sg.",
+      "campus_image_url": "assets/jcuSingapore-campus.jpg",
+      "logo_url": "assets/jcuSingapore-logo.png",
+      "active": true,
+      "source_url": "https://www.jcu.edu.sg/scholarships"
+    },
+    {
+      "id": "binus",
+      "university": "BINUS University (BINUS International)",
+      "short": "BINUS University (BINUS International)",
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "headline": "BINUS World Class Scholarship: miễn tối đa 100% học phí 4 năm + phòng đôi ký túc BINUS Square + xe đưa đón, bảo hiểm sức khỏe, hoàn phí visa/KITAS (suất giới hạn)",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 2027",
+      "intake_key": "2027",
+      "details": "BINUS World Class Scholarship: miễn tối đa 100% học phí 4 năm + phòng đôi ký túc BINUS Square + xe đưa đón, bảo hiểm sức khỏe, hoàn phí visa/KITAS (suất giới hạn) Trang chính thức BINUS International: ứng viên quốc tế GPA tốt nghiệp từ 3.2/4.0 (80%) hoặc A-Level ABB/IB 34, IELTS 6.5; không gồm chi phí double degree ở nước ngoài và sinh hoạt. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. Ảnh campus có biển BINUS.",
+      "campus_image_url": "assets/binus-campus.jpg",
+      "logo_url": "assets/binus-logo.png",
+      "active": true,
+      "source_url": "https://international.binus.ac.id/scholarship-international-students/"
+    },
+    {
+      "id": "lpuIndia",
+      "university": "Lovely Professional University (LPU)",
+      "short": "Lovely Professional University (LPU)",
+      "country": "Ấn Độ",
+      "city": "Phagwara, Punjab",
+      "headline": "Học bổng sinh viên quốc tế 40%/50%/60% học phí theo điểm kỳ thi xét tuyển hoặc bài thi LPUIST (90%+ nhận 60%)",
+      "value_percent": 90,
+      "study_level": [
+        "Bachelor,",
+        "Master"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Học bổng sinh viên quốc tế 40%/50%/60% học phí theo điểm kỳ thi xét tuyển hoặc bài thi LPUIST (90%+ nhận 60%) Trang chính thức LPU International: 3 bracket 40/50/60% cho Diploma/UG/PG/PhD; trang quốc gia của trường ghi admissions Batch 2027 mở 16/10/2026, hạn nộp kèm học bổng 30/04/2027. Logo thật + ảnh campus thật đã mở xem (contact sheet), resize ~800px. ",
+      "campus_image_url": "assets/lpuIndia-campus.jpg",
+      "logo_url": "assets/lpuIndia-logo.png",
+      "active": true,
+      "source_url": "https://www.lpu.in/international/scholarship.php"
+    },
+    {
+      "id": "auckland",
+      "university": "University of Auckland",
+      "short": "University of Auckland",
+      "country": "New Zealand",
+      "city": "Auckland",
+      "headline": "Vietnam High Achievers / International Student Excellence Scholarship: giảm 25% học phí năm đầu cho Master quốc tế thành tích cao (xét theo thư mời khi có offer).",
+      "value_percent": 25,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Vietnam High Achievers / International Student Excellence Scholarship: giảm 25% học phí năm đầu cho Master quốc tế thành tích cao (xét theo thư mời khi có offer). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Lưu ý: trang chính thức mới công bố mốc Semester 1/Quarter 2 2027, học bổng xét 2 đợt/năm — cần xác nhận mốc đợt Semester 2 (7/2027) khi nộp.",
+      "campus_image_url": "assets/auckland-campus.jpg",
+      "logo_url": "assets/auckland-logo.png",
+      "active": true,
+      "source_url": "https://www.auckland.ac.nz/en/study/international-students/scholarships-loans-and-funding/extensive-range-of-scholarships-available.html"
+    },
+    {
+      "id": "aut",
+      "university": "Auckland University of Technology (AUT)",
+      "short": "Auckland University of Technology (AUT)",
+      "country": "New Zealand",
+      "city": "Auckland",
+      "headline": "AUT International Scholarships – Southeast Asia: Bachelor NZ$10,000 năm đầu; Master/Postgraduate NZ$7,000 năm đầu. Việt Nam thuộc nhóm đủ điều kiện, cần offer và nộp hồ sơ học bổng riêng.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "AUT International Scholarships – Southeast Asia: Bachelor NZ$10,000 năm đầu; Master/Postgraduate NZ$7,000 năm đầu. Việt Nam thuộc nhóm đủ điều kiện, cần offer và nộp hồ sơ học bổng riêng. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Semester 2/2027 đóng 23/05/2027 hoặc khi hết suất.",
+      "campus_image_url": "assets/aut-campus.jpg",
+      "logo_url": "assets/aut-logo.png",
+      "active": true,
+      "source_url": "https://www.aut.ac.nz/__data/assets/pdf_file/0003/1157556/AUT-International-Scholarships-Southeast-Asia-Regulations_FINAL.pdf"
+    },
+    {
+      "id": "vuw",
+      "university": "Victoria University of Wellington",
+      "short": "Victoria University of Wellington",
+      "country": "New Zealand",
+      "city": "Wellington",
+      "headline": "VUW Undergraduate International Scholarship NZ$15,000 năm đầu; VUW Postgraduate International Scholarship NZ$10,000 cho Master/Postgraduate Diploma.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "VUW Undergraduate International Scholarship NZ$15,000 năm đầu; VUW Postgraduate International Scholarship NZ$10,000 cho Master/Postgraduate Diploma. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Hạn nộp học bổng trùng hạn nộp chương trình.",
+      "campus_image_url": "assets/vuw-campus.jpg",
+      "logo_url": "assets/vuw-logo.png",
+      "active": true,
+      "source_url": "https://www.wgtn.ac.nz/scholarships/current/vuw-undergraduate-international-scholarship"
+    },
+    {
+      "id": "otago",
+      "university": "University of Otago",
+      "short": "University of Otago",
+      "country": "New Zealand",
+      "city": "Dunedin",
+      "headline": "Global Scholarships NZ$15,000 cho Bachelor quốc tế (hộ chiếu Việt Nam đủ điều kiện); Global Master's Scholarship NZ$15,000 cho Master coursework chọn lọc nhập học 2027/2028.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Global Scholarships NZ$15,000 cho Bachelor quốc tế (hộ chiếu Việt Nam đủ điều kiện); Global Master's Scholarship NZ$15,000 cho Master coursework chọn lọc nhập học 2027/2028. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Kỳ Semester 2 (7/2027) đóng hồ sơ học bổng 30/04/2027 cho ứng viên offshore.",
+      "campus_image_url": "assets/otago-campus.jpg",
+      "logo_url": "assets/otago-logo.png",
+      "active": true,
+      "source_url": "https://www.otago.ac.nz/international/future-students/fees-scholarships/international-scholarships"
+    },
+    {
+      "id": "lincoln-nz",
+      "university": "Lincoln University",
+      "short": "Lincoln University",
+      "country": "New Zealand",
+      "city": "Lincoln, Canterbury",
+      "headline": "Taught Master's Merit Scholarship NZ$10,000 (điểm B) – NZ$15,000 (điểm A), xét tự động; Undergraduate Vice-Chancellor's Scholarship NZ$5,000 và International School Leavers NZ$10,000 cho Bachelor.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Taught Master's Merit Scholarship NZ$10,000 (điểm B) – NZ$15,000 (điểm A), xét tự động; Undergraduate Vice-Chancellor's Scholarship NZ$5,000 và International School Leavers NZ$10,000 cho Bachelor. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Semester 2 đóng 30/06.",
+      "campus_image_url": "assets/lincoln-nz-campus.jpg",
+      "logo_url": "assets/lincoln-nz-logo.png",
+      "active": true,
+      "source_url": "https://www.lincoln.ac.nz/study/scholarships/international-scholarships/"
+    },
+    {
+      "id": "monash",
+      "university": "Monash University",
+      "short": "Monash University",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Monash International Student Excellence Award (Việt Nam/Cambodia): AUD 10,000/năm, tối đa 2 năm, cho Bachelor (ATAR 95+ tương đương) và Master coursework (GPA 3.5/4.0+), xét tự động khi có offer.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Monash International Student Excellence Award (Việt Nam/Cambodia): AUD 10,000/năm, tối đa 2 năm, cho Bachelor (ATAR 95+ tương đương) và Master coursework (GPA 3.5/4.0+), xét tự động khi có offer. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/monash-campus.jpg",
+      "logo_url": "assets/monash-logo.png",
+      "active": true,
+      "source_url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-international-student-excellence-award-6312-PG"
+    },
+    {
+      "id": "unsw",
+      "university": "UNSW Sydney",
+      "short": "UNSW Sydney",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "International Student Award: hỗ trợ 20% học phí mỗi kỳ trong toàn khóa cho sinh viên quốc tịch Việt Nam nhập học Bachelor/Master coursework năm 2026–2027 (kèm personal statement tối đa 500 từ).",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "International Student Award: hỗ trợ 20% học phí mỗi kỳ trong toàn khóa cho sinh viên quốc tịch Việt Nam nhập học Bachelor/Master coursework năm 2026–2027 (kèm personal statement tối đa 500 từ). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Việt Nam nằm trong danh sách nước đủ điều kiện ở điều khoản chính thức.",
+      "campus_image_url": "assets/unsw-campus.jpg",
+      "logo_url": "assets/unsw-logo.png",
+      "active": true,
+      "source_url": "https://www.scholarships.unsw.edu.au/international-student-award"
+    },
+    {
+      "id": "sydney",
+      "university": "University of Sydney",
+      "short": "University of Sydney",
+      "country": "Úc",
+      "city": "Sydney",
+      "headline": "Sydney International Student Award: hỗ trợ 20% học phí trong toàn khóa cho công dân Việt Nam nhập học Bachelor/Master coursework toàn thời gian năm 2027.",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Sydney International Student Award: hỗ trợ 20% học phí trong toàn khóa cho công dân Việt Nam nhập học Bachelor/Master coursework toàn thời gian năm 2027. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Việt Nam nằm trong danh sách nước đủ điều kiện; loại trừ MBA/EMBA và một số chương trình.",
+      "campus_image_url": "assets/sydney-campus.jpg",
+      "logo_url": "assets/sydney-logo.png",
+      "active": true,
+      "source_url": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html"
+    },
+    {
+      "id": "anu",
+      "university": "Australian National University (ANU)",
+      "short": "Australian National University (ANU)",
+      "country": "Úc",
+      "city": "Canberra",
+      "headline": "ANU International Achievement Award: giảm 20% học phí (nhóm South East Asia 25%) tối đa 4 năm cho Bachelor/Master coursework, xét tự động theo thành tích (Selection Rank 85+ / GPA 5.5+).",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "ANU International Achievement Award: giảm 20% học phí (nhóm South East Asia 25%) tối đa 4 năm cho Bachelor/Master coursework, xét tự động theo thành tích (Selection Rank 85+ / GPA 5.5+). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có. Xác nhận mức nhóm South East Asia áp cho hồ sơ Việt Nam trong thư offer.",
+      "campus_image_url": "assets/anu-campus.jpg",
+      "logo_url": "assets/anu-logo.png",
+      "active": true,
+      "source_url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-international-achievement-award"
+    },
+    {
+      "id": "adelaide",
+      "university": "Adelaide University",
+      "short": "Adelaide University",
+      "country": "Úc",
+      "city": "Adelaide",
+      "headline": "Adelaide Academic Excellence Scholarship 50% học phí (suất giới hạn, điểm high distinction, nộp hồ sơ riêng); Emerging Leaders Award 25% (distinction) và Merit Scholarship 15% (credit) xét tự động cho Bachelor/Master coursework.",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Adelaide Academic Excellence Scholarship 50% học phí (suất giới hạn, điểm high distinction, nộp hồ sơ riêng); Emerging Leaders Award 25% (distinction) và Merit Scholarship 15% (credit) xét tự động cho Bachelor/Master coursework. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/adelaide-campus.jpg",
+      "logo_url": "assets/adelaide-logo.png",
+      "active": true,
+      "source_url": "https://adelaide.edu.au/study/scholarships/international-students-scholarships/"
+    },
+    {
+      "id": "melbourne",
+      "university": "University of Melbourne",
+      "short": "University of Melbourne",
+      "country": "Úc",
+      "city": "Melbourne",
+      "headline": "Melbourne International Excellence Scholarship: giảm 20% học phí trong toàn khóa cho Bachelor và Master coursework thành tích cao nhập học từ 2027, xét tự động.",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "Melbourne International Excellence Scholarship: giảm 20% học phí trong toàn khóa cho Bachelor và Master coursework thành tích cao nhập học từ 2027, xét tự động. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/melbourne-campus.jpg",
+      "logo_url": "assets/melbourne-logo.png",
+      "active": true,
+      "source_url": "https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-undergraduate"
+    },
+    {
+      "id": "uwa",
+      "university": "University of Western Australia (UWA)",
+      "short": "University of Western Australia (UWA)",
+      "country": "Úc",
+      "city": "Perth",
+      "headline": "ASEAN Scholarship giảm 15% học phí cho sinh viên Đông Nam Á; Global Excellence Scholarship giảm tối đa 20% học phí toàn khóa theo ATAR/WAM (nhập học 2027).",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Chuẩn bị hồ sơ kỳ 7/2027",
+      "intake_key": "2027-07",
+      "details": "ASEAN Scholarship giảm 15% học phí cho sinh viên Đông Nam Á; Global Excellence Scholarship giảm tối đa 20% học phí toàn khóa theo ATAR/WAM (nhập học 2027). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/uwa-campus.jpg",
+      "logo_url": "assets/uwa-logo.png",
+      "active": true,
+      "source_url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships"
+    },
+    {
+      "id": "york",
+      "university": "York University",
+      "short": "York University",
+      "country": "Canada",
+      "city": "Toronto",
+      "headline": "York International Scholarship of Distinction tối đa CAD 37,500/4 năm (điểm đầu vào 90%+); York International Merit Award tối đa CAD 25,000/4 năm (80–89.9%), xét tự động cho Fall 2027.",
+      "value_percent": 90,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học Fall 2027",
+      "intake_key": "2027",
+      "details": "York International Scholarship of Distinction tối đa CAD 37,500/4 năm (điểm đầu vào 90%+); York International Merit Award tối đa CAD 25,000/4 năm (80–89.9%), xét tự động cho Fall 2027. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/york-campus.jpg",
+      "logo_url": "assets/york-logo.png",
+      "active": true,
+      "source_url": "https://futurestudents.yorku.ca/scholarships-incoming-students"
+    },
+    {
+      "id": "alberta",
+      "university": "University of Alberta",
+      "short": "University of Alberta",
+      "country": "Canada",
+      "city": "Edmonton",
+      "headline": "International Admission Scholarship tối đa CAD 10,000 theo điểm đầu vào; President's International Distinction Scholarship tối đa CAD 120,000/4 năm và International Leader Scholarship tối đa CAD 15,000 (nộp hồ sơ học bổng, hạn 10/01/2027).",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học Fall 2027",
+      "intake_key": "2027",
+      "details": "International Admission Scholarship tối đa CAD 10,000 theo điểm đầu vào; President's International Distinction Scholarship tối đa CAD 120,000/4 năm và International Leader Scholarship tối đa CAD 15,000 (nộp hồ sơ học bổng, hạn 10/01/2027). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/alberta-campus.jpg",
+      "logo_url": "assets/alberta-logo.png",
+      "active": true,
+      "source_url": "https://www.ualberta.ca/en/admissions/tuition-and-scholarships/international-entrance-scholarships/index.html"
+    },
+    {
+      "id": "carleton",
+      "university": "Carleton University",
+      "short": "Carleton University",
+      "country": "Canada",
+      "city": "Ottawa",
+      "headline": "President's Welcome Award for International Students CAD 2,000–5,000 năm đầu cho nhập học tháng 9/2027, cộng Entrance Scholarship CAD 1,000–3,000/năm (điểm đầu vào 85%+, gia hạn theo GPA).",
+      "value_percent": 85,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học Fall 2027",
+      "intake_key": "2027",
+      "details": "President's Welcome Award for International Students CAD 2,000–5,000 năm đầu cho nhập học tháng 9/2027, cộng Entrance Scholarship CAD 1,000–3,000/năm (điểm đầu vào 85%+, gia hạn theo GPA). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/carleton-campus.jpg",
+      "logo_url": "assets/carleton-logo.png",
+      "active": true,
+      "source_url": "https://admissions.carleton.ca/scholarships/usa-and-international-costs/"
+    },
+    {
+      "id": "uottawa",
+      "university": "University of Ottawa",
+      "short": "University of Ottawa",
+      "country": "Canada",
+      "city": "Ottawa",
+      "headline": "International English Admission Scholarship CAD 7,500/kỳ, tối đa CAD 60,000/4 năm (điểm đầu vào 80%+, chương trình Bachelor dạy bằng tiếng Anh thuộc khoa đủ điều kiện); Academic Excellence Scholarship CAD 10,000 cho điểm 95%+ (100 suất).",
+      "value_percent": 95,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học Fall 2027",
+      "intake_key": "2027",
+      "details": "International English Admission Scholarship CAD 7,500/kỳ, tối đa CAD 60,000/4 năm (điểm đầu vào 80%+, chương trình Bachelor dạy bằng tiếng Anh thuộc khoa đủ điều kiện); Academic Excellence Scholarship CAD 10,000 cho điểm 95%+ (100 suất). Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/uottawa-campus.jpg",
+      "logo_url": "assets/uottawa-logo.png",
+      "active": true,
+      "source_url": "https://www.uottawa.ca/study/fees-financial-support/international-english-scholarship"
+    },
+    {
+      "id": "uvic",
+      "university": "University of Victoria",
+      "short": "University of Victoria",
+      "country": "Canada",
+      "city": "Victoria",
+      "headline": "International Entrance Scholarship CAD 15,000 (một lần) cho sinh viên quốc tế điểm đầu vào A- trở lên, năm học 2027–2028, xét tự động.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học Fall 2027",
+      "intake_key": "2027",
+      "details": "International Entrance Scholarship CAD 15,000 (một lần) cho sinh viên quốc tế điểm đầu vào A- trở lên, năm học 2027–2028, xét tự động. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/uvic-campus.jpg",
+      "logo_url": "assets/uvic-logo.png",
+      "active": true,
+      "source_url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/index.php"
+    },
+    {
+      "id": "tmu",
+      "university": "Toronto Metropolitan University (TMU)",
+      "short": "Toronto Metropolitan University (TMU)",
+      "country": "Canada",
+      "city": "Toronto",
+      "headline": "International Student Leadership Award (ISLA) Fall 2027: CAD 10,000 một lần, tối đa 53 suất, cho Bachelor quốc tế năm đầu điểm đầu vào 86%+; nộp AwardSpring hạn 16/02/2027.",
+      "value_percent": 86,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học Fall 2027",
+      "intake_key": "2027",
+      "details": "International Student Leadership Award (ISLA) Fall 2027: CAD 10,000 một lần, tối đa 53 suất, cho Bachelor quốc tế năm đầu điểm đầu vào 86%+; nộp AwardSpring hạn 16/02/2027. Học bổng rõ trên trang chính thức; logo thật + ảnh campus thật đã kiểm tra bằng mắt, resize ~800px; không trùng 107 trường hiện có.",
+      "campus_image_url": "assets/tmu-campus.jpg",
+      "logo_url": "assets/tmu-logo.png",
+      "active": true,
+      "source_url": "https://www.torontomu.ca/admissions/undergraduate/fees-funding/scholarships-awards/"
+    },
+    {
+      "id": "debrecen",
+      "university": "University of Debrecen",
+      "short": "University of Debrecen",
+      "country": "Hungary",
+      "city": "Debrecen",
+      "headline": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử. Trang chính thức trường xác nhận kỳ 2027/28 và hạn gia hạn 1/2/2027 14:00 CET. Việt Nam là nước đối tác gửi ứng viên; chương trình/ngành theo thỏa thuận song phương.",
+      "campus_image_url": "assets/debrecen-campus.jpg",
+      "logo_url": "assets/debrecen-logo.png",
+      "active": true,
+      "source_url": "https://edu.unideb.hu/p/stipendium-hungaricum-scholarship-20272028"
+    },
+    {
+      "id": "szeged",
+      "university": "University of Szeged",
+      "short": "University of Szeged",
+      "country": "Hungary",
+      "city": "Szeged",
+      "headline": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử. Trường tham gia Stipendium Hungaricum 2027/28 (khoa Y xác nhận riêng); hạn chung chương trình 1/2/2027 20:00 VN, cần đề cử phía Việt Nam.",
+      "campus_image_url": "assets/szeged-campus.jpg",
+      "logo_url": "assets/szeged-logo.png",
+      "active": true,
+      "source_url": "https://u-szeged.hu/stipendium-hungaricum"
+    },
+    {
+      "id": "bme",
+      "university": "Budapest University of Technology and Economics (BME)",
+      "short": "Budapest University of Technology and Economics (BME)",
+      "country": "Hungary",
+      "city": "Budapest",
+      "headline": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử. BME có 42 chương trình cho sinh viên Stipendium Hungaricum; ứng viên BME phải làm bài kiểm tra e-admission của trường.",
+      "campus_image_url": "assets/bme-campus.jpg",
+      "logo_url": "assets/bme-logo.png",
+      "active": true,
+      "source_url": "https://old.bme.hu/node/3717?language=en"
+    },
+    {
+      "id": "corvinus",
+      "university": "Corvinus University of Budapest",
+      "short": "Corvinus University of Budapest",
+      "country": "Hungary",
+      "city": "Budapest",
+      "headline": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử. Ứng viên Stipendium không được đề cử mà chuyển tự túc được giảm 20% học phí năm đầu.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử. Ứng viên Stipendium không được đề cử mà chuyển tự túc được giảm 20% học phí năm đầu. Trang trường ghi hạn cũ 15/1/2027; Tempus đã gia hạn chung tới 1/2/2027 — dùng hạn gia hạn, kiểm tra lại khi tư vấn.",
+      "campus_image_url": "assets/corvinus-campus.jpg",
+      "logo_url": "assets/corvinus-logo.png",
+      "active": true,
+      "source_url": "https://www.uni-corvinus.hu/post/landing-page/application/scholarships-and-discounts/?lang=en"
+    },
+    {
+      "id": "pecs",
+      "university": "University of Pécs",
+      "short": "University of Pécs",
+      "country": "Hungary",
+      "city": "Pécs",
+      "headline": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Stipendium Hungaricum (Chính phủ Hungary): miễn 100% học phí + trợ cấp HUF 43.700/tháng + ký túc xá hoặc HUF 40.000/tháng nhà ở + bảo hiểm y tế. Hạn nộp 1/2/2027, 20:00 giờ Việt Nam (đã gia hạn từ 15/1), nộp cả cổng Tempus và phía Việt Nam (Cục Hợp tác quốc tế, Bộ GD&ĐT) để được đề cử. Trang chính thức trường liệt kê quyền lợi Stipendium; hạn chung 1/2/2027 20:00 VN (trang trường còn ghi 15/1 cũ).",
+      "campus_image_url": "assets/pecs-campus.jpg",
+      "logo_url": "assets/pecs-logo.png",
+      "active": true,
+      "source_url": "https://international.pte.hu/stipendium-hungaricum-scholarship-program"
+    },
+    {
+      "id": "vistula",
+      "university": "Vistula University",
+      "short": "Vistula University",
+      "country": "Ba Lan",
+      "city": "Warsaw",
+      "headline": "Vistula Merit Scholarship: đến 100% học phí năm đầu (mức 100%/50%/dưới 50%), gia hạn theo GPA cuối năm. Hạn kỳ thu 15/8/2027.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Vistula Merit Scholarship: đến 100% học phí năm đầu (mức 100%/50%/dưới 50%), gia hạn theo GPA cuối năm. Hạn kỳ thu 15/8/2027. Cho công dân ngoài Ba Lan học Bachelor/Master tiếng Anh; cần điểm trung bình từ 90%, IELTS 7.0 hoặc tương đương và thành tích ngoại khóa nổi bật.",
+      "campus_image_url": "assets/vistula-campus.jpg",
+      "logo_url": "assets/vistula-logo.png",
+      "active": true,
+      "source_url": "https://vistula.edu.pl/en/candidate/how-to-reduce-tuition-fees"
+    },
+    {
+      "id": "ctu-prague",
+      "university": "Czech Technical University in Prague",
+      "short": "Czech Technical University in Prague",
+      "country": "Séc",
+      "city": "Prague",
+      "headline": "Miễn học phí chương trình dạy bằng tiếng Séc cho mọi quốc tịch (cần tiếng Séc B2); chương trình tiếng Anh có học phí, sinh viên giỏi có học bổng hỗ trợ chi phí.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Miễn học phí chương trình dạy bằng tiếng Séc cho mọi quốc tịch (cần tiếng Séc B2); chương trình tiếng Anh có học phí, sinh viên giỏi có học bổng hỗ trợ chi phí. Không phải học bổng tiền mặt cho chương trình tiếng Anh: lợi thế chính là học miễn phí bằng tiếng Séc. Hạn nộp theo khoa, thường quanh 31/3/2027.",
+      "campus_image_url": "assets/ctu-prague-campus.jpg",
+      "logo_url": "assets/ctu-prague-logo.png",
+      "active": true,
+      "source_url": "https://kyr.fel.cvut.cz/en/tuition-fees"
+    },
+    {
+      "id": "comenius",
+      "university": "Comenius University Bratislava",
+      "short": "Comenius University Bratislava",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "headline": "Miễn học phí chương trình dạy bằng tiếng Slovakia trong thời gian chuẩn, mọi quốc tịch; chương trình tiếng Anh có học phí theo khoa.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Miễn học phí chương trình dạy bằng tiếng Slovakia trong thời gian chuẩn, mọi quốc tịch; chương trình tiếng Anh có học phí theo khoa. Cần tiếng Slovakia đủ để theo học; học vượt thời gian chuẩn hoặc học song song 2 chương trình sẽ phải đóng phí.",
+      "campus_image_url": "assets/comenius-campus.jpg",
+      "logo_url": "assets/comenius-logo.png",
+      "active": true,
+      "source_url": "https://fmph.uniba.sk/en/datove-objekty/additional-content-for-study-programs/"
+    },
+    {
+      "id": "babes-bolyai",
+      "university": "Babeș-Bolyai University",
+      "short": "Babeș-Bolyai University",
+      "country": "Romania",
+      "city": "Cluj-Napoca",
+      "headline": "Học bổng Chính phủ Romania (Bộ Ngoại giao) cho công dân ngoài EU: miễn học phí, ký túc xá, trợ cấp hằng tháng; Bachelor/Master học bằng tiếng Romania (có năm dự bị tiếng). Chu kỳ 2027/28 dự kiến mở 2–3/2027 theo lệ hằng năm, chưa công bố chính thức tại 30/12/2026.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Học bổng Chính phủ Romania (Bộ Ngoại giao) cho công dân ngoài EU: miễn học phí, ký túc xá, trợ cấp hằng tháng; Bachelor/Master học bằng tiếng Romania (có năm dự bị tiếng). Chu kỳ 2027/28 dự kiến mở 2–3/2027 theo lệ hằng năm, chưa công bố chính thức tại 30/12/2026. Loại trừ Y, Nha khoa, Dược; cần điểm trung bình tương đương từ 7/10 hệ Romania. Không ghi hạn cứng 2027 vì cổng chính thức chưa mở chu kỳ mới.",
+      "campus_image_url": "assets/babes-bolyai-campus.jpg",
+      "logo_url": "assets/babes-bolyai-logo.png",
+      "active": true,
+      "source_url": "https://cci.ubbcluj.ro/admission-international-students/candidates-from-other-countries/romanian-government-scholarship-en-fr/"
+    },
+    {
+      "id": "aubg",
+      "university": "American University in Bulgaria",
+      "short": "American University in Bulgaria",
+      "country": "Bulgaria",
+      "city": "Blagoevgrad",
+      "headline": "AUBG Funded Scholarship đến 40% học phí (xét tự động khi nộp hồ sơ, 8 học kỳ); AUBG Distinguished Scholarship 100% học phí 4 năm cho 9 sinh viên xuất sắc nhất, nộp trước hạn ưu tiên 15/1/2027.",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "AUBG Funded Scholarship đến 40% học phí (xét tự động khi nộp hồ sơ, 8 học kỳ); AUBG Distinguished Scholarship 100% học phí 4 năm cho 9 sinh viên xuất sắc nhất, nộp trước hạn ưu tiên 15/1/2027. Học phí 2027/28 €7.100/học kỳ trước hỗ trợ; 87% sinh viên Bachelor nhận học bổng theo trang trường.",
+      "campus_image_url": "assets/aubg-campus.jpg",
+      "logo_url": "assets/aubg-logo.png",
+      "active": true,
+      "source_url": "https://www.aubg.edu/admissions/bachelors/cost-aid/"
+    },
+    {
+      "id": "rit-croatia",
+      "university": "RIT Croatia",
+      "short": "RIT Croatia",
+      "country": "Croatia",
+      "city": "Zagreb / Dubrovnik",
+      "headline": "Outstanding Scholarship €4.000 (€1.000/năm x 4 năm) cho GPA trên 3.50/4.00; thêm các học bổng €1.000–€4.000 theo khởi nghiệp, nghệ thuật, hoạt động xã hội/ngoại khóa.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Outstanding Scholarship €4.000 (€1.000/năm x 4 năm) cho GPA trên 3.50/4.00; thêm các học bổng €1.000–€4.000 theo khởi nghiệp, nghệ thuật, hoạt động xã hội/ngoại khóa. Ưu tiên xét học bổng cho hồ sơ nộp sớm (khoảng 15/2/2027 theo thông tin tuyển sinh); Welcome to Croatia €2.000 chỉ cho sinh viên đầu tiên từ một nước chưa có sinh viên tại trường — không hứa cho Việt Nam.",
+      "campus_image_url": "assets/rit-croatia-campus.jpg",
+      "logo_url": "assets/rit-croatia-logo.png",
+      "active": true,
+      "source_url": "https://www.rit.edu/croatia/financial-aid-and-scholarships"
+    },
+    {
+      "id": "taltech",
+      "university": "Tallinn University of Technology (TalTech)",
+      "short": "Tallinn University of Technology (TalTech)",
+      "country": "Estonia",
+      "city": "Tallinn",
+      "headline": "Tuition fee waiver scholarship: miễn học phí toàn thời gian chuẩn cho số suất giới hạn theo ngành, xét theo thứ hạng hồ sơ nhập học.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Tuition fee waiver scholarship: miễn học phí toàn thời gian chuẩn cho số suất giới hạn theo ngành, xét theo thứ hạng hồ sơ nhập học. Số suất do Hội đồng trường quyết từng năm/ngành, không bảo đảm; duy trì tiến độ (thiếu không quá 6 ECTS) để giữ suất. Sinh viên ngoài EU nộp hồ sơ kỳ thu, hạn thường 1/4.",
+      "campus_image_url": "assets/taltech-campus.jpg",
+      "logo_url": "assets/taltech-logo.png",
+      "active": true,
+      "source_url": "https://oigusaktid.taltech.ee/en/academic-policies/"
+    },
+    {
+      "id": "vilnius",
+      "university": "Vilnius University",
+      "short": "Vilnius University",
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "headline": "Tuition Fee Waiver: miễn 100% học phí Master tiếng Anh cho 5 ứng viên ngoài EU/EEA xuất sắc nhất; thêm Admission Scholarship €1.000 của Khoa Kinh tế & Quản trị kinh doanh.",
+      "value_percent": 100,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Tuition Fee Waiver: miễn 100% học phí Master tiếng Anh cho 5 ứng viên ngoài EU/EEA xuất sắc nhất; thêm Admission Scholarship €1.000 của Khoa Kinh tế & Quản trị kinh doanh. Học bổng nhà nước Lithuania cho Master không gồm Việt Nam trong danh sách nước — không dùng. Bachelor Việt Nam nên dự trù đóng đủ phí.",
+      "campus_image_url": "assets/vilnius-campus.jpg",
+      "logo_url": "assets/vilnius-logo.png",
+      "active": true,
+      "source_url": "https://www.vu.lt/en/students/scholarships-and-funding"
+    },
+    {
+      "id": "ktu",
+      "university": "Kaunas University of Technology (KTU)",
+      "short": "Kaunas University of Technology (KTU)",
+      "country": "Lithuania",
+      "city": "Kaunas",
+      "headline": "Học bổng cho ứng viên quốc tế: miễn toàn phần hoặc một phần học phí theo chương trình, xét tự động từ hồ sơ nhập học (thành tích + động lực).",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Học bổng cho ứng viên quốc tế: miễn toàn phần hoặc một phần học phí theo chương trình, xét tự động từ hồ sơ nhập học (thành tích + động lực). Mở cho mọi ứng viên quốc tế chương trình tiếng Anh; hạn nộp hồ sơ kỳ 09/2027 khoảng 31/5/2027, không cần đơn học bổng riêng.",
+      "campus_image_url": "assets/ktu-campus.jpg",
+      "logo_url": "assets/ktu-logo.png",
+      "active": true,
+      "source_url": "https://admissions.ktu.edu/master/"
+    },
+    {
+      "id": "humboldt",
+      "university": "Humboldt University of Berlin",
+      "short": "Humboldt University of Berlin",
+      "country": "Đức",
+      "city": "Berlin",
+      "headline": "Trường công lập Berlin: không thu học phí Bachelor/Master thông thường kể cả sinh viên ngoài EU; chỉ đóng phí học kỳ khoảng €381,80 (gồm vé giao thông toàn Đức).",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Trường công lập Berlin: không thu học phí Bachelor/Master thông thường kể cả sinh viên ngoài EU; chỉ đóng phí học kỳ khoảng €381,80 (gồm vé giao thông toàn Đức). Chương trình Master đào tạo tiếp tục (continuing education) có thu phí riêng. Bachelor chủ yếu dạy tiếng Đức, cần chứng chỉ tiếng Đức theo ngành.",
+      "campus_image_url": "assets/humboldt-campus.jpg",
+      "logo_url": "assets/humboldt-logo.png",
+      "active": true,
+      "source_url": "https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students"
+    },
+    {
+      "id": "hamburg",
+      "university": "University of Hamburg",
+      "short": "University of Hamburg",
+      "country": "Đức",
+      "city": "Hamburg",
+      "headline": "Không thu học phí chương trình cử nhân/thạc sĩ thông thường kể cả sinh viên quốc tế (đã bỏ học phí từ kỳ đông 2012/13); chỉ đóng phí học kỳ €402 (kỳ đông 2026/27).",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Không thu học phí chương trình cử nhân/thạc sĩ thông thường kể cả sinh viên quốc tế (đã bỏ học phí từ kỳ đông 2012/13); chỉ đóng phí học kỳ €402 (kỳ đông 2026/27). Một số chương trình Master đào tạo tiếp tục (LL.M., MBA) thu phí riêng. Hạn kỳ đông thường Master 15/6, Bachelor 15/7.",
+      "campus_image_url": "assets/hamburg-campus.jpg",
+      "logo_url": "assets/hamburg-logo.png",
+      "active": true,
+      "source_url": "https://www.uni-hamburg.de/en/campuscenter/studienorganisation/studienverlauf/beitraege-gebuehren.html"
+    },
+    {
+      "id": "sheffield",
+      "university": "University of Sheffield",
+      "short": "University of Sheffield",
+      "country": "Anh",
+      "city": "Sheffield",
+      "headline": "International Postgraduate Scholarship 2027: £7.000 giảm học phí Master cho sinh viên Việt Nam, xét tự động; International Undergraduate Scholarship £2.500/năm.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "International Postgraduate Scholarship 2027: £7.000 giảm học phí Master cho sinh viên Việt Nam, xét tự động; International Undergraduate Scholarship £2.500/năm. Master: nhập học 09/2027, chấp nhận offer trước 6/7/2027 16:00 giờ Anh. Bachelor: chọn Sheffield firm/insurance trước 2/6/2027, duy trì điểm trung bình 60%.",
+      "campus_image_url": "assets/sheffield-campus.jpg",
+      "logo_url": "assets/sheffield-logo.png",
+      "active": true,
+      "source_url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+    },
+    {
+      "id": "newcastleUK",
+      "university": "Newcastle University",
+      "short": "Newcastle University",
+      "country": "Anh",
+      "city": "Newcastle",
+      "headline": "Vice-Chancellor's International Scholarship £7.000/năm cho Bachelor sinh viên Việt Nam; Vice-Chancellor's Excellence Scholarship đến 50% học phí Bachelor/Master.",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Vice-Chancellor's International Scholarship £7.000/năm cho Bachelor sinh viên Việt Nam; Vice-Chancellor's Excellence Scholarship đến 50% học phí Bachelor/Master. Bachelor: nộp UCAS trước 13/1/2027, Excellence hạn đơn 2/4/2027, cần ABB hoặc tương đương. Master Excellence 30 suất, hạn 8/6/2027.",
+      "campus_image_url": "assets/newcastle-campus.jpg",
+      "logo_url": "assets/newcastle-logo.png",
+      "active": true,
+      "source_url": "https://www.ncl.ac.uk/undergraduate/fees-funding/scholarships-bursaries/vc-international/"
+    },
+    {
+      "id": "coventry",
+      "university": "Coventry University",
+      "short": "Coventry University",
+      "country": "Anh",
+      "city": "Coventry",
+      "headline": "Coventry University Group Scholarship: £2.000/năm cho sinh viên tự túc ngoài UK/EU, mọi kỳ nhập học 2026/27 và 2027/28, không cần đơn riêng.",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027",
+      "intake_key": "2027-09",
+      "details": "Coventry University Group Scholarship: £2.000/năm cho sinh viên tự túc ngoài UK/EU, mọi kỳ nhập học 2026/27 và 2027/28, không cần đơn riêng. Điều kiện: đóng đủ tiền đặt cọc CAS đúng hạn trong offer letter và nhập học thành công; không áp dụng học online/Wrocław.",
+      "campus_image_url": "assets/coventry-campus.jpg",
+      "logo_url": "assets/coventry-logo.png",
+      "active": true,
+      "source_url": "https://www.coventry.ac.uk/scholarships/coventry-university-group-scholarship/"
+    },
+    {
+      "id": "miamiOhio",
+      "university": "Miami University (Ohio)",
+      "short": "Miami University (Ohio)",
+      "country": "Mỹ",
+      "city": "Oxford, Ohio",
+      "headline": "International Merit Scholarship Fall 2027: lên đến 50% học phí (GPA quy đổi 3.25+ hoặc IB 36+); các mức lên đến 20%/30%/40% theo GPA 2.50–3.24, tự động xét khi nộp hồ sơ, không bảo đảm nhận",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Fall 2027",
+      "intake_key": "2027-09",
+      "details": "International Merit Scholarship Fall 2027: lên đến 50% học phí (GPA quy đổi 3.25+ hoặc IB 36+); các mức lên đến 20%/30%/40% theo GPA 2.50–3.24, tự động xét khi nộp hồ sơ, không bảo đảm nhận Trang chính thức ghi rõ bảng Fall 2027. Ưu tiên xét học bổng cho hồ sơ nộp trước 01/12; logo chính thức miamioh.edu, ảnh aerial campus chính thức, đã mở xem.",
+      "campus_image_url": "assets/miamiOhio-campus.jpg",
+      "logo_url": "assets/miamiOhio-logo.png",
+      "active": true,
+      "source_url": "https://miamioh.edu/onestop/financial-aid/funding-opportunities/scholarships/international-scholarships.html"
+    },
+    {
+      "id": "cincinnati",
+      "university": "University of Cincinnati",
+      "short": "University of Cincinnati",
+      "country": "Mỹ",
+      "city": "Cincinnati",
+      "headline": "International Outreach Award: USD 5,000–15,000/năm tại Uptown (Main) Campus, xét tự động theo hồ sơ (GPA tối thiểu 3.0 để được xét), gia hạn tối đa 8 học kỳ; chỉ trừ vào phần phụ phí non-resident",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Outreach Award: USD 5,000–15,000/năm tại Uptown (Main) Campus, xét tự động theo hồ sơ (GPA tối thiểu 3.0 để được xét), gia hạn tối đa 8 học kỳ; chỉ trừ vào phần phụ phí non-resident Hồ sơ hoàn chỉnh trước 01/11 mới được bảo đảm xét học bổng theo trang chính thức. Ảnh campus chính thức uc.edu, logo UC thật, đã mở xem.",
+      "campus_image_url": "assets/cincinnati-campus.jpg",
+      "logo_url": "assets/cincinnati-logo.png",
+      "active": true,
+      "source_url": "https://www.admissions.uc.edu/information/international/finance/scholarship.html"
+    },
+    {
+      "id": "washingtonState",
+      "university": "Washington State University",
+      "short": "Washington State University",
+      "country": "Mỹ",
+      "city": "Pullman",
+      "headline": "International Academic Award (tự động khi trúng tuyển): miễn giảm học phí USD 4,000/năm nếu GPA từ 3.60, USD 2,000/năm nếu GPA 3.0–3.59, gia hạn theo điều kiện của trường",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Academic Award (tự động khi trúng tuyển): miễn giảm học phí USD 4,000/năm nếu GPA từ 3.60, USD 2,000/năm nếu GPA 3.0–3.59, gia hạn theo điều kiện của trường Id tránh trùng wsu (Western Sydney) trong danh sách hiện có. Ảnh aerial Pullman chính thức wsu.edu, logo WSU Pullman thật, đã mở xem.",
+      "campus_image_url": "assets/washingtonState-campus.jpg",
+      "logo_url": "assets/washingtonState-logo.png",
+      "active": true,
+      "source_url": "https://ip.wsu.edu/future-students/tuition-fees/scholarships-funding/"
+    },
+    {
+      "id": "nebraskaLincoln",
+      "university": "University of Nebraska–Lincoln",
+      "short": "University of Nebraska–Lincoln",
+      "country": "Mỹ",
+      "city": "Lincoln",
+      "headline": "Global Scholarships cho sinh viên quốc tế: Global Laureate lên đến USD 15,000/năm (tối đa USD 60,000/4 năm), Global Ambassador lên đến USD 10,000/năm, Global Delegate lên đến USD 4,000/năm; xét khi trúng tuyển",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Global Scholarships cho sinh viên quốc tế: Global Laureate lên đến USD 15,000/năm (tối đa USD 60,000/4 năm), Global Ambassador lên đến USD 10,000/năm, Global Delegate lên đến USD 4,000/năm; xét khi trúng tuyển Ảnh aerial City Campus chính thức unl.edu, logo University of Nebraska–Lincoln thật, đã mở xem.",
+      "campus_image_url": "assets/nebraskaLincoln-campus.jpg",
+      "logo_url": "assets/nebraskaLincoln-logo.png",
+      "active": true,
+      "source_url": "https://admissions.unl.edu/cost/scholarships/global-laureate-scholarship/"
+    },
+    {
+      "id": "kentState",
+      "university": "Kent State University",
+      "short": "Kent State University",
+      "country": "Mỹ",
+      "city": "Kent, Ohio",
+      "headline": "Global Scholarship tự động cho sinh viên quốc tế bậc cử nhân tại Kent Campus: USD 12,000/năm (GPA 3.70+), USD 10,000 (3.6–3.69), USD 7,000 (3.5–3.59), USD 4,300 (dưới 3.50); vào Honors College USD 15,000 + USD 2,000 Honors",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Fall 2027 (trúng tuyển trước 01/07/2027)",
+      "intake_key": "2027-09",
+      "details": "Global Scholarship tự động cho sinh viên quốc tế bậc cử nhân tại Kent Campus: USD 12,000/năm (GPA 3.70+), USD 10,000 (3.6–3.69), USD 7,000 (3.5–3.59), USD 4,300 (dưới 3.50); vào Honors College USD 15,000 + USD 2,000 Honors Bảng mức theo GPA trên trang chính thức kent.edu (subdomain cmsdev), gia hạn khi học toàn thời gian trực tiếp và đạt học lực tốt. Ảnh drone campus chính thức, logo Kent State thật, đã mở xem.",
+      "campus_image_url": "assets/kentState-campus.jpg",
+      "logo_url": "assets/kentState-logo.png",
+      "active": true,
+      "source_url": "https://cmsdev.kent.edu/admissions/international-students-scholarship-resources"
+    },
+    {
+      "id": "idaho",
+      "university": "University of Idaho",
+      "short": "University of Idaho",
+      "country": "Mỹ",
+      "city": "Moscow, Idaho",
+      "headline": "Invitation to Idaho: học bổng tự động cho sinh viên quốc tế mới, trị giá gần USD 16,000/năm (học phí quốc tế giảm từ USD 29,016 xuống USD 13,294/năm theo trang trường), gia hạn tối đa 4 năm nếu GPA từ 2.5",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Invitation to Idaho: học bổng tự động cho sinh viên quốc tế mới, trị giá gần USD 16,000/năm (học phí quốc tế giảm từ USD 29,016 xuống USD 13,294/năm theo trang trường), gia hạn tối đa 4 năm nếu GPA từ 2.5 Ảnh campus chính thức uidaho.edu, logo University of Idaho thật, đã mở xem. Moscow là thành phố ở bang Idaho, Mỹ.",
+      "campus_image_url": "assets/idaho-campus.jpg",
+      "logo_url": "assets/idaho-logo.png",
+      "active": true,
+      "source_url": "https://www.uidaho.edu/financial-aid/scholarships/international-scholarship"
+    },
+    {
+      "id": "drexel",
+      "university": "Drexel University",
+      "short": "Drexel University",
+      "country": "Mỹ",
+      "city": "Philadelphia",
+      "headline": "Merit scholarship tự động xét cho ứng viên quốc tế bậc cử nhân: Regular Decision USD 10,000–35,000/năm, Early Decision/Early Action USD 20,000–35,000/năm",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Fall 2027",
+      "intake_key": "2027-09",
+      "details": "Merit scholarship tự động xét cho ứng viên quốc tế bậc cử nhân: Regular Decision USD 10,000–35,000/năm, Early Decision/Early Action USD 20,000–35,000/năm Trang chính thức ghi rõ ứng viên quốc tế tự động được xét merit. Ảnh campus chính thức drexel.edu, logo Drexel thật, đã mở xem.",
+      "campus_image_url": "assets/drexel-campus.jpg",
+      "logo_url": "assets/drexel-logo.png",
+      "active": true,
+      "source_url": "https://drexel.edu/admissions/financial-aid-affordability/undergrad/opportunities"
+    },
+    {
+      "id": "dayton",
+      "university": "University of Dayton",
+      "short": "University of Dayton",
+      "country": "Mỹ",
+      "city": "Dayton, Ohio",
+      "headline": "International merit scholarship lên đến USD 34,000/năm trừ học phí cho sinh viên quốc tế bậc cử nhân, tự động xét khi nộp hồ sơ; trường không có học bổng toàn phần học phí cho nhóm này",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International merit scholarship lên đến USD 34,000/năm trừ học phí cho sinh viên quốc tế bậc cử nhân, tự động xét khi nộp hồ sơ; trường không có học bổng toàn phần học phí cho nhóm này Ảnh aerial campus chính thức udayton.edu, logo University of Dayton thật, đã mở xem.",
+      "campus_image_url": "assets/dayton-campus.jpg",
+      "logo_url": "assets/dayton-logo.png",
+      "active": true,
+      "source_url": "https://udayton.edu/tuition-aid/international/undergraduate.php"
+    },
+    {
+      "id": "saintLouis",
+      "university": "Saint Louis University",
+      "short": "Saint Louis University",
+      "country": "Mỹ",
+      "city": "St. Louis",
+      "headline": "Merit scholarships bậc cử nhân, tự động xét (sinh viên quốc tế được xét merit khi nộp hồ sơ): Billiken lên đến USD 17,000/học kỳ, Ignatian USD 18,000/học kỳ, University USD 19,000/học kỳ, Vice Presidents' USD 20,500/học kỳ, tối đa 10 học kỳ",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Fall 2027",
+      "intake_key": "2027-09",
+      "details": "Merit scholarships bậc cử nhân, tự động xét (sinh viên quốc tế được xét merit khi nộp hồ sơ): Billiken lên đến USD 17,000/học kỳ, Ignatian USD 18,000/học kỳ, University USD 19,000/học kỳ, Vice Presidents' USD 20,500/học kỳ, tối đa 10 học kỳ Mức ghi theo học kỳ đúng nguyên văn trang chính thức, không tự nhân thành năm. Nộp trước 01/12 để tự động xét, sau đó tùy quỹ. Ảnh campus chính thức slu.edu, logo SLU thật, đã mở xem.",
+      "campus_image_url": "assets/saintLouis-campus.jpg",
+      "logo_url": "assets/saintLouis-logo.png",
+      "active": true,
+      "source_url": "https://hr.slu.edu/financial-aid/types-of-aid/scholarships.php"
+    },
+    {
+      "id": "illinoisTech",
+      "university": "Illinois Institute of Technology",
+      "short": "Illinois Institute of Technology",
+      "country": "Mỹ",
+      "city": "Chicago",
+      "headline": "Học bổng cho sinh viên quốc tế bậc cử nhân: USD 60,000–80,000 cho 4 năm học, tự động xét theo hồ sơ, không cần đơn học bổng riêng",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Học bổng cho sinh viên quốc tế bậc cử nhân: USD 60,000–80,000 cho 4 năm học, tự động xét theo hồ sơ, không cần đơn học bổng riêng Ảnh Mies Campus thật, logo Illinois Institute of Technology thật, đã mở xem.",
+      "campus_image_url": "assets/illinoisTech-campus.jpg",
+      "logo_url": "assets/illinoisTech-logo.png",
+      "active": true,
+      "source_url": "https://www.iit.edu/admissions-aid/tuition-and-aid/scholarships/international-undergraduate-student-scholarships"
+    },
+    {
+      "id": "uowDubai",
+      "university": "University of Wollongong in Dubai",
+      "short": "University of Wollongong in Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "headline": "Academic Merit Scholarship bậc cử nhân: 15%–50% học phí mỗi trimester theo điểm đầu vào (chương trình cử nhân 4 năm gồm năm dự bị tích hợp; diện advanced entry 3 năm là 10%–25%)",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ trimester 2027",
+      "intake_key": "2027",
+      "details": "Academic Merit Scholarship bậc cử nhân: 15%–50% học phí mỗi trimester theo điểm đầu vào (chương trình cử nhân 4 năm gồm năm dự bị tích hợp; diện advanced entry 3 năm là 10%–25%) Ảnh campus Dubai Knowledge Park chính thức uowdubai.ac.ae, logo UOWD chính thức, đã mở xem. Không trùng uow (Wollongong Úc) và uowMalaysia hiện có.",
+      "campus_image_url": "assets/uowDubai-campus.jpg",
+      "logo_url": "assets/uowDubai-logo.png",
+      "active": true,
+      "source_url": "https://www.uowdubai.ac.ae/join-uowd/scholarships/bachelor-scholarships-for-new-students"
+    },
+    {
+      "id": "birminghamDubai",
+      "university": "University of Birmingham Dubai",
+      "short": "University of Birmingham Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "headline": "Undergraduate Academic Merit Scholarship kỳ 09/2027: lên đến 30% học phí mỗi năm theo điểm đầu vào, mở cho mọi quốc tịch, tự động xét từ hồ sơ nhập học",
+      "value_percent": 30,
+      "study_level": [
+        "Foundation,",
+        "Bachelor"
+      ],
+      "intake": "Tháng 9/2027",
+      "intake_key": "2027-09",
+      "details": "Undergraduate Academic Merit Scholarship kỳ 09/2027: lên đến 30% học phí mỗi năm theo điểm đầu vào, mở cho mọi quốc tịch, tự động xét từ hồ sơ nhập học Ảnh campus Dubai chính thức birmingham.ac.uk có biển trường, logo University of Birmingham Dubai thật, đã mở xem.",
+      "campus_image_url": "assets/birminghamDubai-campus.jpg",
+      "logo_url": "assets/birminghamDubai-logo.png",
+      "active": true,
+      "source_url": "https://www.birmingham.ac.uk/dubai/study/fees/scholarships/undergraduate-academic-merit-september-2027"
+    },
+    {
+      "id": "americanSharjah",
+      "university": "American University of Sharjah",
+      "short": "American University of Sharjah",
+      "country": "UAE",
+      "city": "Sharjah",
+      "headline": "President's Scholarship cho ứng viên học phổ thông ngoài UAE: 100% học phí và phí lab, trợ cấp hằng tháng, nhà ở trong campus, 3 vé máy bay khứ hồi và bảo hiểm y tế (hạn Fall 2027: 01/04/2027, IELTS 7.0); Merit Scholarships 10%–20% học phí và phí lab cho điểm trung bình từ 95% lớp 10–11",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Fall 2027",
+      "intake_key": "2027-09",
+      "details": "President's Scholarship cho ứng viên học phổ thông ngoài UAE: 100% học phí và phí lab, trợ cấp hằng tháng, nhà ở trong campus, 3 vé máy bay khứ hồi và bảo hiểm y tế (hạn Fall 2027: 01/04/2027, IELTS 7.0); Merit Scholarships 10%–20% học phí và phí lab cho điểm trung bình từ 95% lớp 10–11 Ảnh campus chính thức aus.edu, logo AUS thật, đã mở xem.",
+      "campus_image_url": "assets/americanSharjah-campus.jpg",
+      "logo_url": "assets/americanSharjah-logo.png",
+      "active": true,
+      "source_url": "https://www.aus.edu/admissions/financial-grants-and-scholarships"
+    },
+    {
+      "id": "heriotWattDubai",
+      "university": "Heriot-Watt University Dubai",
+      "short": "Heriot-Watt University Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "headline": "Undergraduate Merit Scholarship 30%/40%/50% theo điểm đầu vào — lưu ý phần trăm tính trên học phí ròng năm đầu và chia đều các năm học, không phải giảm 30%–50% học phí mỗi năm",
+      "value_percent": 50,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Undergraduate Merit Scholarship 30%/40%/50% theo điểm đầu vào — lưu ý phần trăm tính trên học phí ròng năm đầu và chia đều các năm học, không phải giảm 30%–50% học phí mỗi năm Diễn đạt đúng cơ chế chia đều của trường để tránh hiểu nhầm giá trị. Ảnh campus Dubai chính thức hw.ac.uk, logo Heriot-Watt Dubai thật, đã mở xem.",
+      "campus_image_url": "assets/heriotWattDubai-campus.jpg",
+      "logo_url": "assets/heriotWattDubai-logo.png",
+      "active": true,
+      "source_url": "https://www.hw.ac.uk/dubai/study/fees-and-funding/scholarships-and-discounts/undergraduate-merit-scholarship"
+    },
+    {
+      "id": "canadianDubai",
+      "university": "Canadian University Dubai",
+      "short": "Canadian University Dubai",
+      "country": "UAE",
+      "city": "Dubai",
+      "headline": "Academic Excellence Scholarship bậc cử nhân: miễn 10%–50% học phí theo điểm trung bình phổ thông (10% từ 79%, 20% từ 85%, 30% từ 90%, 40% từ 95%, 50% từ 99%); hạn nộp học bổng kỳ Fall 07/07, kỳ Spring 20/12, duy trì theo CGPA rất cao 3.8–3.98",
+      "value_percent": 99,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ 2027",
+      "intake_key": "2027",
+      "details": "Academic Excellence Scholarship bậc cử nhân: miễn 10%–50% học phí theo điểm trung bình phổ thông (10% từ 79%, 20% từ 85%, 30% từ 90%, 40% từ 95%, 50% từ 99%); hạn nộp học bổng kỳ Fall 07/07, kỳ Spring 20/12, duy trì theo CGPA rất cao 3.8–3.98 Mức 10% áp dụng cho sinh viên mới từ kỳ Spring 2027 theo trang chính thức. Ảnh tòa nhà campus chính thức cud.ac.ae có lá phong đỏ, logo thật, đã mở xem.",
+      "campus_image_url": "assets/canadianDubai-campus.jpg",
+      "logo_url": "assets/canadianDubai-logo.png",
+      "active": true,
+      "source_url": "https://www.cud.ac.ae/scholarships"
+    },
+    {
+      "id": "khalifa",
+      "university": "Khalifa University of Science and Technology",
+      "short": "Khalifa University of Science and Technology",
+      "country": "UAE",
+      "city": "Abu Dhabi",
+      "headline": "Graduate Scholarship for International Students: Master Tier I–II miễn 100% học phí kèm sách, nhà ở, bảo hiểm, vé máy bay và phí visa (Tier III miễn 50%); PhD các tier miễn 25%–100% học phí, một số tier kèm trợ cấp hằng tháng",
+      "value_percent": 100,
+      "study_level": [
+        "Master,",
+        "PhD"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "Graduate Scholarship for International Students: Master Tier I–II miễn 100% học phí kèm sách, nhà ở, bảo hiểm, vé máy bay và phí visa (Tier III miễn 50%); PhD các tier miễn 25%–100% học phí, một số tier kèm trợ cấp hằng tháng Xét học bổng trong quá trình nhập học, không bảo đảm nhận. Ảnh campus chính thức ku.ac.ae, biểu tượng logo Khalifa University thật, đã mở xem.",
+      "campus_image_url": "assets/khalifa-campus.jpg",
+      "logo_url": "assets/khalifa-logo.png",
+      "active": true,
+      "source_url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students"
+    },
+    {
+      "id": "qatarUniversity",
+      "university": "Qatar University",
+      "short": "Qatar University",
+      "country": "Qatar",
+      "city": "Doha",
+      "headline": "International Students Scholarship bậc cử nhân cho sinh viên quốc tế xuất sắc: miễn học phí và phí sách, trợ cấp 500 QR/tháng, nhà ở sinh viên kèm đưa đón campus, vé máy bay khứ hồi hằng năm và giấy phép cư trú do trường bảo lãnh",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Nhập học năm 2027",
+      "intake_key": "2027",
+      "details": "International Students Scholarship bậc cử nhân cho sinh viên quốc tế xuất sắc: miễn học phí và phí sách, trợ cấp 500 QR/tháng, nhà ở sinh viên kèm đưa đón campus, vé máy bay khứ hồi hằng năm và giấy phép cư trú do trường bảo lãnh Không áp dụng cho chuyển trường, visiting, non-degree hay bằng cử nhân thứ hai. Ảnh campus chính thức qu.edu.qa, logo Qatar University thật, đã mở xem.",
+      "campus_image_url": "assets/qatarUniversity-campus.jpg",
+      "logo_url": "assets/qatarUniversity-logo.png",
+      "active": true,
+      "source_url": "https://www.qu.edu.qa/en-us/students/admission/scholarships"
+    },
+    {
+      "id": "utrecht",
+      "university": "Utrecht University",
+      "short": "Utrecht University",
+      "country": "Hà Lan",
+      "city": "Utrecht",
+      "headline": "NL Scholarship cho sinh viên ngoài EEA: €5.000, €10.000 hoặc €15.000 hỗ trợ năm đầu Master",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — nộp hồ sơ Master trước 01/02/2027 nếu xin học bổng",
+      "intake_key": "2027-09",
+      "details": "NL Scholarship cho sinh viên ngoài EEA: €5.000, €10.000 hoặc €15.000 hỗ trợ năm đầu Master Trang chính thức UU xác nhận 3 mức €5.000/€10.000/€15.000 năm đầu cho non-EEA; hạn 01/02 cho ứng viên học bổng theo trang admission chính thức của các chương trình Master UU. Utrecht Excellence Scholarship đã ngừng cho khóa 2026-27 nên không dùng mức cũ.",
+      "campus_image_url": "assets/utrecht-campus.jpg",
+      "logo_url": "assets/utrecht-logo.png",
+      "active": true,
+      "source_url": "https://www.uu.nl/en/masters/general-information/application-and-admission/scholarships-and-grants/nl-scholarship"
+    },
+    {
+      "id": "tilburg",
+      "university": "Tilburg University",
+      "short": "Tilburg University",
+      "country": "Hà Lan",
+      "city": "Tilburg",
+      "headline": "Tilburg University Waiver: giảm 50% học phí Master 1 năm, 21 suất năm 2027-28",
+      "value_percent": 50,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp chương trình + waiver 01/04/2027",
+      "intake_key": "2027-09",
+      "details": "Tilburg University Waiver: giảm 50% học phí Master 1 năm, 21 suất năm 2027-28 Việt Nam nằm trong danh sách nước đủ điều kiện (quốc tịch non-EEA, bằng gần nhất học tại Việt Nam). Áp dụng Master regular 1 năm bắt đầu 09/2027 (ngoại lệ MSc Cognitive Science and AI 2 năm); quá số suất thì bốc thăm trong nhóm đủ điều kiện/đã admitted.",
+      "campus_image_url": "assets/tilburg-campus.jpg",
+      "logo_url": "assets/tilburg-logo.png",
+      "active": true,
+      "source_url": "https://www.tilburguniversity.edu/education/masters-programs/tuition-fees-scholarships/dei-waiver"
+    },
+    {
+      "id": "twente",
+      "university": "University of Twente",
+      "short": "University of Twente",
+      "country": "Hà Lan",
+      "city": "Enschede",
+      "headline": "University of Twente Scholarship (UTS): €3.000–€22.000/năm cho Master ngoài EU/EEA, chương trình 2 năm có thể nhận tiếp năm 2",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp học bổng 01/04/2027 16:00 CET (cần thư admission trước)",
+      "intake_key": "2027-09",
+      "details": "University of Twente Scholarship (UTS): €3.000–€22.000/năm cho Master ngoài EU/EEA, chương trình 2 năm có thể nhận tiếp năm 2 Trang chính thức UT xác nhận non-EU/EEA, bắt đầu 09/2027, năm 2 nhận mức tương tự nếu đạt tiến độ, kết quả đầu 05/2027; bảng số tiền €3.000–€22.000 và hạn 01/04/2027 16:00 CET không hiện trong text fetch nhưng đồng nhất ở nhiều nguồn phụ cập nhật 12/2026 — kiểm tra lại trên trang chính thức khi tư vấn. Không áp dụng Master ITC/pre-Master.",
+      "campus_image_url": "assets/twente-campus.jpg",
+      "logo_url": "assets/twente-logo.png",
+      "active": true,
+      "source_url": "https://www.utwente.nl/en/itc/education/study-costs/scholarships/scholarship-finder/university-of-twente-scholarship/"
+    },
+    {
+      "id": "radboud",
+      "university": "Radboud University",
+      "short": "Radboud University",
+      "country": "Hà Lan",
+      "city": "Nijmegen",
+      "headline": "Radboud Scholarship Programme: học phí Master giảm còn €2.771/năm (thay vì khoảng €19.000), tối đa 32 suất 2027/28",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp OSIRIS 31/01/2027 23:59 CET",
+      "intake_key": "2027-09",
+      "details": "Radboud Scholarship Programme: học phí Master giảm còn €2.771/năm (thay vì khoảng €19.000), tối đa 32 suất 2027/28 Master dạy bằng tiếng Anh bắt đầu 01/09/2027, ứng viên non-EU/EEA; mức học phí sau học bổng €2.771 cố định theo trang chính thức.",
+      "campus_image_url": "assets/radboud-campus.jpg",
+      "logo_url": "assets/radboud-logo.png",
+      "active": true,
+      "source_url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme"
+    },
+    {
+      "id": "sciences-po",
+      "university": "Sciences Po",
+      "short": "Sciences Po",
+      "country": "Pháp",
+      "city": "Paris",
+      "headline": "Émile Boutmy Scholarship bậc Bachelor: miễn toàn bộ học phí hoặc miễn €9.500/năm cho sinh viên ngoài EU",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp 13/01/2027 (học sinh trường trung học ngoài Pháp)",
+      "intake_key": "2027-09",
+      "details": "Émile Boutmy Scholarship bậc Bachelor: miễn toàn bộ học phí hoặc miễn €9.500/năm cho sinh viên ngoài EU Chỉ ghi Bachelor vì vòng Master (€18.500/năm) đã đóng 29/11/2026. Điều kiện: nộp lần đầu, ngoài EU, hộ gia đình không đóng thuế trong EU. Hạn rất gấp.",
+      "campus_image_url": "assets/sciences-po-campus.jpg",
+      "logo_url": "assets/sciences-po-logo.png",
+      "active": true,
+      "source_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship"
+    },
+    {
+      "id": "paris-saclay",
+      "university": "Université Paris-Saclay",
+      "short": "Université Paris-Saclay",
+      "country": "Pháp",
+      "city": "Paris-Saclay",
+      "headline": "International Master's Scholarship: €10.000/năm + tối đa €900/năm hỗ trợ đi lại/visa",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — mốc nộp 2027 chưa công bố (vòng trước: ứng viên nộp đến 31/03)",
+      "intake_key": "2027-09",
+      "details": "International Master's Scholarship: €10.000/năm + tối đa €900/năm hỗ trợ đi lại/visa Quốc tịch nước ngoài, dưới 30 tuổi, lần đầu đăng ký học tại Pháp; coordinator chương trình chọn sau admission, không nộp trực tiếp ban đầu. Tại 30/12/2026 trang chính thức vẫn ghi mốc 2026 (coordinator chọn đến 25/03/2026, ứng viên nộp đến 31/03/2026) — không tự suy ngày 2027, cần theo dõi cập nhật.",
+      "campus_image_url": "assets/paris-saclay-campus.jpg",
+      "logo_url": "assets/paris-saclay-logo.png",
+      "active": true,
+      "source_url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+    },
+    {
+      "id": "ku-leuven",
+      "university": "KU Leuven",
+      "short": "KU Leuven",
+      "country": "Bỉ",
+      "city": "Leuven",
+      "headline": "KU Leuven ASEAN Scholarship: miễn toàn bộ học phí Master (chỉ đóng khoảng €140 phí hành chính/năm) + €4.000 hỗ trợ toàn khóa",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp 15/01/2027 23:59 CET",
+      "intake_key": "2027-09",
+      "details": "KU Leuven ASEAN Scholarship: miễn toàn bộ học phí Master (chỉ đóng khoảng €140 phí hành chính/năm) + €4.000 hỗ trợ toàn khóa Việt Nam nằm trong danh sách quốc tịch ASEAN đủ điều kiện; phải cư trú tại nước đủ điều kiện khi nộp. Cùng quy trình còn được xét Inspiring the Outstanding Scholarship €13.200/năm tối đa 2 năm + miễn học phí (1 suất) và Master Mind.",
+      "campus_image_url": "assets/ku-leuven-campus.jpg",
+      "logo_url": "assets/ku-leuven-logo.png",
+      "active": true,
+      "source_url": "https://www.kuleuven.be/scholarships/year/2027-2028/ku-leuven-asean-scholarship"
+    },
+    {
+      "id": "ghent",
+      "university": "Ghent University",
+      "short": "Ghent University",
+      "country": "Bỉ",
+      "city": "Ghent",
+      "headline": "Master Mind Scholarship 2027-28: grant một lần €5.375 + học phí giảm xuống mức EEA €1.229,70 (thay vì €12.557,70/60 ECTS), 5 suất tại Ghent",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — cần Letter of Admission trước 01/03/2027 để được đề cử",
+      "intake_key": "2027-09",
+      "details": "Master Mind Scholarship 2027-28: grant một lần €5.375 + học phí giảm xuống mức EEA €1.229,70 (thay vì €12.557,70/60 ECTS), 5 suất tại Ghent Không nộp học bổng trực tiếp; trường đề cử từ ứng viên đã có Letter of Admission (nên nộp chương trình trước 01/02/2027). Không dùng mức chung €10.750/năm của Study in Flanders vì trang Ghent ghi rõ €5.375 một lần.",
+      "campus_image_url": "assets/ghent-campus.jpg",
+      "logo_url": "assets/ghent-logo.png",
+      "active": true,
+      "source_url": "https://www.ugent.be/en/research/funding/globalsouth/master-mind/overview.htm"
+    },
+    {
+      "id": "lund",
+      "university": "Lund University",
+      "short": "Lund University",
+      "country": "Thụy Điển",
+      "city": "Lund",
+      "headline": "Lund University Global Scholarship: hỗ trợ một phần đến toàn bộ học phí Master (chỉ học phí, không gồm sinh hoạt)",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — nộp chương trình đến 15/01/2027, học bổng mở đầu tháng 02/2027",
+      "intake_key": "2027-09",
+      "details": "Lund University Global Scholarship: hỗ trợ một phần đến toàn bộ học phí Master (chỉ học phí, không gồm sinh hoạt) Tổng quỹ khoảng SEK 26 triệu/năm; tỷ lệ tùy chương trình/khoa, trang chính thức không công bố khoảng % cố định nên không ghi số %. Bachelor chỉ vài chương trình chọn lọc ngoại lệ nên ghi Master.",
+      "campus_image_url": "assets/lund-campus.jpg",
+      "logo_url": "assets/lund-logo.png",
+      "active": true,
+      "source_url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards"
+    },
+    {
+      "id": "uppsala",
+      "university": "Uppsala University",
+      "short": "Uppsala University",
+      "country": "Thụy Điển",
+      "city": "Uppsala",
+      "headline": "Uppsala University Global Scholarship: miễn toàn bộ học phí Master (không gồm sinh hoạt)",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — admission đến 15/01/2027, nộp học bổng 16/01–01/02/2027",
+      "intake_key": "2027-09",
+      "details": "Uppsala University Global Scholarship: miễn toàn bộ học phí Master (không gồm sinh hoạt) Chương trình Master phải xếp nguyện vọng 1 trên University Admissions mới đủ điều kiện xét học bổng.",
+      "campus_image_url": "assets/uppsala-campus.jpg",
+      "logo_url": "assets/uppsala-logo.png",
+      "active": true,
+      "source_url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships.html"
+    },
+    {
+      "id": "aalto",
+      "university": "Aalto University",
+      "short": "Aalto University",
+      "country": "Phần Lan",
+      "city": "Espoo",
+      "headline": "Aalto University Excellence Scholarship: miễn toàn bộ học phí, số lượng rất hạn chế, xét cùng hồ sơ admission",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — Master nộp đến 05/01/2027, Bachelor tiếng Anh 07–22/01/2027",
+      "intake_key": "2027-09",
+      "details": "Aalto University Excellence Scholarship: miễn toàn bộ học phí, số lượng rất hạn chế, xét cùng hồ sơ admission Trang chính thức hiện tại xác nhận waiver toàn bộ học phí (không dùng thông tin cũ 50%/100%); cạnh tranh cao. Hạn admission thu 2027 theo trang admission chính thức Aalto — Master rất gấp (05/01/2027).",
+      "campus_image_url": "assets/aalto-campus.jpg",
+      "logo_url": "assets/aalto-logo.png",
+      "active": true,
+      "source_url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees"
+    },
+    {
+      "id": "helsinki",
+      "university": "University of Helsinki",
+      "short": "University of Helsinki",
+      "country": "Phần Lan",
+      "city": "Helsinki",
+      "headline": "Học bổng Master vòng 2027: miễn 50% hoặc 100% học phí trong 2 năm (đa số suất là 50%; học phí €13.000–€18.000/năm)",
+      "value_percent": 100,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — vòng nộp Master 05–19/01/2027",
+      "intake_key": "2027-09",
+      "details": "Học bổng Master vòng 2027: miễn 50% hoặc 100% học phí trong 2 năm (đa số suất là 50%; học phí €13.000–€18.000/năm) Trang chính thức xác nhận 50%/100% tuition waiver vòng 2027, thời hạn 2 năm, yêu cầu ít nhất 55 ECTS/năm; không gồm sinh hoạt.",
+      "campus_image_url": "assets/helsinki-campus.jpg",
+      "logo_url": "assets/helsinki-logo.png",
+      "active": true,
+      "source_url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme"
+    },
+    {
+      "id": "copenhagen",
+      "university": "University of Copenhagen",
+      "short": "University of Copenhagen",
+      "country": "Đan Mạch",
+      "city": "Copenhagen",
+      "headline": "Danish Government Scholarship: miễn toàn bộ học phí Master + trợ cấp sinh hoạt cơ bản 22 tháng (mức 2026: DKK 11.225/tháng)",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn admission non-EU 15/01/2027 23:59 CET",
+      "intake_key": "2027-09",
+      "details": "Danish Government Scholarship: miễn toàn bộ học phí Master + trợ cấp sinh hoạt cơ bản 22 tháng (mức 2026: DKK 11.225/tháng) Ứng viên non-EU/EEA/Switzerland được tự động xét khi admission, không nộp học bổng riêng. Mức trợ cấp ghi theo năm 2026 vì mức 2027 chưa công bố.",
+      "campus_image_url": "assets/copenhagen-campus.jpg",
+      "logo_url": "assets/copenhagen-logo.png",
+      "active": true,
+      "source_url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students"
+    },
+    {
+      "id": "bi-norwegian",
+      "university": "BI Norwegian Business School",
+      "short": "BI Norwegian Business School",
+      "country": "Na Uy",
+      "city": "Oslo",
+      "headline": "BI Presidential Scholarship: miễn toàn bộ học phí Master tối đa 2 năm + NOK 50.000/học kỳ trợ cấp sinh hoạt",
+      "value_percent": null,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp 01/03/2027",
+      "intake_key": "2027-09",
+      "details": "BI Presidential Scholarship: miễn toàn bộ học phí Master tối đa 2 năm + NOK 50.000/học kỳ trợ cấp sinh hoạt Dành cho ứng viên quốc tế, campus Oslo/Bergen/Trondheim (ghi Oslo); duy trì theo tiến độ học tập. Trang chính thức xác nhận mức tiền; hạn 01/03/2027 đồng nhất ở các trang học bổng BI liên quan/nguồn phụ.",
+      "campus_image_url": "assets/bi-norwegian-campus.jpg",
+      "logo_url": "assets/bi-norwegian-logo.png",
+      "active": true,
+      "source_url": "https://www.bi.no/en/programmes-and-individual-courses/scholarships/bi-presidential-scholarships"
+    },
+    {
+      "id": "modul-vienna",
+      "university": "Modul University Vienna",
+      "short": "Modul University Vienna",
+      "country": "Áo",
+      "city": "Vienna",
+      "headline": "Supporting Futures (Bachelor) và Graduate Excellence (MSc): giảm tối đa 25% học phí theo GPA/SAT/GMAT, xét trong admission",
+      "value_percent": 25,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — nhận hồ sơ quanh năm, số suất giới hạn (ứng viên cần visa nên nộp sớm)",
+      "intake_key": "2027-09",
+      "details": "Supporting Futures (Bachelor) và Graduate Excellence (MSc): giảm tối đa 25% học phí theo GPA/SAT/GMAT, xét trong admission Trang chính thức xác nhận tối đa 25% cho Bachelor và MSc (MBA tối đa 50%, không đưa vào headline để tránh hiểu nhầm). Không nộp riêng. MCC Scholarship 25–75% chỉ cho một số nước chọn lọc, không giả định Việt Nam đủ điều kiện.",
+      "campus_image_url": "assets/modul-vienna-campus.jpg",
+      "logo_url": "assets/modul-vienna-logo.png",
+      "active": true,
+      "source_url": "https://www.modul.ac.at/study-at-mu/tuition-fees"
+    },
+    {
+      "id": "trinity-dublin",
+      "university": "Trinity College Dublin",
+      "short": "Trinity College Dublin",
+      "country": "Ireland",
+      "city": "Dublin",
+      "headline": "Global Excellence Scholarship: giảm €2.000–€5.000 học phí năm đầu cho sinh viên quốc tế (khu vực Đông Nam Á)",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn khu vực Đông Nam Á & Oceania 15/07/2027 23:59 GMT",
+      "intake_key": "2027-09",
+      "details": "Global Excellence Scholarship: giảm €2.000–€5.000 học phí năm đầu cho sinh viên quốc tế (khu vực Đông Nam Á) Cùng khoảng €2.000–€5.000 và hạn khu vực áp dụng cả Undergraduate; sourceUrl là trang Postgraduate chính thức. Loại trừ một số ngành (Postgraduate: Business, Engineering, Natural Sciences, Computer Science and Statistics; Undergraduate loại trừ thêm Medicine, Dentistry, Acting) — kiểm tra theo ngành khi tư vấn.",
+      "campus_image_url": "assets/trinity-dublin-campus.jpg",
+      "logo_url": "assets/trinity-dublin-logo.png",
+      "active": true,
+      "source_url": "https://www.tcd.ie/study/international/scholarships/postgraduate/gexpg.php"
+    },
+    {
+      "id": "ucd",
+      "university": "University College Dublin",
+      "short": "University College Dublin",
+      "country": "Ireland",
+      "city": "Dublin",
+      "headline": "UCD Global Excellence Scholarships 2027/28: giảm 50% hoặc 100% học phí cho sinh viên non-EU, số lượng hạn chế",
+      "value_percent": 100,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — hạn nộp học bổng 31/03/2027 (cần offer/conditional offer trước)",
+      "intake_key": "2027-09",
+      "details": "UCD Global Excellence Scholarships 2027/28: giảm 50% hoặc 100% học phí cho sinh viên non-EU, số lượng hạn chế Việt Nam thuộc nhóm 'all other regions' hạn 31/03/2027; phải có offer/conditional offer của UCD trước khi nộp học bổng.",
+      "campus_image_url": "assets/ucd-campus.jpg",
+      "logo_url": "assets/ucd-logo.png",
+      "active": true,
+      "source_url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships"
+    },
+    {
+      "id": "padua",
+      "university": "University of Padua",
+      "short": "University of Padua",
+      "country": "Ý",
+      "city": "Padua",
+      "headline": "Padua International Excellence Scholarship: €8.000/năm + miễn học phí (chỉ đóng thuế vùng và stamp duty) cho chương trình dạy bằng tiếng Anh",
+      "value_percent": null,
+      "study_level": [
+        "Bachelor",
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — Call Two nộp đến 01/03/2027 (ngành giới hạn chỗ non-EU: 07/01–07/03/2027)",
+      "intake_key": "2027-09",
+      "details": "Padua International Excellence Scholarship: €8.000/năm + miễn học phí (chỉ đóng thuế vùng và stamp duty) cho chương trình dạy bằng tiếng Anh Tự động xét khi nộp chương trình Bachelor/Master tiếng Anh, chủ yếu vòng tuyển đầu; trang hiện tại ghi tối đa 73 suất (biên bản trường 29/09/2026 nói bản 2027/28 tối đa 76 suất). Hạn admission theo trang How to apply chính thức.",
+      "campus_image_url": "assets/padua-campus.jpg",
+      "logo_url": "assets/padua-logo.png",
+      "active": true,
+      "source_url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme"
+    },
+    {
+      "id": "uic-barcelona",
+      "university": "UIC Barcelona",
+      "short": "UIC Barcelona",
+      "country": "Tây Ban Nha",
+      "city": "Barcelona",
+      "headline": "International Excellence Grants: giảm tối đa 20% học phí Bachelor cho sinh viên quốc tế (trừ Medicine và Dentistry)",
+      "value_percent": 20,
+      "study_level": [
+        "Bachelor"
+      ],
+      "intake": "Kỳ 09/2027 — xét qua kỳ thi riêng của trường (các đợt tháng 11/01/04)",
+      "intake_key": "2027-09",
+      "details": "International Excellence Grants: giảm tối đa 20% học phí Bachelor cho sinh viên quốc tế (trừ Medicine và Dentistry) Yêu cầu điểm trung bình tương đương 8 ở năm đầu baccalaureate và qua kỳ thi riêng; học toàn bộ chương trình tại UIC. Không dùng BEA 20–80% vì yêu cầu gia đình đóng thuế tại Tây Ban Nha/Andorra.",
+      "campus_image_url": "assets/uic-barcelona-campus.jpg",
+      "logo_url": "assets/uic-barcelona-logo.png",
+      "active": true,
+      "source_url": "https://www.uic.es/en/admissions/grants-financial-aid-and-funding/grants-degrees-offered-uic-barcelona"
+    },
+    {
+      "id": "nova-sbe",
+      "university": "Nova School of Business and Economics",
+      "short": "Nova School of Business and Economics",
+      "country": "Bồ Đào Nha",
+      "city": "Carcavelos",
+      "headline": "Merit Scholarship giảm 20% hoặc 50% học phí Master; Social Mobility Scholarship theo nhu cầu tài chính giảm 20%, 50% hoặc 100% — mở cho mọi quốc gia",
+      "value_percent": 100,
+      "study_level": [
+        "Master"
+      ],
+      "intake": "Kỳ 09/2027 — xét rolling, ngân sách có thể hết trước khi vòng admission kết thúc",
+      "intake_key": "2027-09",
+      "details": "Merit Scholarship giảm 20% hoặc 50% học phí Master; Social Mobility Scholarship theo nhu cầu tài chính giảm 20%, 50% hoặc 100% — mở cho mọi quốc gia Phải bày tỏ nguyện vọng học bổng ngay trong hồ sơ Master, không bổ sung sau; nộp sớm vì ngân sách giới hạn.",
+      "campus_image_url": "assets/nova-sbe-campus.jpg",
+      "logo_url": "assets/nova-sbe-logo.png",
+      "active": true,
+      "source_url": "https://www.novasbe.unl.pt/en/programs/scholarships-funding/masters"
     }
   ]
 }
