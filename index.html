@@ -683,7 +683,7 @@
         <form id="dang-ky" aria-labelledby="registration-title" tabindex="-1" method="post" novalidate>
           <fieldset id="lead-fields">
             <div class="interest-summary" id="interest-summary" aria-live="polite"></div>
-            <input type="hidden" id="lead-school" name="school"><input type="hidden" id="lead-intake" name="intake"><input type="hidden" id="lead-favorites" name="favorites">
+            <input type="hidden" id="lead-school" name="school"><input type="hidden" id="lead-scholarship" name="scholarship"><input type="hidden" id="lead-intake" name="intake"><input type="hidden" id="lead-favorites" name="favorites"><input type="text" id="lead-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
             <div class="fields">
                 <div class="field">
                   <label for="name">Họ và tên <span class="req" aria-hidden="true">*</span></label>
@@ -831,6 +831,10 @@
     try { previewImages = JSON.parse($('#preview-images').textContent) || {}; }
     catch (_) { /* Ảnh dự phòng là tùy chọn. */ }
     const hasScript = !!(window.google && window.google.script);
+    /* LEAD_ENDPOINT: dán URL /exec của Apps Script lead (docs/lead-apps-script.gs) vào đây sau khi deploy.
+       Để trống = chế độ xem trước, form báo rõ chưa gửi. Có URL = gửi thật vào _Leads. */
+    const LEAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxiVUj9kPpIfEY0yN3OvoinP4GsJILtVVGLU4VwYC6_nK2HklHsH_vVcFl_F1wubBqEPg/exec';
+    const leadLive = hasScript || !!LEAD_ENDPOINT;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     const form = $('#dang-ky');
     const countryField = $('#country');
@@ -1693,7 +1697,7 @@
       setTimeout(()=>document.getElementById('name').focus({preventScroll:true}),450);
     });
     function prefillForm(data){
-      document.getElementById('lead-school').value=data.name;
+      document.getElementById('lead-school').value=data.name;document.getElementById('lead-scholarship').value=data.scholarship||'';
       document.getElementById('lead-intake').value=data.intake||'';
       const cf=document.getElementById('country');
       if(cf&&![...cf.options].some(o=>o.value===data.country)){const o=document.createElement('option');o.textContent=data.country;cf.append(o);}
@@ -1863,7 +1867,7 @@
     const fullName = fields.namedItem('name');
     const phone = fields.namedItem('phone');
     [fullName,phone].forEach(el => el.addEventListener('input', () => markField(el,'')));
-    $('.preview').hidden = hasScript;
+    $('.preview').hidden = leadLive;
     function pending(active) {
       sending = active;
       fieldset.disabled = active;
@@ -1887,7 +1891,7 @@
       $$('select',form).forEach(updateSelect);
       fieldset.hidden = true;
       thankYou.hidden = false;
-      if (!hasScript) $('p',thankYou).textContent = 'Gửi thử thành công. Đây là bản xem trước, thông tin của bạn chưa được gửi đến Student World.';
+      if (!leadLive) $('p',thankYou).textContent = 'Gửi thử thành công. Đây là bản xem trước, thông tin của bạn chưa được gửi đến Student World.';
       leadState.textContent = $('h3',thankYou).textContent;
       thankYou.focus({preventScroll:true});
       form.scrollIntoView({block:'nearest'});
@@ -1907,9 +1911,10 @@
         (badName ? fullName : phone).focus();
         return;
       }
-      const lead = {name,phone:number,city:$('#city').value,year:$('#year').value,country:countryField.value,school:document.getElementById('lead-school').value,intake:document.getElementById('lead-intake').value,favorites:document.getElementById('lead-favorites').value,source:new URLSearchParams(location.search).get('src')||''};
+      const qs = new URLSearchParams(location.search);
+      const lead = {name,phone:number,city:$('#city').value,year:$('#year').value,country:countryField.value,school:document.getElementById('lead-school').value,scholarship:document.getElementById('lead-scholarship').value,intake:document.getElementById('lead-intake').value,favorites:document.getElementById('lead-favorites').value,website:document.getElementById('lead-website').value,request_id:(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('r'+Date.now()+'-'+Math.random().toString(36).slice(2,10)),source:qs.get('src')||'',utm_source:qs.get('utm_source')||'',utm_medium:qs.get('utm_medium')||'',utm_campaign:qs.get('utm_campaign')||''};
       pending(true);
-      if (!hasScript) {
+      if (!leadLive) {
         window.setTimeout(thank,700);
         return;
       }
@@ -1937,7 +1942,14 @@
         thank();
       }
       try {
-        google.script.run.withSuccessHandler(completed).withFailureHandler(failed).submitLead(lead);
+        if (hasScript) {
+          google.script.run.withSuccessHandler(completed).withFailureHandler(failed).submitLead(lead);
+        } else {
+          // no-cors: không đọc được JSON trả về (Apps Script khác origin),
+          // chỉ báo thành công sau khi request gửi xong; request_id chống ghi trùng phía server.
+          fetch(LEAD_ENDPOINT, {method:'POST', mode:'no-cors', body:new URLSearchParams(lead)})
+            .then(() => completed({ok:true})).catch(failed);
+        }
       } catch (_) { failed(); }
     });
 
