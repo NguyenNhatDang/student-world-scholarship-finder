@@ -1,0 +1,19 @@
+name: Unzip web assets
+on:
+  push:
+    paths: ['deploy/assets-web.zip']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o deploy/assets-web.zip
+          rm deploy/assets-web.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add optimized web assets" || echo "nothing"
+          git push
