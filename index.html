@@ -416,7 +416,41 @@
     }
   
     /* Finder: chức năng mới ghép vào giao diện gốc */
-.reviews{padding:72px 0;background:#f4fafd}.reviews-box{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;background:#fff;border:1px solid #dfeef6;border-radius:24px;padding:34px;box-shadow:0 14px 34px rgba(34,33,90,.06)}.reviews-box p{color:var(--text);margin-top:12px;max-width:62ch}.reviews-actions{display:flex;flex-direction:column;gap:12px}.reviews-note{font-size:14px;color:var(--muted)}@media(max-width:760px){.reviews{padding:48px 0}.reviews-box{grid-template-columns:1fr;padding:24px}}
+/* Đánh giá tại chỗ: sao + ghi chú, duyệt trước khi hiện */
+.reviews{padding:72px 0;background:#f4fafd}
+.reviews-box{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;background:#fff;border:1px solid #dfeef6;border-radius:24px;padding:36px;box-shadow:0 14px 34px rgba(34,33,90,.06)}
+.reviews-box p{color:var(--text);margin-top:12px;max-width:62ch}
+.reviews-note{font-size:14px;color:var(--muted)}
+.reviews-summary{display:flex;align-items:center;gap:12px;margin-top:20px;font-weight:700;color:var(--navy,#22215A)}
+.reviews-summary .avg{font-size:34px;line-height:1}
+.reviews-summary .stars-static{color:#FBB11A;font-size:20px;letter-spacing:2px}
+.reviews-summary .count{color:var(--muted);font-weight:600;font-size:14px}
+.reviews-list{display:grid;gap:14px;margin-top:20px}
+.review-item{border-top:1px solid #e6f1f7;padding-top:14px}
+.review-item .r-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.review-item .r-name{font-weight:800;color:var(--navy,#22215A)}
+.review-item .r-stars{color:#FBB11A;letter-spacing:2px}
+.review-item .r-text{margin-top:6px;white-space:pre-wrap;overflow-wrap:anywhere}
+.review-item .r-date{font-size:13px;color:var(--muted)}
+.reviews-empty{margin-top:20px;background:#f4fafd;border-radius:16px;padding:18px;color:var(--muted)}
+.review-form{display:grid;gap:14px;align-content:start}
+.review-form h3{font-size:22px;color:var(--navy,#22215A)}
+.review-form label{font-weight:700;font-size:14px;color:var(--navy,#22215A)}
+.star-picker{display:flex;gap:4px}
+.star-picker button{appearance:none;border:0;background:none;cursor:pointer;font-size:38px;line-height:1;padding:2px 3px;color:#d7e5ee;transition:color .15s,transform .15s}
+.star-picker button.on{color:#FBB11A}
+.star-picker button:hover{transform:translateY(-2px)}
+.star-picker button:focus-visible{outline:3px solid #00749e;outline-offset:2px;border-radius:8px}
+.star-hint{font-size:14px;color:var(--muted);min-height:20px}
+.review-form input[type=text],.review-form textarea{width:100%;border:2px solid #dcebf2;border-radius:13px;padding:11px 13px;font:inherit;background:#fff;color:inherit}
+.review-form textarea{min-height:104px;resize:vertical}
+.review-form .char-count{font-size:13px;color:var(--muted);text-align:right}
+.review-status{font-size:14px;font-weight:600;min-height:20px}
+.review-status.ok{color:#00749e}.review-status.err{color:#b3261e}
+.reviews-actions{display:flex;flex-direction:column;gap:12px;margin-top:4px}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+@media(max-width:900px){.reviews-box{grid-template-columns:1fr;gap:26px}}
+@media(max-width:760px){.reviews{padding:48px 0}.reviews-box{padding:24px}.star-picker button{font-size:34px}}
         .finder{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:12px;margin:22px 0 6px;background:#fff;border:1px solid #e3eff6;border-radius:20px;padding:18px;box-shadow:0 14px 34px rgba(34,33,90,.07)}
     .finder label{display:block;font-size:13px;font-weight:700;color:var(--navy,#22215A);margin-bottom:6px}
     .finder input,.finder select{width:100%;border:2px solid #dcebf2;border-radius:13px;padding:11px 13px;font:inherit;background:#fff;color:inherit}
@@ -580,13 +614,40 @@
           <div>
             <p class="kicker">Đánh giá</p>
             <h2 id="reviews-title">Chia sẻ trải nghiệm của bạn</h2>
-            <p>Đánh giá thật từ học sinh và phụ huynh giúp Student World Vietnam cải thiện tư vấn. Khi liên kết Google Reviews chính thức được xác minh, nút đánh giá sẽ dẫn thẳng tới hồ sơ Google của văn phòng để lượt đánh giá được ghi nhận công khai trên Google.</p>
-            <p class="reviews-note">Student World không tự tạo sao, số lượt hay nhận xét mẫu trên trang này.</p>
+            <p>Bạn đã được Student World Vietnam tư vấn? Hãy để lại số sao và ghi chú nhận xét ngay tại đây để các bạn học sinh, phụ huynh khác có thêm thông tin thật trước khi chọn trường.</p>
+            <div class="reviews-summary" id="reviews-summary" hidden>
+              <span class="avg" id="reviews-avg"></span>
+              <span class="stars-static" id="reviews-avg-stars" aria-hidden="true"></span>
+              <span class="count" id="reviews-count"></span>
+            </div>
+            <div class="reviews-list" id="reviews-list"></div>
+            <p class="reviews-empty" id="reviews-empty">Chưa có đánh giá nào được duyệt hiển thị. Hãy là người đầu tiên chia sẻ trải nghiệm của bạn.</p>
+            <p class="reviews-note">Đánh giá được Student World duyệt trước khi hiển thị. Trang này không tự tạo sao, số lượt hay nhận xét mẫu.</p>
           </div>
-          <div class="reviews-actions">
-            <a class="pill primary" id="google-review-link" href="#dang-ky" aria-disabled="true">Đánh giá trên Google — đang cập nhật liên kết</a>
-            <a class="pill secondary" href="#dang-ky">Đăng ký tư vấn miễn phí</a>
-          </div>
+          <form class="review-form" id="review-form" novalidate>
+            <h3>Đánh giá của bạn</h3>
+            <div>
+              <label id="star-label">Bạn chấm mấy sao? <span aria-hidden="true">*</span></label>
+              <div class="star-picker" id="star-picker" role="radiogroup" aria-labelledby="star-label"></div>
+              <p class="star-hint" id="star-hint" aria-live="polite">Chạm vào sao để chọn từ 1 đến 5.</p>
+            </div>
+            <div>
+              <label for="review-name">Tên của bạn</label>
+              <input type="text" id="review-name" maxlength="60" autocomplete="name" placeholder="Ví dụ: Minh Anh — phụ huynh học sinh">
+            </div>
+            <div>
+              <label for="review-text">Ghi chú nhận xét <span aria-hidden="true">*</span></label>
+              <textarea id="review-text" maxlength="500" placeholder="Trải nghiệm tư vấn của bạn thế nào? Điều gì làm bạn hài lòng hoặc chưa hài lòng?"></textarea>
+              <p class="char-count"><span id="review-char">0</span>/500</p>
+            </div>
+            <input class="hp" type="text" id="review-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="pill primary" id="review-submit">Gửi đánh giá</button>
+            <p class="review-status" id="review-status" role="status" aria-live="polite"></p>
+            <div class="reviews-actions">
+              <a class="pill secondary" id="google-review-link" href="#dang-ky" aria-disabled="true">Đánh giá trên Google — đang cập nhật liên kết</a>
+              <a class="pill secondary" href="#dang-ky">Đăng ký tư vấn miễn phí</a>
+            </div>
+          </form>
         </div>
       </div>
     </section>
@@ -1290,6 +1351,117 @@
         }
       });
     }
+    /* ===== Đánh giá tại chỗ: sao + ghi chú =====
+       REVIEWS_ENDPOINT: URL Apps Script nhận review (tab _Reviews, duyệt trước khi hiện).
+       Để trống = lưu tạm trên thiết bị khách + báo rõ chưa kết nối, không giả vờ đã gửi.
+       Mẫu endpoint: docs/reviews-apps-script.gs. Đánh giá đã duyệt đọc từ data/reviews.json. */
+    const REVIEWS_ENDPOINT = '';
+    const starLabels = ['','Chưa hài lòng','Hơi chưa hài lòng','Bình thường','Hài lòng','Rất hài lòng'];
+    const starPicker = document.getElementById('star-picker');
+    const starHint = document.getElementById('star-hint');
+    const reviewForm = document.getElementById('review-form');
+    let reviewStars = 0, reviewSending = false;
+    if (starPicker && reviewForm) {
+      const starBtns = [];
+      for (let i = 1; i <= 5; i++) {
+        const b = document.createElement('button');
+        b.type = 'button'; b.textContent = '★'; b.dataset.value = i;
+        b.setAttribute('role','radio'); b.setAttribute('aria-checked','false');
+        b.setAttribute('aria-label', i + ' sao — ' + starLabels[i]);
+        b.addEventListener('click', () => setStars(i));
+        b.addEventListener('mouseenter', () => paintStars(i));
+        b.addEventListener('mouseleave', () => paintStars(reviewStars));
+        b.addEventListener('keydown', e => {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); setStars(Math.min(5, reviewStars + 1 || 1)); starBtns[reviewStars - 1].focus(); }
+          if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { e.preventDefault(); setStars(Math.max(1, reviewStars - 1)); starBtns[reviewStars - 1].focus(); }
+        });
+        starPicker.appendChild(b); starBtns.push(b);
+      }
+      function paintStars(n) { starBtns.forEach((b, idx) => b.classList.toggle('on', idx < n)); }
+      function setStars(n) {
+        reviewStars = n; paintStars(n);
+        starBtns.forEach((b, idx) => b.setAttribute('aria-checked', idx === n - 1 ? 'true' : 'false'));
+        starHint.textContent = n ? n + ' sao — ' + starLabels[n] : 'Chạm vào sao để chọn từ 1 đến 5.';
+      }
+      const nameEl = document.getElementById('review-name');
+      const textEl = document.getElementById('review-text');
+      const charEl = document.getElementById('review-char');
+      const statusEl = document.getElementById('review-status');
+      const submitBtn = document.getElementById('review-submit');
+      textEl.addEventListener('input', () => { charEl.textContent = textEl.value.length; });
+      function setStatus(msg, kind) { statusEl.textContent = msg; statusEl.className = 'review-status ' + (kind || ''); }
+      reviewForm.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (reviewSending) return;
+        const name = nameEl.value.trim().replace(/\s+/g,' ').slice(0,60);
+        const text = textEl.value.trim().slice(0,500);
+        if (!reviewStars) { setStatus('Bạn chọn số sao trước nhé.', 'err'); starBtns[0].focus(); return; }
+        if (text.length < 5) { setStatus('Bạn ghi thêm vài chữ nhận xét nhé (ít nhất 5 ký tự).', 'err'); textEl.focus(); return; }
+        const fingerprint = reviewStars + '|' + name.toLowerCase() + '|' + text.toLowerCase();
+        try {
+          const last = JSON.parse(localStorage.getItem('sw-review-last') || 'null');
+          if (last && last.f === fingerprint && Date.now() - last.t < 10 * 60 * 1000) {
+            setStatus('Đánh giá này bạn vừa gửi rồi, cảm ơn bạn nhé.', 'ok'); return;
+          }
+        } catch (_) {}
+        const payload = { name: name || 'Học sinh / Phụ huynh', stars: reviewStars, text,
+          website: document.getElementById('review-website').value,
+          source: location.href, createdAt: new Date().toISOString() };
+        reviewSending = true; submitBtn.disabled = true; submitBtn.textContent = 'Đang gửi…';
+        try {
+          if (REVIEWS_ENDPOINT) {
+            const res = await fetch(REVIEWS_ENDPOINT, { method: 'POST',
+              body: new URLSearchParams(payload) });
+            const data = await res.json().catch(() => null);
+            if (!data || data.ok !== true) throw new Error('endpoint');
+            setStatus('Cảm ơn bạn! Đánh giá đã được gửi và sẽ hiển thị sau khi Student World duyệt.', 'ok');
+          } else {
+            try {
+              const queue = JSON.parse(localStorage.getItem('sw-review-queue') || '[]');
+              queue.push(payload); localStorage.setItem('sw-review-queue', JSON.stringify(queue.slice(-20)));
+            } catch (_) {}
+            setStatus('Cảm ơn bạn! Đánh giá đã được ghi nhận tạm trên thiết bị này; hệ thống nhận đánh giá đang được kết nối nên đánh giá sẽ hiển thị sau khi Student World duyệt.', 'ok');
+          }
+          try { localStorage.setItem('sw-review-last', JSON.stringify({ f: fingerprint, t: Date.now() })); } catch (_) {}
+          reviewForm.reset(); charEl.textContent = '0'; setStars(0); reviewStars = 0; paintStars(0);
+          starHint.textContent = 'Chạm vào sao để chọn từ 1 đến 5.';
+        } catch (_) {
+          setStatus('Chưa gửi được đánh giá, bạn kiểm tra mạng rồi thử lại nhé. Nội dung của bạn vẫn còn nguyên.', 'err');
+        } finally {
+          reviewSending = false; submitBtn.disabled = false; submitBtn.textContent = 'Gửi đánh giá';
+        }
+      });
+      // Hiển thị đánh giá thật đã duyệt từ data/reviews.json (rỗng = trạng thái trống, không bịa)
+      fetch('data/reviews.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(list => {
+        const approved = (Array.isArray(list) ? list : []).filter(r =>
+          r && r.status === 'approved' && r.stars >= 1 && r.stars <= 5 && String(r.text || '').trim());
+        if (!approved.length) return;
+        const avg = approved.reduce((a, r) => a + Number(r.stars), 0) / approved.length;
+        document.getElementById('reviews-avg').textContent = avg.toFixed(1).replace('.', ',');
+        document.getElementById('reviews-avg-stars').textContent =
+          '★'.repeat(Math.round(avg)) + '☆'.repeat(5 - Math.round(avg));
+        document.getElementById('reviews-count').textContent = approved.length + ' đánh giá đã duyệt';
+        document.getElementById('reviews-summary').hidden = false;
+        document.getElementById('reviews-empty').hidden = true;
+        const box = document.getElementById('reviews-list');
+        approved.slice(0, 12).forEach(r => {
+          const item = document.createElement('article'); item.className = 'review-item';
+          const head = document.createElement('div'); head.className = 'r-head';
+          const nm = document.createElement('span'); nm.className = 'r-name';
+          nm.textContent = String(r.name || 'Học sinh / Phụ huynh').slice(0, 60);
+          const st = document.createElement('span'); st.className = 'r-stars';
+          st.textContent = '★'.repeat(r.stars) + '☆'.repeat(5 - r.stars);
+          st.setAttribute('aria-label', r.stars + ' trên 5 sao');
+          head.append(nm, st);
+          const tx = document.createElement('p'); tx.className = 'r-text';
+          tx.textContent = String(r.text).slice(0, 500);
+          item.append(head, tx);
+          if (r.date) { const d = document.createElement('p'); d.className = 'r-date'; d.textContent = String(r.date); item.appendChild(d); }
+          box.appendChild(item);
+        });
+      }).catch(() => {});
+    }
+
     loadSchools();
   }, {once:true});
   </script>
